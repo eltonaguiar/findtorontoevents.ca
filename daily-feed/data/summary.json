@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-27T23:09:32Z",
-  "date_display": "Friday, November 27, 2026",
+  "generated_at": "2026-11-28T14:09:41Z",
+  "date_display": "Saturday, November 28, 2026",
   "quote": {
-    "text": "I find that the harder I work, the more luck I seem to have.",
-    "author": "Thomas Jefferson"
+    "text": "People who are crazy enough to think they can change the world are the ones who do.",
+    "author": "Rob Siltanen"
   },
   "weather": {
-    "current_temp": 4.2,
-    "feels_like": 1.7,
-    "high": 4.7,
-    "low": 1.5,
+    "current_temp": 4.3,
+    "feels_like": 1.9,
+    "high": 9.5,
+    "low": 2.8,
     "precipitation_mm": 0.0,
     "weather_code": 3,
     "weather_desc": "Overcast",
@@ -17,7 +17,7 @@
     "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
-    "count": 15,
+    "count": 17,
     "top_5": [
       {
         "id": "f1",
@@ -220,29 +220,31 @@
         "source_url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
       },
       {
-        "id": "w8",
-        "name": "MOCA — Late Friday (PWYC)",
-        "description": "Contemporary art museum, extended hours until 9pm.",
-        "hours": "10am-9pm",
-        "address": "158 Sterling Rd",
-        "category": "museum",
-        "savings": 10,
-        "source_url": "https://moca.ca/visit/",
-        "lat": 43.6614,
-        "lng": -79.4507
+        "id": "w10",
+        "name": "Evergreen Brick Works Farmers Market",
+        "description": "Local produce, artisan goods, food vendors, live music.",
+        "hours": "8am-1pm",
+        "address": "550 Bayview Ave",
+        "category": "market",
+        "savings": 0,
+        "source_url": "https://www.evergreen.ca/evergreen-brick-works/markets/",
+        "lat": 43.6844,
+        "lng": -79.3651
       },
       {
-        "id": "w9",
-        "name": "First Friday Gallery Crawl (1st Fri/month)",
-        "description": "Dozens of galleries open late with free receptions.",
-        "hours": "7pm-11pm",
-        "address": "Queen West, Ossington, Dundas West",
-        "category": "gallery",
+        "id": "w11",
+        "name": "St. Lawrence Market",
+        "description": "Operating since 1803. Named world's best food market by National Geographic.",
+        "hours": "5am-3pm",
+        "address": "93 Front St E",
+        "category": "market",
         "savings": 0,
-        "source_url": "https://www.blogto.com/arts/"
+        "source_url": "https://www.stlawrencemarket.com/",
+        "lat": 43.6487,
+        "lng": -79.3716
       }
     ],
-    "today_day": "friday",
+    "today_day": "saturday",
     "link": "https://findtorontoevents.ca/fc/api/deals.php"
   },
   "financial": {
@@ -310,64 +312,64 @@
     "count": 10,
     "stories": [
       {
-        "title": "Free home repair program that helps fix social housing in Hamilton gets funding boost",
+        "title": "Virtual Tech Mentor",
         "source": "",
-        "url": "https://www.thespec.com/news/hamilton-region/free-home-repair-program-gets-boost-from-national-charity/article_97c39476-bd0e-5289-80fd-1eb6e5870679.html",
-        "published": "2026-11-27 22:45:00"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-line/virtual-tech-mentor/article_568d18ad-c211-5212-a971-683dcb5efafd.html",
+        "published": "2026-11-28 13:02:53"
       },
       {
-        "title": "London, Ont., police officer charged with assault in off-duty incident",
+        "title": "Join Our Foster Support Team",
         "source": "",
-        "url": "https://www.thespec.com/news/ontario/london-ont-police-officer-charged-with-assault-in-off-duty-incident/article_90acb8f0-ebc5-50ab-8d15-0547e512f59a.html",
-        "published": "2026-11-27 22:39:02"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-line/join-our-foster-support-team/article_7851a59f-4178-5246-ae89-4013cc51dbf9.html",
+        "published": "2026-11-28 13:02:52"
       },
       {
-        "title": "Quebec premier announces new review of Churchill Falls energy deal",
+        "title": "Cat Profile Manager For External Sites",
         "source": "",
-        "url": "https://www.thespec.com/news/canada/quebec-premier-announces-new-review-of-churchill-falls-energy-deal/article_43cce715-b6f4-5ecc-8e3a-e4651910e63b.html",
-        "published": "2026-11-27 22:37:51"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-line/cat-profile-manager-for-external-sites/article_820ded9f-933f-599a-8c3c-627671e52e04.html",
+        "published": "2026-11-28 13:02:52"
       },
       {
-        "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+        "title": "Transportation Volunteers for Oshawa, Whitby, Ajax and Pickering Areas",
         "source": "",
-        "url": "https://www.thespec.com/news/world/united-states/aclu-seeks-court-order-blocking-trump-administration-s-efforts-to-unmask-ice-critics-on-social-media/article_1d87746f-1e05-52b4-9009-0dd644c4620b.html",
-        "published": "2026-11-27 22:29:50"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/transportation-volunteers-for-oshawa-whitby-ajax-and-pickering-areas/article_bc68de8c-1ecd-5e42-8aa3-3e687ed256ec.html",
+        "published": "2026-11-28 13:02:31"
       },
       {
-        "title": "Maple Leafs sign prospect Alexander Bilecki to entry-level contract",
+        "title": "Board of Directors",
         "source": "",
-        "url": "https://torontosun.com/sports/hockey/nhl/toronto-maple-leafs/maple-leafs-sign-prospect-alexander-bilecki-to-entry-level-contract",
-        "published": "2026-11-27 22:28:10"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/board-of-directors/article_3682ce50-be8c-5858-8286-2b1838fe82fd.html",
+        "published": "2026-11-28 13:02:31"
       },
       {
-        "title": "Advisory council to issue antisemitism report as Jewish groups call out campus hate",
+        "title": "Food '4' Thought Volunteer Driver",
         "source": "",
-        "url": "https://www.barrietoday.com/national-news/advisory-council-to-issue-antisemitism-report-as-jewish-groups-call-out-campus-hate-13063252",
-        "published": "2026-11-27 22:19:24"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/food-4-thought-volunteer-driver/article_e1008fc9-f4b9-5c48-be4b-1c89c19e44e4.html",
+        "published": "2026-11-28 13:02:30"
       },
       {
-        "title": "Advisory council to issue antisemitism report as Jewish groups call out campus hate",
+        "title": "Adult Day Program/ The Social Volunteer",
         "source": "",
-        "url": "https://www.torontotoday.ca/national-news/advisory-council-to-issue-antisemitism-report-as-jewish-groups-call-out-campus-hate-13063252",
-        "published": "2026-11-27 22:19:24"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/adult-day-program-the-social-volunteer/article_5ab6a377-4945-558b-ab06-eed5117897eb.html",
+        "published": "2026-11-28 13:02:29"
       },
       {
-        "title": "Trent Lakes, Ont., man now faces 32 charges relating to sex abuse of youth",
+        "title": "Life Enrichment Assistant",
         "source": "",
-        "url": "https://torontosun.com/news/local-news/trent-lakes-man-charges-sex-abuse-of-youth",
-        "published": "2026-11-27 22:16:05"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/life-enrichment-assistant/article_474c0405-ce63-5aaa-ada1-276f9feaca2d.html",
+        "published": "2026-11-28 13:02:29"
       },
       {
-        "title": "Ontario calls for Criminal Code changes to give home invasion victims more protection",
+        "title": "Sport Coach",
         "source": "",
-        "url": "https://www.torontotoday.ca/ontario-news/ontario-calls-for-criminal-code-changes-to-give-home-invasion-victims-more-protection-13067151",
-        "published": "2026-11-27 22:14:02"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/sport-coach/article_f61a8d0d-20cc-5cc9-8c5b-5bb589318183.html",
+        "published": "2026-11-28 13:02:28"
       },
       {
-        "title": "Ontario calls for Criminal Code changes to give home invasion victims more protection",
+        "title": "Special Olympics Volunteer Ski Coaches @ Earl Bales Park (North York)",
         "source": "",
-        "url": "https://www.barrietoday.com/ontario-news/ontario-calls-for-criminal-code-changes-to-give-home-invasion-victims-more-protection-13067151",
-        "published": "2026-11-27 22:14:02"
+        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/special-olympics-volunteer-ski-coaches-earl-bales-park-north-york/article_ad44064c-707f-5643-83c5-76abc6085ae6.html",
+        "published": "2026-11-28 13:02:26"
       }
     ]
   }
