@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T21:09:13Z",
+  "generated_at": "2026-11-28T23:09:16Z",
   "date_display": "Saturday, November 28, 2026",
   "quote": {
     "text": "People who are crazy enough to think they can change the world are the ones who do.",
     "author": "Rob Siltanen"
   },
   "weather": {
-    "current_temp": 6.6,
-    "feels_like": 2.5,
+    "current_temp": 4.7,
+    "feels_like": 0.7,
     "high": 9.7,
     "low": 2.8,
     "precipitation_mm": 0.0,
@@ -312,64 +312,64 @@
     "count": 10,
     "stories": [
       {
+        "title": "LIFE IN THE FAST LANE: Variety Village icon Don Barrie was a tireless advocate",
+        "source": "",
+        "url": "https://torontosun.com/news/local-news/christmas-fund-variety-village-icon-don-barrie-tireless-advocate",
+        "published": "2026-11-28 22:27:41"
+      },
+      {
+        "title": "Two men charged for assault and shooting at Brampton restaurant",
+        "source": "",
+        "url": "https://torontosun.com/news/local-news/two-men-charged-assault-shooting-brampton-restaurant",
+        "published": "2026-11-28 22:06:41"
+      },
+      {
+        "title": "EDITORIAL; Supreme Court made right call on Bill 21",
+        "source": "",
+        "url": "https://torontosun.com/opinion/editorials/supreme-court-right-call-bill-21-quebec-religious-symbols",
+        "published": "2026-11-28 22:00:20"
+      },
+      {
+        "title": "Toronto man accused of west end sexual assault; six sought for Midtown jewelry store heist",
+        "source": "",
+        "url": "https://torontosun.com/news/local-news/toronto-man-sexual-assault-six-sought-midtown-jewelry-store-robbery",
+        "published": "2026-11-28 21:18:09"
+      },
+      {
+        "title": "Churchill church to ring in holidays with Christmas craft, bake sale",
+        "source": "",
+        "url": "https://www.barrietoday.com/local-entertainment/churchill-church-to-ring-in-holidays-with-christmas-craft-bake-sale-13061175",
+        "published": "2026-11-28 21:00:00"
+      },
+      {
+        "title": "Indigenous students and scientists shatter the glass ceiling",
+        "source": "",
+        "url": "https://thevarsity.ca/2026/11/28/indigenous-students-and-scientists-shatter-the-glass-ceiling/",
+        "published": "2026-11-28 20:58:49"
+      },
+      {
         "title": "Toronto venues hold 'emotional' tributes to slain steel guitarist Michael Eckert tonight",
         "source": "",
         "url": "https://www.thestar.com/news/gta/toronto-venues-hold-emotional-tributes-to-slain-steel-guitarist-michael-eckert-tonight/article_eada8b63-c608-4daa-b057-31ac30b42837.html",
         "published": "2026-11-28 20:25:00"
       },
       {
-        "title": "6 suspects sought in midtown jewellery store robbery",
+        "title": "'WISH WE DIDN'T HAVE TO EXIST': United Way Holiday Helping Hand program seeks donors and volunteers",
         "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/28/6-suspects-sought-in-midtown-jewellery-store-robbery/",
-        "published": "2026-11-28 19:51:05"
+        "url": "https://torontosun.com/news/local-news/united-way-golden-horseshoe-holiday-helping-hand-program-seeks-donors-volunteers",
+        "published": "2026-11-28 20:22:26"
       },
       {
-        "title": "GOLDSTEIN: Carneys claim he privately campaigns for human rights with dictators defies belief",
+        "title": "Brampton mayor seeking more seats on Peel Region Council",
         "source": "",
-        "url": "https://torontosun.com/opinion/columnists/carneys-claim-he-privately-campaigns-for-human-rights-with-dictators-defies-belief",
-        "published": "2026-11-28 18:54:50"
+        "url": "https://www.cbc.ca/news/canada/toronto/brampton-peel-regional-council-seats-9.7440052?cmp=rss",
+        "published": "2026-11-28 20:20:54"
       },
       {
-        "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+        "title": "Montreal protesters rally against mandatory oath to King",
         "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/28/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region/",
-        "published": "2026-11-28 18:40:33"
-      },
-      {
-        "title": "Man arrested in connection to sexual assault in High Park neighbourhood",
-        "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/28/man-arrestecd-in-connection-to-sexual-assault-in-high-park-neighbourhood/",
-        "published": "2026-11-28 18:26:08"
-      },
-      {
-        "title": "'Buy Canadian' preference on the rise as Cyber Monday, holiday season approaches",
-        "source": "",
-        "url": "https://torontosun.com/news/local-news/buy-canadian-on-the-rise-cyber-monday-holiday-season",
-        "published": "2026-11-28 18:14:42"
-      },
-      {
-        "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-        "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/28/a-5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries/",
-        "published": "2026-11-28 18:07:33"
-      },
-      {
-        "title": "You can find mesmerizing ice bubbles at this massive lake in Alberta",
-        "source": "",
-        "url": "https://curiocity.com/ice-bubbles-abraham-lake-alberta/",
-        "published": "2026-11-28 18:00:42"
-      },
-      {
-        "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
-        "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/28/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-        "published": "2026-11-28 17:37:27"
-      },
-      {
-        "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
-        "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/28/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-        "published": "2026-11-28 17:34:33"
+        "url": "https://www.thespec.com/politics/montreal-protesters-rally-against-mandatory-oath-to-king/article_187dc917-1761-570f-a45b-e4d171a6d0cd.html",
+        "published": "2026-11-28 20:20:00"
       }
     ]
   }
