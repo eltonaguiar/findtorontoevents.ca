@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T17:08:21Z",
+  "generated_at": "2026-11-28T21:09:13Z",
   "date_display": "Saturday, November 28, 2026",
   "quote": {
     "text": "People who are crazy enough to think they can change the world are the ones who do.",
     "author": "Rob Siltanen"
   },
   "weather": {
-    "current_temp": 9.2,
-    "feels_like": 5.8,
-    "high": 9.8,
+    "current_temp": 6.6,
+    "feels_like": 2.5,
+    "high": 9.7,
     "low": 2.8,
     "precipitation_mm": 0.0,
-    "weather_code": 0,
-    "weather_desc": "Clear sky",
+    "weather_code": 3,
+    "weather_desc": "Overcast",
     "jacket_needed": "yes",
-    "jacket_message": "A bit chilly. A light jacket should do."
+    "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
     "count": 17,
@@ -309,8 +309,68 @@
     }
   },
   "news": {
-    "count": 0,
-    "stories": [],
-    "error": "HTTPSConnectionPool(host='findtorontoevents.ca', port=443): Read timed out. (read timeout=15)"
+    "count": 10,
+    "stories": [
+      {
+        "title": "Toronto venues hold 'emotional' tributes to slain steel guitarist Michael Eckert tonight",
+        "source": "",
+        "url": "https://www.thestar.com/news/gta/toronto-venues-hold-emotional-tributes-to-slain-steel-guitarist-michael-eckert-tonight/article_eada8b63-c608-4daa-b057-31ac30b42837.html",
+        "published": "2026-11-28 20:25:00"
+      },
+      {
+        "title": "6 suspects sought in midtown jewellery store robbery",
+        "source": "",
+        "url": "https://toronto.citynews.ca/2026/11/28/6-suspects-sought-in-midtown-jewellery-store-robbery/",
+        "published": "2026-11-28 19:51:05"
+      },
+      {
+        "title": "GOLDSTEIN: Carneys claim he privately campaigns for human rights with dictators defies belief",
+        "source": "",
+        "url": "https://torontosun.com/opinion/columnists/carneys-claim-he-privately-campaigns-for-human-rights-with-dictators-defies-belief",
+        "published": "2026-11-28 18:54:50"
+      },
+      {
+        "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+        "source": "",
+        "url": "https://toronto.citynews.ca/2026/11/28/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region/",
+        "published": "2026-11-28 18:40:33"
+      },
+      {
+        "title": "Man arrested in connection to sexual assault in High Park neighbourhood",
+        "source": "",
+        "url": "https://toronto.citynews.ca/2026/11/28/man-arrestecd-in-connection-to-sexual-assault-in-high-park-neighbourhood/",
+        "published": "2026-11-28 18:26:08"
+      },
+      {
+        "title": "'Buy Canadian' preference on the rise as Cyber Monday, holiday season approaches",
+        "source": "",
+        "url": "https://torontosun.com/news/local-news/buy-canadian-on-the-rise-cyber-monday-holiday-season",
+        "published": "2026-11-28 18:14:42"
+      },
+      {
+        "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+        "source": "",
+        "url": "https://toronto.citynews.ca/2026/11/28/a-5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries/",
+        "published": "2026-11-28 18:07:33"
+      },
+      {
+        "title": "You can find mesmerizing ice bubbles at this massive lake in Alberta",
+        "source": "",
+        "url": "https://curiocity.com/ice-bubbles-abraham-lake-alberta/",
+        "published": "2026-11-28 18:00:42"
+      },
+      {
+        "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+        "source": "",
+        "url": "https://toronto.citynews.ca/2026/11/28/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+        "published": "2026-11-28 17:37:27"
+      },
+      {
+        "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+        "source": "",
+        "url": "https://toronto.citynews.ca/2026/11/28/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+        "published": "2026-11-28 17:34:33"
+      }
+    ]
   }
 }
