@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T14:09:41Z",
+  "generated_at": "2026-11-28T17:08:21Z",
   "date_display": "Saturday, November 28, 2026",
   "quote": {
     "text": "People who are crazy enough to think they can change the world are the ones who do.",
     "author": "Rob Siltanen"
   },
   "weather": {
-    "current_temp": 4.3,
-    "feels_like": 1.9,
-    "high": 9.5,
+    "current_temp": 9.2,
+    "feels_like": 5.8,
+    "high": 9.8,
     "low": 2.8,
     "precipitation_mm": 0.0,
-    "weather_code": 3,
-    "weather_desc": "Overcast",
+    "weather_code": 0,
+    "weather_desc": "Clear sky",
     "jacket_needed": "yes",
-    "jacket_message": "Cold out there. A warm jacket is definitely needed."
+    "jacket_message": "A bit chilly. A light jacket should do."
   },
   "freebies": {
     "count": 17,
@@ -309,68 +309,8 @@
     }
   },
   "news": {
-    "count": 10,
-    "stories": [
-      {
-        "title": "Virtual Tech Mentor",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-line/virtual-tech-mentor/article_568d18ad-c211-5212-a971-683dcb5efafd.html",
-        "published": "2026-11-28 13:02:53"
-      },
-      {
-        "title": "Join Our Foster Support Team",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-line/join-our-foster-support-team/article_7851a59f-4178-5246-ae89-4013cc51dbf9.html",
-        "published": "2026-11-28 13:02:52"
-      },
-      {
-        "title": "Cat Profile Manager For External Sites",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-line/cat-profile-manager-for-external-sites/article_820ded9f-933f-599a-8c3c-627671e52e04.html",
-        "published": "2026-11-28 13:02:52"
-      },
-      {
-        "title": "Transportation Volunteers for Oshawa, Whitby, Ajax and Pickering Areas",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/transportation-volunteers-for-oshawa-whitby-ajax-and-pickering-areas/article_bc68de8c-1ecd-5e42-8aa3-3e687ed256ec.html",
-        "published": "2026-11-28 13:02:31"
-      },
-      {
-        "title": "Board of Directors",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/board-of-directors/article_3682ce50-be8c-5858-8286-2b1838fe82fd.html",
-        "published": "2026-11-28 13:02:31"
-      },
-      {
-        "title": "Food '4' Thought Volunteer Driver",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/food-4-thought-volunteer-driver/article_e1008fc9-f4b9-5c48-be4b-1c89c19e44e4.html",
-        "published": "2026-11-28 13:02:30"
-      },
-      {
-        "title": "Adult Day Program/ The Social Volunteer",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/adult-day-program-the-social-volunteer/article_5ab6a377-4945-558b-ab06-eed5117897eb.html",
-        "published": "2026-11-28 13:02:29"
-      },
-      {
-        "title": "Life Enrichment Assistant",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/life-enrichment-assistant/article_474c0405-ce63-5aaa-ada1-276f9feaca2d.html",
-        "published": "2026-11-28 13:02:29"
-      },
-      {
-        "title": "Sport Coach",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/sport-coach/article_f61a8d0d-20cc-5cc9-8c5b-5bb589318183.html",
-        "published": "2026-11-28 13:02:28"
-      },
-      {
-        "title": "Special Olympics Volunteer Ski Coaches @ Earl Bales Park (North York)",
-        "source": "",
-        "url": "https://www.durhamregion.com/volunteer-opportunities/on-site/special-olympics-volunteer-ski-coaches-earl-bales-park-north-york/article_ad44064c-707f-5643-83c5-76abc6085ae6.html",
-        "published": "2026-11-28 13:02:26"
-      }
-    ]
+    "count": 0,
+    "stories": [],
+    "error": "HTTPSConnectionPool(host='findtorontoevents.ca', port=443): Read timed out. (read timeout=15)"
   }
 }
