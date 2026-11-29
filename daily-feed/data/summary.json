@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T17:08:42Z",
+  "generated_at": "2026-11-29T23:09:42Z",
   "date_display": "Sunday, November 29, 2026",
   "quote": {
     "text": "Don't watch the clock; do what it does. Keep going.",
     "author": "Sam Levenson"
   },
   "weather": {
-    "current_temp": 8.1,
-    "feels_like": 5.3,
-    "high": 9.0,
+    "current_temp": 5.9,
+    "feels_like": 3.2,
+    "high": 8.8,
     "low": 4.9,
     "precipitation_mm": 0.0,
     "weather_code": 3,
     "weather_desc": "Overcast",
     "jacket_needed": "yes",
-    "jacket_message": "A bit chilly. A light jacket should do."
+    "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
     "count": 15,
@@ -309,68 +309,8 @@
     }
   },
   "news": {
-    "count": 10,
-    "stories": [
-      {
-        "title": "OPINION: Build the next Blackpink, not the next EV",
-        "source": "",
-        "url": "https://torontosun.com/opinion/columnists/build-the-next-blackpink-not-the-next-ev",
-        "published": "2026-11-29 16:14:54"
-      },
-      {
-        "title": "Police make an arrest in Malik Abass case, another youth shot in Scarborough",
-        "source": "",
-        "url": "https://www.narcity.com/toronto/arrest-in-malik-abass-case-another-youth-shot",
-        "published": "2026-11-29 16:13:33"
-      },
-      {
-        "title": "Better safe than sorry: Start prepping your vehicles for the winter now",
-        "source": "",
-        "url": "https://torontosun.com/news/national/start-prepping-vehicles-for-winter-now",
-        "published": "2026-11-29 16:02:50"
-      },
-      {
-        "title": "Niagara Falls mayor wants to see the numbers on Ford's casino push",
-        "source": "",
-        "url": "https://torontosun.com/news/provincial/niagara-falls-mayor-wants-to-see-the-numbers-on-fords-casino-push",
-        "published": "2026-11-29 15:44:06"
-      },
-      {
-        "title": "Belfast musician now a Canadian after learning family's hidden past",
-        "source": "",
-        "url": "https://torontosun.com/news/local-news/belfast-musician-canadian-family-hidden-past",
-        "published": "2026-11-29 15:32:31"
-      },
-      {
-        "title": "How much money does a Canadian need to buy the 'Home Alone' house today?",
-        "source": "",
-        "url": "https://dailyhive.com/toronto/how-much-money-buy-home-alone-house",
-        "published": "2026-11-29 15:30:31"
-      },
-      {
-        "title": "Police arrest 2nd suspect, 17, in connection to Etobicoke homicide",
-        "source": "",
-        "url": "https://www.cbc.ca/news/canada/toronto/second-teen-suspect-arrested-etobicoke-9.7440969?cmp=rss",
-        "published": "2026-11-29 15:17:09"
-      },
-      {
-        "title": "Philips introduces SmartDiagnost, a premium digital radiography system for today’s radiology teams",
-        "source": "",
-        "url": "https://www.mississauga.com/globenewswire/philips-introduces-smartdiagnost-a-premium-digital-radiography-system-for-today-s-radiology-teams/article_9676208c-9462-503b-8c2e-47f4cc5233da.html",
-        "published": "2026-11-29 15:00:00"
-      },
-      {
-        "title": "Boy, 17, linked to two homicides arrested, 1 suspect outstanding",
-        "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/29/boy-17-linked-to-two-homicides-arrested-1-suspect-outstanding/",
-        "published": "2026-11-29 14:15:09"
-      },
-      {
-        "title": "Canadian lottery winner ready for bucket-list trips after massive windfall",
-        "source": "",
-        "url": "https://dailyhive.com/toronto/lottery-winner-james-s",
-        "published": "2026-11-29 14:00:33"
-      }
-    ]
+    "count": 0,
+    "stories": [],
+    "error": "HTTPSConnectionPool(host='findtorontoevents.ca', port=443): Read timed out. (read timeout=15)"
   }
 }
