@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T23:09:16Z",
-  "date_display": "Saturday, November 28, 2026",
+  "generated_at": "2026-11-29T15:09:22Z",
+  "date_display": "Sunday, November 29, 2026",
   "quote": {
-    "text": "People who are crazy enough to think they can change the world are the ones who do.",
-    "author": "Rob Siltanen"
+    "text": "Don't watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson"
   },
   "weather": {
-    "current_temp": 4.7,
-    "feels_like": 0.7,
-    "high": 9.7,
-    "low": 2.8,
+    "current_temp": 7.3,
+    "feels_like": 4.8,
+    "high": 9.4,
+    "low": 4.9,
     "precipitation_mm": 0.0,
     "weather_code": 3,
     "weather_desc": "Overcast",
@@ -17,7 +17,7 @@
     "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
-    "count": 17,
+    "count": 15,
     "top_5": [
       {
         "id": "f1",
@@ -220,31 +220,31 @@
         "source_url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
       },
       {
-        "id": "w10",
-        "name": "Evergreen Brick Works Farmers Market",
-        "description": "Local produce, artisan goods, food vendors, live music.",
-        "hours": "8am-1pm",
-        "address": "550 Bayview Ave",
-        "category": "market",
-        "savings": 0,
-        "source_url": "https://www.evergreen.ca/evergreen-brick-works/markets/",
-        "lat": 43.6844,
-        "lng": -79.3651
+        "id": "w14",
+        "name": "Bata Shoe Museum — FREE",
+        "description": "Free all day Sundays. Normally $14.",
+        "hours": "All day",
+        "address": "327 Bloor St W",
+        "category": "museum",
+        "savings": 14,
+        "source_url": "https://forums.redflagdeals.com/bata-shoe-museum-toronto-bata-shoe-museum-free-admission-every-sunday-2529340/",
+        "lat": 43.6673,
+        "lng": -79.4002
       },
       {
-        "id": "w11",
-        "name": "St. Lawrence Market",
-        "description": "Operating since 1803. Named world's best food market by National Geographic.",
-        "hours": "5am-3pm",
-        "address": "93 Front St E",
-        "category": "market",
+        "id": "w15",
+        "name": "Tommy Thompson Park",
+        "description": "Open weekends only.",
+        "hours": "Dawn-dusk",
+        "address": "1 Leslie St",
+        "category": "parks",
         "savings": 0,
-        "source_url": "https://www.stlawrencemarket.com/",
-        "lat": 43.6487,
-        "lng": -79.3716
+        "source_url": "https://tommythompsonpark.ca/",
+        "lat": 43.627,
+        "lng": -79.339
       }
     ],
-    "today_day": "saturday",
+    "today_day": "sunday",
     "link": "https://findtorontoevents.ca/fc/api/deals.php"
   },
   "financial": {
@@ -312,64 +312,64 @@
     "count": 10,
     "stories": [
       {
-        "title": "LIFE IN THE FAST LANE: Variety Village icon Don Barrie was a tireless advocate",
+        "title": "Boy, 17, linked to two homicides arrested, 1 suspect outstanding",
         "source": "",
-        "url": "https://torontosun.com/news/local-news/christmas-fund-variety-village-icon-don-barrie-tireless-advocate",
-        "published": "2026-11-28 22:27:41"
+        "url": "https://toronto.citynews.ca/2026/11/29/boy-17-linked-to-two-homicides-arrested-1-suspect-outstanding/",
+        "published": "2026-11-29 14:15:09"
       },
       {
-        "title": "Two men charged for assault and shooting at Brampton restaurant",
+        "title": "Landowners take 'arbitrary' employment land rules to tribunal",
         "source": "",
-        "url": "https://torontosun.com/news/local-news/two-men-charged-assault-shooting-brampton-restaurant",
-        "published": "2026-11-28 22:06:41"
+        "url": "https://www.barrietoday.com/local-news/landowners-take-arbitrary-employment-land-rules-to-tribunal-13054555",
+        "published": "2026-11-29 14:00:00"
       },
       {
-        "title": "EDITORIAL; Supreme Court made right call on Bill 21",
+        "title": "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan",
         "source": "",
-        "url": "https://torontosun.com/opinion/editorials/supreme-court-right-call-bill-21-quebec-religious-symbols",
-        "published": "2026-11-28 22:00:20"
+        "url": "https://www.thespec.com/business/gunmen-kill-11-in-ambush-on-vehicles-carrying-coal-miners-in-restive-southwestern-pakistan/article_52a20946-a6a7-5488-9679-1ef74f542bfe.html",
+        "published": "2026-11-29 13:31:19"
       },
       {
-        "title": "Toronto man accused of west end sexual assault; six sought for Midtown jewelry store heist",
+        "title": "Canada-based Punjabi fiction prize unites Canadians amid rising divisions",
         "source": "",
-        "url": "https://torontosun.com/news/local-news/toronto-man-sexual-assault-six-sought-midtown-jewelry-store-robbery",
-        "published": "2026-11-28 21:18:09"
+        "url": "https://www.thespec.com/news/canada/canada-based-punjabi-fiction-prize-unites-canadians-amid-rising-divisions/article_78e4c6b0-ea3b-552f-932f-bdab60081622.html",
+        "published": "2026-11-29 13:19:53"
       },
       {
-        "title": "Churchill church to ring in holidays with Christmas craft, bake sale",
+        "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
         "source": "",
-        "url": "https://www.barrietoday.com/local-entertainment/churchill-church-to-ring-in-holidays-with-christmas-craft-bake-sale-13061175",
-        "published": "2026-11-28 21:00:00"
+        "url": "https://www.thespec.com/news/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_0ce66fb0-a50f-5b44-bd5a-78563a4ae964.html",
+        "published": "2026-11-29 13:02:55"
       },
       {
-        "title": "Indigenous students and scientists shatter the glass ceiling",
+        "title": "10 of the best things to do in and around Vancouver this week (Nov. 30-Dec. 4)",
         "source": "",
-        "url": "https://thevarsity.ca/2026/11/28/indigenous-students-and-scientists-shatter-the-glass-ceiling/",
-        "published": "2026-11-28 20:58:49"
+        "url": "https://curiocity.com/things-to-do-vancouver-nov-30-dec-4/",
+        "published": "2026-11-29 13:00:09"
       },
       {
-        "title": "Toronto venues hold 'emotional' tributes to slain steel guitarist Michael Eckert tonight",
+        "title": "VIDEO: Why our local news company is opening a bureau on Parliament Hill",
         "source": "",
-        "url": "https://www.thestar.com/news/gta/toronto-venues-hold-emotional-tributes-to-slain-steel-guitarist-michael-eckert-tonight/article_eada8b63-c608-4daa-b057-31ac30b42837.html",
-        "published": "2026-11-28 20:25:00"
+        "url": "https://www.barrietoday.com/closer-look/video-why-our-local-news-company-is-opening-a-bureau-on-parliament-hill-13064799",
+        "published": "2026-11-29 13:00:00"
       },
       {
-        "title": "'WISH WE DIDN'T HAVE TO EXIST': United Way Holiday Helping Hand program seeks donors and volunteers",
+        "title": "VIDEO: Why our local news company is opening a bureau on Parliament Hill",
         "source": "",
-        "url": "https://torontosun.com/news/local-news/united-way-golden-horseshoe-holiday-helping-hand-program-seeks-donors-volunteers",
-        "published": "2026-11-28 20:22:26"
+        "url": "https://www.torontotoday.ca/closer-look/video-why-our-local-news-company-is-opening-a-bureau-on-parliament-hill-13064799",
+        "published": "2026-11-29 13:00:00"
       },
       {
-        "title": "Brampton mayor seeking more seats on Peel Region Council",
+        "title": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
         "source": "",
-        "url": "https://www.cbc.ca/news/canada/toronto/brampton-peel-regional-council-seats-9.7440052?cmp=rss",
-        "published": "2026-11-28 20:20:54"
+        "url": "https://www.thespec.com/news/world/united-states/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/article_4a7335bb-2e98-5c2d-8f1c-db583d8c7f85.html",
+        "published": "2026-11-29 12:59:55"
       },
       {
-        "title": "Montreal protesters rally against mandatory oath to King",
+        "title": "Hwy 401 multi-vehicle collision sends 1 to hospital",
         "source": "",
-        "url": "https://www.thespec.com/politics/montreal-protesters-rally-against-mandatory-oath-to-king/article_187dc917-1761-570f-a45b-e4d171a6d0cd.html",
-        "published": "2026-11-28 20:20:00"
+        "url": "https://toronto.citynews.ca/2026/11/29/hwy-401-multi-vehicle-collision-sends-1-to-hospital/",
+        "published": "2026-11-29 12:59:47"
       }
     ]
   }
