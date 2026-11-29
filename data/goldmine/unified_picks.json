@@ -1,7 +1,78 @@
 {
-    "timestamp": "2026-11-29 16:06:29",
-    "total_picks": 1,
+    "timestamp": "2026-11-29 17:05:32",
+    "total_picks": 2,
     "picks": [
+        {
+            "uuid": "meme_65",
+            "symbol": "\u725b\u903c",
+            "name": "\u725b\u903c",
+            "type": "meme_coin",
+            "source": "meme_scanner",
+            "algorithm": "meme_scanner",
+            "direction": "long",
+            "entry_price": "0.0010433",
+            "score": "72",
+            "confidence": "72",
+            "target_pct": "6",
+            "risk_pct": "3",
+            "pick_date": "2026-11-29 16:56:03",
+            "status": "active",
+            "collected_at": "2026-11-29 17:05:32",
+            "factors": {
+                "explosive_volume": {
+                    "score": 6,
+                    "max": 25,
+                    "vol_usd_24h": 2489640,
+                    "method": "aggregate"
+                },
+                "parabolic_momentum": {
+                    "score": 20,
+                    "max": 20,
+                    "mom_15m": 12.92,
+                    "mom_5m": 21.15
+                },
+                "rsi_hype_zone": {
+                    "score": 15,
+                    "max": 15,
+                    "rsi": 62.2
+                },
+                "social_proxy": {
+                    "score": 15,
+                    "max": 15,
+                    "velocity": 19.4,
+                    "mom_1h": 12.92,
+                    "vol_rank": 1.5,
+                    "method": "aggregate"
+                },
+                "volume_concentration": {
+                    "score": 3,
+                    "max": 10,
+                    "pct": 35.4,
+                    "method": "price_range"
+                },
+                "breakout_4h": {
+                    "score": 10,
+                    "max": 10,
+                    "breakout_pct": 33.31,
+                    "high_4h": 0.00078263
+                },
+                "low_cap_bonus": {
+                    "score": 3,
+                    "max": 5,
+                    "vol_usd": 2489640
+                },
+                "volatility": {
+                    "atr": 5.393e-5,
+                    "atr_pct": 5.17
+                },
+                "btc_regime": {
+                    "regime": "chop",
+                    "btc_trend_pct": 0,
+                    "adjustment": 0,
+                    "raw_score": 72
+                }
+            }
+        },
         {
             "uuid": "sports_actionnet_290575_02552d3c116b8a96f9ff0001b6ae661c",
             "symbol": "Montreal Canadiens vs Buffalo Sabres",
@@ -14,9 +85,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-11-29 16:06:29",
+            "pick_date": "2026-11-29 17:05:32",
             "status": "active",
-            "collected_at": "2026-11-29 16:06:29"
+            "collected_at": "2026-11-29 17:05:32"
         }
     ]
 }
