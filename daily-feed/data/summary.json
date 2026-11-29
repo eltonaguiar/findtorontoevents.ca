@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T15:09:22Z",
+  "generated_at": "2026-11-29T17:08:42Z",
   "date_display": "Sunday, November 29, 2026",
   "quote": {
     "text": "Don't watch the clock; do what it does. Keep going.",
     "author": "Sam Levenson"
   },
   "weather": {
-    "current_temp": 7.3,
-    "feels_like": 4.8,
-    "high": 9.4,
+    "current_temp": 8.1,
+    "feels_like": 5.3,
+    "high": 9.0,
     "low": 4.9,
     "precipitation_mm": 0.0,
     "weather_code": 3,
     "weather_desc": "Overcast",
     "jacket_needed": "yes",
-    "jacket_message": "Cold out there. A warm jacket is definitely needed."
+    "jacket_message": "A bit chilly. A light jacket should do."
   },
   "freebies": {
     "count": 15,
@@ -312,64 +312,64 @@
     "count": 10,
     "stories": [
       {
+        "title": "OPINION: Build the next Blackpink, not the next EV",
+        "source": "",
+        "url": "https://torontosun.com/opinion/columnists/build-the-next-blackpink-not-the-next-ev",
+        "published": "2026-11-29 16:14:54"
+      },
+      {
+        "title": "Police make an arrest in Malik Abass case, another youth shot in Scarborough",
+        "source": "",
+        "url": "https://www.narcity.com/toronto/arrest-in-malik-abass-case-another-youth-shot",
+        "published": "2026-11-29 16:13:33"
+      },
+      {
+        "title": "Better safe than sorry: Start prepping your vehicles for the winter now",
+        "source": "",
+        "url": "https://torontosun.com/news/national/start-prepping-vehicles-for-winter-now",
+        "published": "2026-11-29 16:02:50"
+      },
+      {
+        "title": "Niagara Falls mayor wants to see the numbers on Ford's casino push",
+        "source": "",
+        "url": "https://torontosun.com/news/provincial/niagara-falls-mayor-wants-to-see-the-numbers-on-fords-casino-push",
+        "published": "2026-11-29 15:44:06"
+      },
+      {
+        "title": "Belfast musician now a Canadian after learning family's hidden past",
+        "source": "",
+        "url": "https://torontosun.com/news/local-news/belfast-musician-canadian-family-hidden-past",
+        "published": "2026-11-29 15:32:31"
+      },
+      {
+        "title": "How much money does a Canadian need to buy the 'Home Alone' house today?",
+        "source": "",
+        "url": "https://dailyhive.com/toronto/how-much-money-buy-home-alone-house",
+        "published": "2026-11-29 15:30:31"
+      },
+      {
+        "title": "Police arrest 2nd suspect, 17, in connection to Etobicoke homicide",
+        "source": "",
+        "url": "https://www.cbc.ca/news/canada/toronto/second-teen-suspect-arrested-etobicoke-9.7440969?cmp=rss",
+        "published": "2026-11-29 15:17:09"
+      },
+      {
+        "title": "Philips introduces SmartDiagnost, a premium digital radiography system for today’s radiology teams",
+        "source": "",
+        "url": "https://www.mississauga.com/globenewswire/philips-introduces-smartdiagnost-a-premium-digital-radiography-system-for-today-s-radiology-teams/article_9676208c-9462-503b-8c2e-47f4cc5233da.html",
+        "published": "2026-11-29 15:00:00"
+      },
+      {
         "title": "Boy, 17, linked to two homicides arrested, 1 suspect outstanding",
         "source": "",
         "url": "https://toronto.citynews.ca/2026/11/29/boy-17-linked-to-two-homicides-arrested-1-suspect-outstanding/",
         "published": "2026-11-29 14:15:09"
       },
       {
-        "title": "Landowners take 'arbitrary' employment land rules to tribunal",
+        "title": "Canadian lottery winner ready for bucket-list trips after massive windfall",
         "source": "",
-        "url": "https://www.barrietoday.com/local-news/landowners-take-arbitrary-employment-land-rules-to-tribunal-13054555",
-        "published": "2026-11-29 14:00:00"
-      },
-      {
-        "title": "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan",
-        "source": "",
-        "url": "https://www.thespec.com/business/gunmen-kill-11-in-ambush-on-vehicles-carrying-coal-miners-in-restive-southwestern-pakistan/article_52a20946-a6a7-5488-9679-1ef74f542bfe.html",
-        "published": "2026-11-29 13:31:19"
-      },
-      {
-        "title": "Canada-based Punjabi fiction prize unites Canadians amid rising divisions",
-        "source": "",
-        "url": "https://www.thespec.com/news/canada/canada-based-punjabi-fiction-prize-unites-canadians-amid-rising-divisions/article_78e4c6b0-ea3b-552f-932f-bdab60081622.html",
-        "published": "2026-11-29 13:19:53"
-      },
-      {
-        "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
-        "source": "",
-        "url": "https://www.thespec.com/news/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_0ce66fb0-a50f-5b44-bd5a-78563a4ae964.html",
-        "published": "2026-11-29 13:02:55"
-      },
-      {
-        "title": "10 of the best things to do in and around Vancouver this week (Nov. 30-Dec. 4)",
-        "source": "",
-        "url": "https://curiocity.com/things-to-do-vancouver-nov-30-dec-4/",
-        "published": "2026-11-29 13:00:09"
-      },
-      {
-        "title": "VIDEO: Why our local news company is opening a bureau on Parliament Hill",
-        "source": "",
-        "url": "https://www.barrietoday.com/closer-look/video-why-our-local-news-company-is-opening-a-bureau-on-parliament-hill-13064799",
-        "published": "2026-11-29 13:00:00"
-      },
-      {
-        "title": "VIDEO: Why our local news company is opening a bureau on Parliament Hill",
-        "source": "",
-        "url": "https://www.torontotoday.ca/closer-look/video-why-our-local-news-company-is-opening-a-bureau-on-parliament-hill-13064799",
-        "published": "2026-11-29 13:00:00"
-      },
-      {
-        "title": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
-        "source": "",
-        "url": "https://www.thespec.com/news/world/united-states/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/article_4a7335bb-2e98-5c2d-8f1c-db583d8c7f85.html",
-        "published": "2026-11-29 12:59:55"
-      },
-      {
-        "title": "Hwy 401 multi-vehicle collision sends 1 to hospital",
-        "source": "",
-        "url": "https://toronto.citynews.ca/2026/11/29/hwy-401-multi-vehicle-collision-sends-1-to-hospital/",
-        "published": "2026-11-29 12:59:47"
+        "url": "https://dailyhive.com/toronto/lottery-winner-james-s",
+        "published": "2026-11-29 14:00:33"
       }
     ]
   }
