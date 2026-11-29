@@ -1,79 +1,7 @@
 {
-    "timestamp": "2026-11-29 00:17:26",
-    "total_picks": 2,
+    "timestamp": "2026-11-29 01:07:23",
+    "total_picks": 1,
     "picks": [
-        {
-            "uuid": "meme_55",
-            "symbol": "WIF",
-            "name": "WIF",
-            "type": "meme_coin",
-            "source": "meme_scanner",
-            "algorithm": "meme_scanner",
-            "direction": "long",
-            "entry_price": "0.1404",
-            "score": "78",
-            "confidence": "78",
-            "target_pct": "3",
-            "risk_pct": "2",
-            "pick_date": "2026-11-28 22:25:06",
-            "status": "active",
-            "collected_at": "2026-11-29 00:17:26",
-            "factors": {
-                "explosive_volume": {
-                    "score": 18,
-                    "max": 25,
-                    "ratio": 8.1,
-                    "recent_avg": 2511.3,
-                    "method": "candle"
-                },
-                "parabolic_momentum": {
-                    "score": 16,
-                    "max": 20,
-                    "mom_15m": 1.29,
-                    "mom_5m": 3.22
-                },
-                "rsi_hype_zone": {
-                    "score": 15,
-                    "max": 15,
-                    "rsi": 71.7
-                },
-                "social_proxy": {
-                    "score": 12,
-                    "max": 15,
-                    "velocity": 10.5,
-                    "mom_1h": 1.29,
-                    "vol_ratio": 8.1,
-                    "method": "candle"
-                },
-                "volume_concentration": {
-                    "score": 10,
-                    "max": 10,
-                    "pct": 100,
-                    "method": "candle"
-                },
-                "breakout_4h": {
-                    "score": 7,
-                    "max": 10,
-                    "breakout_pct": 0.86,
-                    "high_4h": 0.1392
-                },
-                "low_cap_bonus": {
-                    "score": 0,
-                    "max": 5,
-                    "vol_usd": 28899825
-                },
-                "volatility": {
-                    "atr": 0.00073571,
-                    "atr_pct": 1
-                },
-                "btc_regime": {
-                    "regime": "chop",
-                    "btc_trend_pct": 0,
-                    "adjustment": 0,
-                    "raw_score": 78
-                }
-            }
-        },
         {
             "uuid": "sports_actionnet_290575_02552d3c116b8a96f9ff0001b6ae661c",
             "symbol": "Montreal Canadiens vs Buffalo Sabres",
@@ -86,9 +14,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-11-29 00:17:26",
+            "pick_date": "2026-11-29 01:07:23",
             "status": "active",
-            "collected_at": "2026-11-29 00:17:26"
+            "collected_at": "2026-11-29 01:07:23"
         }
     ]
 }
