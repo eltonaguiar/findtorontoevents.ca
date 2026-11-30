@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T23:09:42Z",
-  "date_display": "Sunday, November 29, 2026",
+  "generated_at": "2026-11-30T19:09:18Z",
+  "date_display": "Monday, November 30, 2026",
   "quote": {
-    "text": "Don't watch the clock; do what it does. Keep going.",
-    "author": "Sam Levenson"
+    "text": "People who are crazy enough to think they can change the world are the ones who do.",
+    "author": "Rob Siltanen"
   },
   "weather": {
-    "current_temp": 5.9,
-    "feels_like": 3.2,
-    "high": 8.8,
-    "low": 4.9,
+    "current_temp": 5.7,
+    "feels_like": 0.6,
+    "high": 7.6,
+    "low": 0.9,
     "precipitation_mm": 0.0,
     "weather_code": 3,
     "weather_desc": "Overcast",
@@ -17,7 +17,7 @@
     "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
-    "count": 15,
+    "count": 13,
     "top_5": [
       {
         "id": "f1",
@@ -218,33 +218,9 @@
         "lat": 43.6725,
         "lng": -79.3869,
         "source_url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
-      },
-      {
-        "id": "w14",
-        "name": "Bata Shoe Museum — FREE",
-        "description": "Free all day Sundays. Normally $14.",
-        "hours": "All day",
-        "address": "327 Bloor St W",
-        "category": "museum",
-        "savings": 14,
-        "source_url": "https://forums.redflagdeals.com/bata-shoe-museum-toronto-bata-shoe-museum-free-admission-every-sunday-2529340/",
-        "lat": 43.6673,
-        "lng": -79.4002
-      },
-      {
-        "id": "w15",
-        "name": "Tommy Thompson Park",
-        "description": "Open weekends only.",
-        "hours": "Dawn-dusk",
-        "address": "1 Leslie St",
-        "category": "parks",
-        "savings": 0,
-        "source_url": "https://tommythompsonpark.ca/",
-        "lat": 43.627,
-        "lng": -79.339
       }
     ],
-    "today_day": "sunday",
+    "today_day": "monday",
     "link": "https://findtorontoevents.ca/fc/api/deals.php"
   },
   "financial": {
@@ -309,8 +285,68 @@
     }
   },
   "news": {
-    "count": 0,
-    "stories": [],
-    "error": "HTTPSConnectionPool(host='findtorontoevents.ca', port=443): Read timed out. (read timeout=15)"
+    "count": 10,
+    "stories": [
+      {
+        "title": "Ontario walks back policy requiring employers to pay for workers' uniforms",
+        "source": "",
+        "url": "https://www.cbc.ca/news/canada/toronto/ontario-reverse-worker-uniform-policy-9.7442033?cmp=rss",
+        "published": "2026-11-30 18:12:54"
+      },
+      {
+        "title": "Ontario food bank visits top 9 million as 1 in 4 working households seek help",
+        "source": "",
+        "url": "https://www.durhamregion.com/news/ontario-foodbanks-record-demand-hunger-report/article_ffb0bcab-2ea0-51bb-a904-109d861dc3d6.html",
+        "published": "2026-11-30 18:00:00"
+      },
+      {
+        "title": "Nominate Canada's Conservation Heroes Today: Deadline Approaches",
+        "source": "",
+        "url": "https://www.durhamregion.com/globenewswire/nominate-canada-s-conservation-heroes-today-deadline-approaches/article_419a1caa-ddeb-5af0-a900-90c8a9be4bdc.html",
+        "published": "2026-11-30 17:55:24"
+      },
+      {
+        "title": "What is Masar Badil, group at the centre of disrupted Toronto event?",
+        "source": "",
+        "url": "https://globalnews.ca/news/12171413/masar-badil-toronto-police-event/",
+        "published": "2026-11-30 17:34:39"
+      },
+      {
+        "title": "Ontario data centres to pay higher electricity rate under new industry framework",
+        "source": "",
+        "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927?cmp=rss",
+        "published": "2026-11-30 17:32:47"
+      },
+      {
+        "title": "How ambitious are Canadians compared to Americans?",
+        "source": "",
+        "url": "https://dailyhive.com/toronto/canada-ranking-most-ambitious-countries",
+        "published": "2026-11-30 17:28:59"
+      },
+      {
+        "title": "Fake tournament emails targeting Ontario hockey families prompt warnings from OPP, Alliance Hockey",
+        "source": "",
+        "url": "https://www.durhamregion.com/news/ontario-minor-hockey-scam-fake-tournament-emails-opp-warning/article_f29480b4-389f-517a-869a-b54c0b277c50.html",
+        "published": "2026-11-30 17:17:00"
+      },
+      {
+        "title": "Blue Jays introduce players after agreeing to terms with Morejon, Taira and Chisholm",
+        "source": "",
+        "url": "https://globalnews.ca/news/12171400/blue-jays-introduce-players-after-agreeing-to-terms-with-morejon-taira-and-chisholm/",
+        "published": "2026-11-30 17:16:17"
+      },
+      {
+        "title": "Anthem singer to get a do-over at Maple Leafs game tonight: 'Thank you all for being incredible'",
+        "source": "",
+        "url": "https://www.thestar.com/sports/leafs/anthem-singer-to-get-a-do-over-at-maple-leafs-game-tonight-thank-you-all-for-being-incredible/article_aa5a77fa-e317-4224-a582-583e76e0a45d.html",
+        "published": "2026-11-30 17:15:00"
+      },
+      {
+        "title": "Where to get the best sufganiyot in Toronto",
+        "source": "",
+        "url": "https://streetsoftoronto.com/uncategorized/where-to-get-the-best-sufganiyot-in-toronto/",
+        "published": "2026-11-30 17:08:14"
+      }
+    ]
   }
 }
