@@ -6073,12 +6073,12 @@
       "generated_date": "2026-11-30",
       "expiry_date": "2026-12-03",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-11-30 16:14:39 EST",
+      "resolved_price": 1.1799,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.47,
+      "pnl_dollar": -24.71
     },
     {
       "id": "Value + Quality_penny_stocks_NIO_2026-11-30",
@@ -6407,15 +6407,15 @@
   ],
   "summary": {
     "total_picks": 220,
-    "open": 155,
+    "open": 154,
     "won": 42,
-    "lost": 23,
-    "win_rate": 64.6,
-    "avg_pnl_pct": 2.07,
-    "total_pnl_pct": 134.77,
+    "lost": 24,
+    "win_rate": 63.6,
+    "avg_pnl_pct": 2.0,
+    "total_pnl_pct": 132.3,
     "last_generate": "2026-11-30 14:37:00 EST",
-    "last_resolve": "2026-11-30 14:37:05 EST"
+    "last_resolve": "2026-11-30 16:14:39 EST"
   },
   "last_generate": "2026-11-30 14:37:00 EST",
-  "last_resolve": "2026-11-30 14:37:05 EST"
+  "last_resolve": "2026-11-30 16:14:39 EST"
 }
