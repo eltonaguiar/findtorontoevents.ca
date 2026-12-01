@@ -2166,12 +2166,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2027-01-06",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-01 20:17:27 EST",
+      "resolved_price": 271.34,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.29,
+      "pnl_dollar": -42.93
     },
     {
       "id": "ML Ranker_stocks_HD_2026-11-25",
@@ -2352,12 +2352,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2026-12-16",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-01 20:17:27 EST",
+      "resolved_price": 94.06,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.15,
+      "pnl_dollar": -41.52
     },
     {
       "id": "Value + Quality_crypto_ETH-USD_2026-11-25",
@@ -3652,12 +3652,12 @@
       "generated_date": "2026-11-27",
       "expiry_date": "2026-12-18",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-01 20:17:27 EST",
+      "resolved_price": 227.59,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.39,
+      "pnl_dollar": -53.92
     },
     {
       "id": "Trend Following_stocks_COST_2026-11-27",
@@ -8073,15 +8073,15 @@
   ],
   "summary": {
     "total_picks": 277,
-    "open": 202,
+    "open": 199,
     "won": 47,
-    "lost": 28,
-    "win_rate": 62.7,
-    "avg_pnl_pct": 2.09,
-    "total_pnl_pct": 156.79,
+    "lost": 31,
+    "win_rate": 60.3,
+    "avg_pnl_pct": 1.83,
+    "total_pnl_pct": 142.96,
     "last_generate": "2026-12-01 14:40:25 EST",
-    "last_resolve": "2026-12-01 16:19:33 EST"
+    "last_resolve": "2026-12-01 20:17:27 EST"
   },
   "last_generate": "2026-12-01 14:40:25 EST",
-  "last_resolve": "2026-12-01 16:19:33 EST"
+  "last_resolve": "2026-12-01 20:17:27 EST"
 }
