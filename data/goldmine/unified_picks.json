@@ -1,291 +1,7 @@
 {
-    "timestamp": "2026-12-01 05:09:44",
-    "total_picks": 7,
+    "timestamp": "2026-12-01 06:15:02",
+    "total_picks": 3,
     "picks": [
-        {
-            "uuid": "meme_99",
-            "symbol": "USELESS",
-            "name": "USELESS",
-            "type": "meme_coin",
-            "source": "meme_scanner",
-            "algorithm": "meme_scanner",
-            "direction": "long",
-            "entry_price": "0.088257",
-            "score": "71",
-            "confidence": "71",
-            "target_pct": "2.1",
-            "risk_pct": "1.5",
-            "pick_date": "2026-12-01 03:12:16",
-            "status": "active",
-            "collected_at": "2026-12-01 05:09:44",
-            "factors": {
-                "explosive_volume": {
-                    "score": 10,
-                    "max": 25,
-                    "vol_usd_24h": 10047491,
-                    "method": "aggregate"
-                },
-                "parabolic_momentum": {
-                    "score": 20,
-                    "max": 20,
-                    "mom_15m": 5.96,
-                    "mom_5m": 6.49
-                },
-                "rsi_hype_zone": {
-                    "score": 15,
-                    "max": 15,
-                    "rsi": 76.7
-                },
-                "social_proxy": {
-                    "score": 12,
-                    "max": 15,
-                    "velocity": 11.9,
-                    "mom_1h": 5.96,
-                    "vol_rank": 2,
-                    "method": "aggregate"
-                },
-                "volume_concentration": {
-                    "score": 3,
-                    "max": 10,
-                    "pct": 32.8,
-                    "method": "price_range"
-                },
-                "breakout_4h": {
-                    "score": 10,
-                    "max": 10,
-                    "breakout_pct": 4.44,
-                    "high_4h": 0.084502
-                },
-                "low_cap_bonus": {
-                    "score": 1,
-                    "max": 5,
-                    "vol_usd": 10047491
-                },
-                "volatility": {
-                    "atr": 0.00151786,
-                    "atr_pct": 1.72
-                },
-                "btc_regime": {
-                    "regime": "chop",
-                    "btc_trend_pct": 0,
-                    "adjustment": 0,
-                    "raw_score": 71
-                }
-            }
-        },
-        {
-            "uuid": "meme_100",
-            "symbol": "USELESS",
-            "name": "USELESS",
-            "type": "meme_coin",
-            "source": "meme_scanner",
-            "algorithm": "meme_scanner",
-            "direction": "long",
-            "entry_price": "0.087516",
-            "score": "71",
-            "confidence": "71",
-            "target_pct": "2.1",
-            "risk_pct": "1.5",
-            "pick_date": "2026-12-01 03:23:47",
-            "status": "active",
-            "collected_at": "2026-12-01 05:09:44",
-            "factors": {
-                "explosive_volume": {
-                    "score": 10,
-                    "max": 25,
-                    "vol_usd_24h": 10562759,
-                    "method": "aggregate"
-                },
-                "parabolic_momentum": {
-                    "score": 20,
-                    "max": 20,
-                    "mom_15m": 5.96,
-                    "mom_5m": 6.49
-                },
-                "rsi_hype_zone": {
-                    "score": 15,
-                    "max": 15,
-                    "rsi": 76.7
-                },
-                "social_proxy": {
-                    "score": 12,
-                    "max": 15,
-                    "velocity": 11.9,
-                    "mom_1h": 5.96,
-                    "vol_rank": 2,
-                    "method": "aggregate"
-                },
-                "volume_concentration": {
-                    "score": 3,
-                    "max": 10,
-                    "pct": 32.8,
-                    "method": "price_range"
-                },
-                "breakout_4h": {
-                    "score": 10,
-                    "max": 10,
-                    "breakout_pct": 3.57,
-                    "high_4h": 0.084502
-                },
-                "low_cap_bonus": {
-                    "score": 1,
-                    "max": 5,
-                    "vol_usd": 10562759
-                },
-                "volatility": {
-                    "atr": 0.00151786,
-                    "atr_pct": 1.73
-                },
-                "btc_regime": {
-                    "regime": "chop",
-                    "btc_trend_pct": 0,
-                    "adjustment": 0,
-                    "raw_score": 71
-                }
-            }
-        },
-        {
-            "uuid": "meme_101",
-            "symbol": "USELESS",
-            "name": "USELESS",
-            "type": "meme_coin",
-            "source": "meme_scanner",
-            "algorithm": "meme_scanner",
-            "direction": "long",
-            "entry_price": "0.088773",
-            "score": "71",
-            "confidence": "71",
-            "target_pct": "2.3",
-            "risk_pct": "1.5",
-            "pick_date": "2026-12-01 03:49:23",
-            "status": "active",
-            "collected_at": "2026-12-01 05:09:44",
-            "factors": {
-                "explosive_volume": {
-                    "score": 10,
-                    "max": 25,
-                    "vol_usd_24h": 10744888,
-                    "method": "aggregate"
-                },
-                "parabolic_momentum": {
-                    "score": 20,
-                    "max": 20,
-                    "mom_15m": 6.81,
-                    "mom_5m": 6.85
-                },
-                "rsi_hype_zone": {
-                    "score": 15,
-                    "max": 15,
-                    "rsi": 78.8
-                },
-                "social_proxy": {
-                    "score": 12,
-                    "max": 15,
-                    "velocity": 13.6,
-                    "mom_1h": 6.81,
-                    "vol_rank": 2,
-                    "method": "aggregate"
-                },
-                "volume_concentration": {
-                    "score": 3,
-                    "max": 10,
-                    "pct": 35.8,
-                    "method": "price_range"
-                },
-                "breakout_4h": {
-                    "score": 10,
-                    "max": 10,
-                    "breakout_pct": 2.92,
-                    "high_4h": 0.086253
-                },
-                "low_cap_bonus": {
-                    "score": 1,
-                    "max": 5,
-                    "vol_usd": 10744888
-                },
-                "volatility": {
-                    "atr": 0.00166764,
-                    "atr_pct": 1.88
-                },
-                "btc_regime": {
-                    "regime": "chop",
-                    "btc_trend_pct": 0,
-                    "adjustment": 0,
-                    "raw_score": 71
-                }
-            }
-        },
-        {
-            "uuid": "meme_102",
-            "symbol": "USELESS",
-            "name": "USELESS",
-            "type": "meme_coin",
-            "source": "meme_scanner",
-            "algorithm": "meme_scanner",
-            "direction": "long",
-            "entry_price": "0.089484",
-            "score": "71",
-            "confidence": "71",
-            "target_pct": "2.2",
-            "risk_pct": "1.5",
-            "pick_date": "2026-12-01 03:59:54",
-            "status": "active",
-            "collected_at": "2026-12-01 05:09:44",
-            "factors": {
-                "explosive_volume": {
-                    "score": 10,
-                    "max": 25,
-                    "vol_usd_24h": 11104897,
-                    "method": "aggregate"
-                },
-                "parabolic_momentum": {
-                    "score": 20,
-                    "max": 20,
-                    "mom_15m": 6.81,
-                    "mom_5m": 6.85
-                },
-                "rsi_hype_zone": {
-                    "score": 15,
-                    "max": 15,
-                    "rsi": 78.8
-                },
-                "social_proxy": {
-                    "score": 12,
-                    "max": 15,
-                    "velocity": 13.6,
-                    "mom_1h": 6.81,
-                    "vol_rank": 2,
-                    "method": "aggregate"
-                },
-                "volume_concentration": {
-                    "score": 3,
-                    "max": 10,
-                    "pct": 35.8,
-                    "method": "price_range"
-                },
-                "breakout_4h": {
-                    "score": 10,
-                    "max": 10,
-                    "breakout_pct": 3.75,
-                    "high_4h": 0.086253
-                },
-                "low_cap_bonus": {
-                    "score": 1,
-                    "max": 5,
-                    "vol_usd": 11104897
-                },
-                "volatility": {
-                    "atr": 0.00166764,
-                    "atr_pct": 1.86
-                },
-                "btc_regime": {
-                    "regime": "chop",
-                    "btc_trend_pct": 0,
-                    "adjustment": 0,
-                    "raw_score": 71
-                }
-            }
-        },
         {
             "uuid": "meme_103",
             "symbol": "USELESS",
@@ -301,7 +17,7 @@
             "risk_pct": "1.5",
             "pick_date": "2026-12-01 04:18:02",
             "status": "active",
-            "collected_at": "2026-12-01 05:09:44",
+            "collected_at": "2026-12-01 06:15:02",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
@@ -372,7 +88,7 @@
             "risk_pct": "1.5",
             "pick_date": "2026-12-01 04:23:40",
             "status": "active",
-            "collected_at": "2026-12-01 05:09:44",
+            "collected_at": "2026-12-01 06:15:02",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
@@ -440,9 +156,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-12-01 05:09:44",
+            "pick_date": "2026-12-01 06:15:02",
             "status": "active",
-            "collected_at": "2026-12-01 05:09:44"
+            "collected_at": "2026-12-01 06:15:02"
         }
     ]
 }
