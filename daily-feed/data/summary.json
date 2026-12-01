@@ -1,23 +1,15 @@
 {
-  "generated_at": "2026-11-30T19:09:18Z",
-  "date_display": "Monday, November 30, 2026",
+  "generated_at": "2026-12-01T13:01:31Z",
+  "date_display": "Tuesday, December 01, 2026",
   "quote": {
-    "text": "People who are crazy enough to think they can change the world are the ones who do.",
-    "author": "Rob Siltanen"
+    "text": "To be the best, you must be able to handle the worst.",
+    "author": "Wilson Kanadi"
   },
   "weather": {
-    "current_temp": 5.7,
-    "feels_like": 0.6,
-    "high": 7.6,
-    "low": 0.9,
-    "precipitation_mm": 0.0,
-    "weather_code": 3,
-    "weather_desc": "Overcast",
-    "jacket_needed": "yes",
-    "jacket_message": "Cold out there. A warm jacket is definitely needed."
+    "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=43.6532&longitude=-79.3832&current=temperature_2m,apparent_temperature,precipitation,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=America/Toronto&forecast_days=1"
   },
   "freebies": {
-    "count": 13,
+    "count": 15,
     "top_5": [
       {
         "id": "f1",
@@ -218,9 +210,33 @@
         "lat": 43.6725,
         "lng": -79.3869,
         "source_url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
+      },
+      {
+        "id": "w1",
+        "name": "Aga Khan Museum — FREE",
+        "description": "World-class Islamic art, stunning Fumihiko Maki architecture. Normally $20.",
+        "hours": "10am-5:30pm",
+        "address": "77 Wynford Dr",
+        "category": "museum",
+        "savings": 20,
+        "source_url": "https://agakhanmuseum.org/visit",
+        "lat": 43.7256,
+        "lng": -79.3329
+      },
+      {
+        "id": "w2",
+        "name": "ROM — FREE for College/University Students",
+        "description": "Royal Ontario Museum free with valid student ID. Normally $26.",
+        "hours": "All day",
+        "address": "100 Queens Park",
+        "category": "museum",
+        "savings": 26,
+        "source_url": "https://forums.redflagdeals.com/royal-ontario-museum-toronto-rom-free-tuesday-admission-college-university-students-2712456/",
+        "lat": 43.6677,
+        "lng": -79.3948
       }
     ],
-    "today_day": "monday",
+    "today_day": "tuesday",
     "link": "https://findtorontoevents.ca/fc/api/deals.php"
   },
   "financial": {
@@ -240,37 +256,8 @@
       "top_3": []
     },
     "recent_wins": {
-      "count": 2,
-      "trades": [
-        {
-          "symbol": "EURUSD",
-          "asset_class": "FOREX",
-          "algorithm": "RSI(2) Scalp",
-          "direction": "SHORT",
-          "entry_price": 1.09153,
-          "exit_price": 1.09068,
-          "realized_pnl": 0.02,
-          "realized_pct": 0.0779,
-          "hold_hours": 6.14,
-          "exit_reason": "max_hold",
-          "entry_time": "2026-11-24 01:38:08",
-          "exit_time": "2026-11-24 07:46:25"
-        },
-        {
-          "symbol": "GBPUSD",
-          "asset_class": "FOREX",
-          "algorithm": "RSI(2) Scalp",
-          "direction": "SHORT",
-          "entry_price": 1.30465,
-          "exit_price": 1.30412,
-          "realized_pnl": 0.01,
-          "realized_pct": 0.0406,
-          "hold_hours": 6.14,
-          "exit_reason": "max_hold",
-          "entry_time": "2026-11-24 01:38:08",
-          "exit_time": "2026-11-24 07:46:25"
-        }
-      ]
+      "count": 0,
+      "trades": []
     },
     "sports": {
       "available": false,
@@ -288,64 +275,64 @@
     "count": 10,
     "stories": [
       {
-        "title": "Ontario walks back policy requiring employers to pay for workers' uniforms",
+        "title": "Rush hour delays, eastbound service suspended due to unplanned track work: Metrolinx",
         "source": "",
-        "url": "https://www.cbc.ca/news/canada/toronto/ontario-reverse-worker-uniform-policy-9.7442033?cmp=rss",
-        "published": "2026-11-30 18:12:54"
+        "url": "https://www.cbc.ca/news/canada/toronto/metrolinx-lakeshore-east-trains-cancelled-9.7442915?cmp=rss",
+        "published": "2026-12-01 12:35:01"
       },
       {
-        "title": "Ontario food bank visits top 9 million as 1 in 4 working households seek help",
+        "title": "Tribunal orders action after years of water shortages at Puvirnituq health centre",
         "source": "",
-        "url": "https://www.durhamregion.com/news/ontario-foodbanks-record-demand-hunger-report/article_ffb0bcab-2ea0-51bb-a904-109d861dc3d6.html",
-        "published": "2026-11-30 18:00:00"
+        "url": "https://www.thespec.com/news/canada/tribunal-orders-action-after-years-of-water-shortages-at-puvirnituq-health-centre/article_e98b0be4-e099-5393-9326-06f45080ff3a.html",
+        "published": "2026-12-01 12:29:23"
       },
       {
-        "title": "Nominate Canada's Conservation Heroes Today: Deadline Approaches",
+        "title": "Military marches on with Iqaluit forward operating location",
         "source": "",
-        "url": "https://www.durhamregion.com/globenewswire/nominate-canada-s-conservation-heroes-today-deadline-approaches/article_419a1caa-ddeb-5af0-a900-90c8a9be4bdc.html",
-        "published": "2026-11-30 17:55:24"
+        "url": "https://www.thespec.com/news/canada/military-marches-on-with-iqaluit-forward-operating-location/article_3bdd9a2a-48d6-5079-abe2-b099e9a2d61e.html",
+        "published": "2026-12-01 12:23:51"
       },
       {
-        "title": "What is Masar Badil, group at the centre of disrupted Toronto event?",
+        "title": "Flight attendants reach tentative agreement with Canadian North",
         "source": "",
-        "url": "https://globalnews.ca/news/12171413/masar-badil-toronto-police-event/",
-        "published": "2026-11-30 17:34:39"
+        "url": "https://www.thespec.com/news/canada/flight-attendants-reach-tentative-agreement-with-canadian-north/article_4783c4d2-871f-5df8-a393-a509cd50f69a.html",
+        "published": "2026-12-01 12:22:21"
       },
       {
-        "title": "Ontario data centres to pay higher electricity rate under new industry framework",
+        "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead",
         "source": "",
-        "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927?cmp=rss",
-        "published": "2026-11-30 17:32:47"
+        "url": "https://www.thespec.com/news/world/africa/boat-carrying-migrants-capsizes-off-mauritania-with-at-least-50-dead/article_832b3ce6-3781-5029-ae76-eb3add7dc085.html",
+        "published": "2026-12-01 12:21:48"
       },
       {
-        "title": "How ambitious are Canadians compared to Americans?",
+        "title": "Our Advent calendar of garden wonders suggests 24 ways to connect with nature",
         "source": "",
-        "url": "https://dailyhive.com/toronto/canada-ranking-most-ambitious-countries",
-        "published": "2026-11-30 17:28:59"
+        "url": "https://www.thespec.com/news/our-advent-calendar-of-garden-wonders-suggests-24-ways-to-connect-with-nature/article_f057836a-8432-540e-ac3f-80e27b586500.html",
+        "published": "2026-12-01 12:20:34"
       },
       {
-        "title": "Fake tournament emails targeting Ontario hockey families prompt warnings from OPP, Alliance Hockey",
+        "title": "As multiple sex abuse cases hit Amish country, women urge leaders to protect victims",
         "source": "",
-        "url": "https://www.durhamregion.com/news/ontario-minor-hockey-scam-fake-tournament-emails-opp-warning/article_f29480b4-389f-517a-869a-b54c0b277c50.html",
-        "published": "2026-11-30 17:17:00"
+        "url": "https://www.thespec.com/news/world/as-multiple-sex-abuse-cases-hit-amish-country-women-urge-leaders-to-protect-victims/article_8e9dfc9a-d0c1-5530-9a02-15f4b1fc112c.html",
+        "published": "2026-12-01 12:01:36"
       },
       {
-        "title": "Blue Jays introduce players after agreeing to terms with Morejon, Taira and Chisholm",
+        "title": "Your investments are paying you every month. But are you getting ahead?",
         "source": "",
-        "url": "https://globalnews.ca/news/12171400/blue-jays-introduce-players-after-agreeing-to-terms-with-morejon-taira-and-chisholm/",
-        "published": "2026-11-30 17:16:17"
+        "url": "https://www.torontotoday.ca/spotlight/your-investments-are-paying-you-every-month-but-are-you-getting-ahead-13068832",
+        "published": "2026-12-01 12:00:00"
       },
       {
-        "title": "Anthem singer to get a do-over at Maple Leafs game tonight: 'Thank you all for being incredible'",
+        "title": "Ticketmaster reveals how it helps event organizers set dynamic prices",
         "source": "",
-        "url": "https://www.thestar.com/sports/leafs/anthem-singer-to-get-a-do-over-at-maple-leafs-game-tonight-thank-you-all-for-being-incredible/article_aa5a77fa-e317-4224-a582-583e76e0a45d.html",
-        "published": "2026-11-30 17:15:00"
+        "url": "https://www.torontotoday.ca/local/business-economy/ticketmaster-dynamic-pricing-13077433",
+        "published": "2026-12-01 12:00:00"
       },
       {
-        "title": "Where to get the best sufganiyot in Toronto",
+        "title": "Barrie dermatologist says young people don’t have to wait out acne",
         "source": "",
-        "url": "https://streetsoftoronto.com/uncategorized/where-to-get-the-best-sufganiyot-in-toronto/",
-        "published": "2026-11-30 17:08:14"
+        "url": "https://www.barrietoday.com/spotlight/barrie-dermatologist-says-young-people-dont-have-to-wait-out-acne-13062296",
+        "published": "2026-12-01 12:00:00"
       }
     ]
   }
