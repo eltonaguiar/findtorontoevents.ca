@@ -1539,12 +1539,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2026-12-16",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-01 16:19:33 EST",
+      "resolved_price": 231.03,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.28,
+      "pnl_dollar": -42.84
     },
     {
       "id": "Classic Momentum_stocks_ABBV_2026-11-25",
@@ -1655,12 +1655,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2026-12-16",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-01 16:19:33 EST",
+      "resolved_price": 94.585,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.62,
+      "pnl_dollar": -36.17
     },
     {
       "id": "Breakout Momentum_stocks_PG_2026-11-25",
@@ -2935,12 +2935,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2026-12-16",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-01 16:19:33 EST",
+      "resolved_price": 179.585,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 10.07,
+      "pnl_dollar": 100.7
     },
     {
       "id": "Bollinger MR_penny_stocks_MARA_2026-11-25",
@@ -6101,12 +6101,12 @@
       "generated_date": "2026-11-30",
       "expiry_date": "2027-01-11",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-01 16:19:33 EST",
+      "resolved_price": 2.6099,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.12,
+      "pnl_dollar": -61.19
     },
     {
       "id": "Earnings Drift_penny_stocks_RIOT_2026-11-30",
@@ -8073,15 +8073,15 @@
   ],
   "summary": {
     "total_picks": 277,
-    "open": 206,
-    "won": 46,
-    "lost": 25,
-    "win_rate": 64.8,
-    "avg_pnl_pct": 2.26,
-    "total_pnl_pct": 160.74,
+    "open": 202,
+    "won": 47,
+    "lost": 28,
+    "win_rate": 62.7,
+    "avg_pnl_pct": 2.09,
+    "total_pnl_pct": 156.79,
     "last_generate": "2026-12-01 14:40:25 EST",
-    "last_resolve": "2026-12-01 14:40:32 EST"
+    "last_resolve": "2026-12-01 16:19:33 EST"
   },
   "last_generate": "2026-12-01 14:40:25 EST",
-  "last_resolve": "2026-12-01 14:40:32 EST"
+  "last_resolve": "2026-12-01 16:19:33 EST"
 }
