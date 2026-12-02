@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-02 21:08:10",
-    "total_picks": 6,
+    "timestamp": "2026-12-02 22:08:23",
+    "total_picks": 8,
     "picks": [
         {
             "uuid": "meme_120",
@@ -17,7 +17,7 @@
             "risk_pct": "4",
             "pick_date": "2026-12-02 20:34:36",
             "status": "active",
-            "collected_at": "2026-12-02 21:08:10",
+            "collected_at": "2026-12-02 22:08:23",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -88,7 +88,7 @@
             "risk_pct": "4",
             "pick_date": "2026-12-02 20:46:42",
             "status": "active",
-            "collected_at": "2026-12-02 21:08:10",
+            "collected_at": "2026-12-02 22:08:23",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -159,7 +159,7 @@
             "risk_pct": "4",
             "pick_date": "2026-12-02 20:57:44",
             "status": "active",
-            "collected_at": "2026-12-02 21:08:10",
+            "collected_at": "2026-12-02 22:08:23",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -230,7 +230,7 @@
             "risk_pct": "4",
             "pick_date": "2026-12-02 21:01:30",
             "status": "active",
-            "collected_at": "2026-12-02 21:08:10",
+            "collected_at": "2026-12-02 22:08:23",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -287,6 +287,77 @@
             }
         },
         {
+            "uuid": "meme_125",
+            "symbol": "JOB",
+            "name": "JOB",
+            "type": "meme_coin",
+            "source": "meme_scanner",
+            "algorithm": "meme_scanner",
+            "direction": "long",
+            "entry_price": "0.00625485",
+            "score": "77",
+            "confidence": "77",
+            "target_pct": "10",
+            "risk_pct": "4",
+            "pick_date": "2026-12-02 21:09:36",
+            "status": "active",
+            "collected_at": "2026-12-02 22:08:23",
+            "factors": {
+                "explosive_volume": {
+                    "score": 6,
+                    "max": 25,
+                    "vol_usd_24h": 3460852,
+                    "method": "aggregate"
+                },
+                "parabolic_momentum": {
+                    "score": 20,
+                    "max": 20,
+                    "mom_15m": 62.51,
+                    "mom_5m": 52.37
+                },
+                "rsi_hype_zone": {
+                    "score": 15,
+                    "max": 15,
+                    "rsi": 69
+                },
+                "social_proxy": {
+                    "score": 15,
+                    "max": 15,
+                    "velocity": 93.8,
+                    "mom_1h": 62.51,
+                    "vol_rank": 1.5,
+                    "method": "aggregate"
+                },
+                "volume_concentration": {
+                    "score": 8,
+                    "max": 10,
+                    "pct": 53.9,
+                    "method": "price_range"
+                },
+                "breakout_4h": {
+                    "score": 10,
+                    "max": 10,
+                    "breakout_pct": 23.91,
+                    "high_4h": 0.00504778
+                },
+                "low_cap_bonus": {
+                    "score": 3,
+                    "max": 5,
+                    "vol_usd": 3460852
+                },
+                "volatility": {
+                    "atr": 0.00047676,
+                    "atr_pct": 7.62
+                },
+                "btc_regime": {
+                    "regime": "chop",
+                    "btc_trend_pct": 0,
+                    "adjustment": 0,
+                    "raw_score": 77
+                }
+            }
+        },
+        {
             "uuid": "meme_124",
             "symbol": "SI",
             "name": "SI",
@@ -301,7 +372,7 @@
             "risk_pct": "3",
             "pick_date": "2026-12-02 21:01:30",
             "status": "active",
-            "collected_at": "2026-12-02 21:08:10",
+            "collected_at": "2026-12-02 22:08:23",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -358,6 +429,77 @@
             }
         },
         {
+            "uuid": "meme_126",
+            "symbol": "SI",
+            "name": "SI",
+            "type": "meme_coin",
+            "source": "meme_scanner",
+            "algorithm": "meme_scanner",
+            "direction": "long",
+            "entry_price": "0.02044674",
+            "score": "72",
+            "confidence": "72",
+            "target_pct": "6",
+            "risk_pct": "3",
+            "pick_date": "2026-12-02 21:09:36",
+            "status": "active",
+            "collected_at": "2026-12-02 22:08:23",
+            "factors": {
+                "explosive_volume": {
+                    "score": 6,
+                    "max": 25,
+                    "vol_usd_24h": 5265929,
+                    "method": "aggregate"
+                },
+                "parabolic_momentum": {
+                    "score": 20,
+                    "max": 20,
+                    "mom_15m": 37.02,
+                    "mom_5m": 52.98
+                },
+                "rsi_hype_zone": {
+                    "score": 15,
+                    "max": 15,
+                    "rsi": 69.4
+                },
+                "social_proxy": {
+                    "score": 15,
+                    "max": 15,
+                    "velocity": 55.5,
+                    "mom_1h": 37.02,
+                    "vol_rank": 1.5,
+                    "method": "aggregate"
+                },
+                "volume_concentration": {
+                    "score": 5,
+                    "max": 10,
+                    "pct": 49.6,
+                    "method": "price_range"
+                },
+                "breakout_4h": {
+                    "score": 10,
+                    "max": 10,
+                    "breakout_pct": 19.75,
+                    "high_4h": 0.01707443
+                },
+                "low_cap_bonus": {
+                    "score": 1,
+                    "max": 5,
+                    "vol_usd": 5265929
+                },
+                "volatility": {
+                    "atr": 0.00126245,
+                    "atr_pct": 6.17
+                },
+                "btc_regime": {
+                    "regime": "chop",
+                    "btc_trend_pct": 0,
+                    "adjustment": 0,
+                    "raw_score": 72
+                }
+            }
+        },
+        {
             "uuid": "sports_actionnet_290575_02552d3c116b8a96f9ff0001b6ae661c",
             "symbol": "Montreal Canadiens vs Buffalo Sabres",
             "name": "Under 6.50",
@@ -369,9 +511,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-12-02 21:08:10",
+            "pick_date": "2026-12-02 22:08:23",
             "status": "active",
-            "collected_at": "2026-12-02 21:08:10"
+            "collected_at": "2026-12-02 22:08:23"
         }
     ]
 }
