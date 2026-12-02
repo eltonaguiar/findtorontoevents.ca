@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-02T01:06:53Z",
-  "date_display": "Tuesday, December 01, 2026",
+  "generated_at": "2026-12-02T13:01:38Z",
+  "date_display": "Wednesday, December 02, 2026",
   "quote": {
-    "text": "To be the best, you must be able to handle the worst.",
-    "author": "Wilson Kanadi"
+    "text": "Opportunities don't happen. You create them.",
+    "author": "Chris Grosser"
   },
   "weather": {
-    "current_temp": 3.5,
-    "feels_like": -0.4,
-    "high": 5.5,
-    "low": 0.7,
-    "precipitation_mm": 0.0,
-    "weather_code": 3,
-    "weather_desc": "Overcast",
-    "jacket_needed": "yes",
-    "jacket_message": "Cold out there. A warm jacket is definitely needed."
+    "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
   },
   "freebies": {
     "count": 16,
@@ -295,8 +287,68 @@
     }
   },
   "news": {
-    "count": 0,
-    "stories": [],
-    "error": "HTTPSConnectionPool(host='findtorontoevents.ca', port=443): Read timed out. (read timeout=15)"
+    "count": 10,
+    "stories": [
+      {
+        "title": "Bao House opening restaurants in Vaughan, Markham. Here's what you need to know",
+        "source": "",
+        "url": "https://www.yorkregion.com/things-to-do/food-and-drink/bao-house-opening-vaughan-and-markham-locations-this-month/article_e6d16eaf-bb16-5856-a74b-be47ab094b15.html",
+        "published": "2026-12-02 11:30:00"
+      },
+      {
+        "title": "Portion of Church Street closed for Stouffville Main Street construction",
+        "source": "",
+        "url": "https://www.yorkregion.com/news/church-street-closed-for-stouffville-main-street-work/article_515a3362-1962-5cab-af15-f293651aec24.html",
+        "published": "2026-12-02 11:30:00"
+      },
+      {
+        "title": "Mike Leigh believes 'Tender Loving Care' is his last movie. If so, it's some capstone.",
+        "source": "",
+        "url": "https://www.thestar.com/entertainment/movies/mike-leigh-believes-tender-loving-care-is-his-last-movie-if-so-it-s-some-capstone/article_5c9fe4b8-c06e-5534-a746-12dafd34e616.html",
+        "published": "2026-12-02 11:05:08"
+      },
+      {
+        "title": "York Region highway closures for planned roadwork on Dec. 2",
+        "source": "",
+        "url": "https://www.yorkregion.com/news/york-region-highway-closures-for-planned-roadwork-on-dec-2/article_d76629ca-a654-53d4-a2b6-f14367ded06b.html",
+        "published": "2026-12-02 11:01:45"
+      },
+      {
+        "title": "Toronto highway closures for planned roadwork on Dec. 2",
+        "source": "",
+        "url": "https://www.thestar.com/news/gta/highway-closures/toronto-highway-closures-for-planned-roadwork-on-dec-2/article_d15529a6-d129-5f76-a996-a6b0f2e452ac.html",
+        "published": "2026-12-02 11:01:40"
+      },
+      {
+        "title": "Late Canadian author Alan Bradley's kid sleuth Flavia finally makes it to the screen",
+        "source": "",
+        "url": "https://www.thestar.com/entertainment/movies/late-canadian-author-alan-bradley-s-kid-sleuth-flavia-finally-makes-it-to-the-screen/article_4f41b36a-96ae-512f-a216-3e08c72ea965.html",
+        "published": "2026-12-02 11:00:08"
+      },
+      {
+        "title": "Support, don’t judge: Parry Sound social services share ways to identify gender-based violence, help victims",
+        "source": "",
+        "url": "https://www.yorkregion.com/news/parrysound-social-service-tips-help-ipv-victims/article_8a154a9b-19e0-5373-bc5a-ad439c82f10c.html",
+        "published": "2026-12-02 11:00:00"
+      },
+      {
+        "title": "Ontario Line cost rises again with new contract taking total price tag to $37B",
+        "source": "",
+        "url": "https://www.cbc.ca/news/canada/toronto/ontario-line-cost-increase-new-contract-9.7444129?cmp=rss",
+        "published": "2026-12-02 10:34:54"
+      },
+      {
+        "title": "Ontario youth gambling concerns: What to do if your child receives a gifted lottery ticket",
+        "source": "",
+        "url": "https://www.yorkregion.com/news/olg-christmas-lottery-tickets-not-for-kids/article_1dc41f8a-992f-5ffb-acff-bc5598cbb2db.html",
+        "published": "2026-12-02 10:30:00"
+      },
+      {
+        "title": "Ontario youth gambling concerns: What to do if your child receives a gifted lottery ticket",
+        "source": "",
+        "url": "https://www.durhamregion.com/news/olg-christmas-lottery-tickets-not-for-kids/article_ddc25b85-24a5-5573-8efb-9fd993f58ae7.html",
+        "published": "2026-12-02 10:30:00"
+      }
+    ]
   }
 }
