@@ -1,7 +1,78 @@
 {
-    "timestamp": "2026-12-02 20:30:08",
-    "total_picks": 5,
+    "timestamp": "2026-12-02 20:42:40",
+    "total_picks": 6,
     "picks": [
+        {
+            "uuid": "meme_120",
+            "symbol": "JOB",
+            "name": "JOB",
+            "type": "meme_coin",
+            "source": "meme_scanner",
+            "algorithm": "meme_scanner",
+            "direction": "long",
+            "entry_price": "0.00627508",
+            "score": "77",
+            "confidence": "77",
+            "target_pct": "10",
+            "risk_pct": "4",
+            "pick_date": "2026-12-02 20:34:36",
+            "status": "active",
+            "collected_at": "2026-12-02 20:42:40",
+            "factors": {
+                "explosive_volume": {
+                    "score": 6,
+                    "max": 25,
+                    "vol_usd_24h": 3455747,
+                    "method": "aggregate"
+                },
+                "parabolic_momentum": {
+                    "score": 20,
+                    "max": 20,
+                    "mom_15m": 62.51,
+                    "mom_5m": 52.37
+                },
+                "rsi_hype_zone": {
+                    "score": 15,
+                    "max": 15,
+                    "rsi": 69
+                },
+                "social_proxy": {
+                    "score": 15,
+                    "max": 15,
+                    "velocity": 93.8,
+                    "mom_1h": 62.51,
+                    "vol_rank": 1.5,
+                    "method": "aggregate"
+                },
+                "volume_concentration": {
+                    "score": 8,
+                    "max": 10,
+                    "pct": 53.9,
+                    "method": "price_range"
+                },
+                "breakout_4h": {
+                    "score": 10,
+                    "max": 10,
+                    "breakout_pct": 24.31,
+                    "high_4h": 0.00504778
+                },
+                "low_cap_bonus": {
+                    "score": 3,
+                    "max": 5,
+                    "vol_usd": 3455747
+                },
+                "volatility": {
+                    "atr": 0.00047676,
+                    "atr_pct": 7.6
+                },
+                "btc_regime": {
+                    "regime": "chop",
+                    "btc_trend_pct": 0,
+                    "adjustment": 0,
+                    "raw_score": 77
+                }
+            }
+        },
         {
             "uuid": "meme_116",
             "symbol": "BELIEVE",
@@ -17,7 +88,7 @@
             "risk_pct": "2.9",
             "pick_date": "2026-12-02 18:48:08",
             "status": "active",
-            "collected_at": "2026-12-02 20:30:08",
+            "collected_at": "2026-12-02 20:42:40",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -88,7 +159,7 @@
             "risk_pct": "2.9",
             "pick_date": "2026-12-02 18:59:56",
             "status": "active",
-            "collected_at": "2026-12-02 20:30:08",
+            "collected_at": "2026-12-02 20:42:40",
             "factors": {
                 "explosive_volume": {
                     "score": 6,
@@ -159,7 +230,7 @@
             "risk_pct": "2",
             "pick_date": "2026-12-02 18:48:08",
             "status": "active",
-            "collected_at": "2026-12-02 20:30:08",
+            "collected_at": "2026-12-02 20:42:40",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
@@ -230,7 +301,7 @@
             "risk_pct": "2",
             "pick_date": "2026-12-02 18:59:56",
             "status": "active",
-            "collected_at": "2026-12-02 20:30:08",
+            "collected_at": "2026-12-02 20:42:40",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
@@ -298,9 +369,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-12-02 20:30:08",
+            "pick_date": "2026-12-02 20:42:40",
             "status": "active",
-            "collected_at": "2026-12-02 20:30:08"
+            "collected_at": "2026-12-02 20:42:40"
         }
     ]
 }
