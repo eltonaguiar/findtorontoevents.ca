@@ -3076,12 +3076,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2027-01-06",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-02 16:19:08 EST",
+      "resolved_price": 2.5375,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.14,
+      "pnl_dollar": -51.4
     },
     {
       "id": "Value + Quality_penny_stocks_RIVN_2026-11-25",
@@ -9784,12 +9784,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-02-03",
       "hold_days_max": 63,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-02 16:19:08 EST",
+      "resolved_price": 0.0006,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -16.32,
+      "pnl_dollar": -163.22
     },
     {
       "id": "Value + Quality_meme_coins_DOGE-USD_2026-12-02",
@@ -9975,15 +9975,15 @@
   ],
   "summary": {
     "total_picks": 342,
-    "open": 258,
+    "open": 256,
     "won": 48,
-    "lost": 36,
-    "win_rate": 57.1,
-    "avg_pnl_pct": 1.68,
-    "total_pnl_pct": 141.44,
+    "lost": 38,
+    "win_rate": 55.8,
+    "avg_pnl_pct": 1.4,
+    "total_pnl_pct": 119.98,
     "last_generate": "2026-12-02 14:44:11 EST",
-    "last_resolve": "2026-12-02 14:44:17 EST"
+    "last_resolve": "2026-12-02 16:19:08 EST"
   },
   "last_generate": "2026-12-02 14:44:11 EST",
-  "last_resolve": "2026-12-02 14:44:17 EST"
+  "last_resolve": "2026-12-02 16:19:08 EST"
 }
