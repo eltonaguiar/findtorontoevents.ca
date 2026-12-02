@@ -1995,12 +1995,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2027-01-06",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-02 00:41:15 EST",
+      "resolved_price": 299.975,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 10.13,
+      "pnl_dollar": 101.27
     },
     {
       "id": "Dividend Aristocrats_stocks_HD_2026-11-25",
@@ -8073,15 +8073,15 @@
   ],
   "summary": {
     "total_picks": 277,
-    "open": 199,
-    "won": 47,
+    "open": 198,
+    "won": 48,
     "lost": 31,
-    "win_rate": 60.3,
-    "avg_pnl_pct": 1.83,
-    "total_pnl_pct": 142.96,
+    "win_rate": 60.8,
+    "avg_pnl_pct": 1.94,
+    "total_pnl_pct": 153.09,
     "last_generate": "2026-12-01 14:40:25 EST",
-    "last_resolve": "2026-12-01 20:17:27 EST"
+    "last_resolve": "2026-12-02 00:41:15 EST"
   },
   "last_generate": "2026-12-01 14:40:25 EST",
-  "last_resolve": "2026-12-01 20:17:27 EST"
+  "last_resolve": "2026-12-02 00:41:15 EST"
 }
