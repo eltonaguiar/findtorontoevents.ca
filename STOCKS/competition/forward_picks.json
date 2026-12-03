@@ -8992,12 +8992,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-01-13",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-03 20:15:19 EST",
+      "resolved_price": 0.0558,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.26,
+      "pnl_dollar": -52.63
     },
     {
       "id": "Trend Following_forex_UUP_2026-12-02",
@@ -9812,12 +9812,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-01-13",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-03 20:15:19 EST",
+      "resolved_price": 0.0558,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.26,
+      "pnl_dollar": -52.63
     },
     {
       "id": "Earnings Drift_meme_coins_MEME-USD_2026-12-02",
@@ -10252,12 +10252,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-03 20:15:19 EST",
+      "resolved_price": 181.24,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 5.62,
+      "pnl_dollar": 56.24
     },
     {
       "id": "Bollinger MR_stocks_MSFT_2026-12-03",
@@ -10338,12 +10338,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-06",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-03 20:15:19 EST",
+      "resolved_price": 181.24,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 5.62,
+      "pnl_dollar": 56.24
     },
     {
       "id": "Quality Compounders_stocks_COST_2026-12-03",
@@ -11066,12 +11066,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-06",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-03 20:15:19 EST",
+      "resolved_price": 0.8612,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.33,
+      "pnl_dollar": -23.25
     },
     {
       "id": "Value + Quality_crypto_BTC-USD_2026-12-03",
@@ -12272,15 +12272,15 @@
   ],
   "summary": {
     "total_picks": 421,
-    "open": 319,
-    "won": 50,
-    "lost": 52,
-    "win_rate": 49.0,
-    "avg_pnl_pct": 0.34,
-    "total_pnl_pct": 35.12,
+    "open": 314,
+    "won": 52,
+    "lost": 55,
+    "win_rate": 48.6,
+    "avg_pnl_pct": 0.31,
+    "total_pnl_pct": 33.51,
     "last_generate": "2026-12-03 14:44:41 EST",
-    "last_resolve": "2026-12-03 16:19:10 EST"
+    "last_resolve": "2026-12-03 20:15:19 EST"
   },
   "last_generate": "2026-12-03 14:44:41 EST",
-  "last_resolve": "2026-12-03 16:19:10 EST"
+  "last_resolve": "2026-12-03 20:15:19 EST"
 }
