@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02T15:00:06Z",
+  "generated_at": "2026-12-03T02:02:25Z",
   "date_display": "Wednesday, December 02, 2026",
   "quote": {
     "text": "Opportunities don't happen. You create them.",
     "author": "Chris Grosser"
   },
   "weather": {
-    "current_temp": 5.9,
-    "feels_like": 3.0,
-    "high": 6.9,
+    "current_temp": 4.4,
+    "feels_like": 0.6,
+    "high": 7.9,
     "low": 0.7,
     "precipitation_mm": 0.0,
-    "weather_code": 0,
-    "weather_desc": "Clear sky",
+    "weather_code": 3,
+    "weather_desc": "Overcast",
     "jacket_needed": "yes",
     "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
-    "count": 16,
+    "count": 14,
     "top_5": [
       {
         "id": "f1",
@@ -220,31 +220,19 @@
         "source_url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
       },
       {
-        "id": "w3",
-        "name": "Art Gallery of Ontario (AGO) — FREE",
-        "description": "95,000+ works, Frank Gehry Galleria Italia. Normally $25.",
-        "hours": "6pm-9pm",
-        "address": "317 Dundas St W",
+        "id": "w7",
+        "name": "Bata Shoe Museum — Pay What You Can",
+        "description": "13,000+ shoes spanning 4,500 years. Normally $14.",
+        "hours": "5pm-8pm",
+        "address": "327 Bloor St W",
         "category": "museum",
-        "savings": 25,
-        "source_url": "https://ago.ca/visit",
-        "lat": 43.6536,
-        "lng": -79.3925
-      },
-      {
-        "id": "w4",
-        "name": "Gardiner Museum — FREE",
-        "description": "Ceramics museum. Normally $15.",
-        "hours": "4pm-9pm",
-        "address": "111 Queens Park",
-        "category": "museum",
-        "savings": 15,
-        "source_url": "https://www.gardinermuseum.on.ca/visit/",
-        "lat": 43.6683,
-        "lng": -79.3935
+        "savings": 14,
+        "source_url": "https://batashoemuseum.ca/visit/",
+        "lat": 43.6673,
+        "lng": -79.4002
       }
     ],
-    "today_day": "wednesday",
+    "today_day": "thursday",
     "link": "https://findtorontoevents.ca/fc/api/deals.php"
   },
   "financial": {
@@ -295,8 +283,68 @@
     }
   },
   "news": {
-    "count": 0,
-    "stories": [],
-    "error": "HTTPSConnectionPool(host='findtorontoevents.ca', port=443): Read timed out. (read timeout=15)"
+    "count": 10,
+    "stories": [
+      {
+        "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+        "source": "",
+        "url": "https://www.torontotoday.ca/world-news/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds-13087140",
+        "published": "2026-12-03 01:22:23"
+      },
+      {
+        "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+        "source": "",
+        "url": "https://www.barrietoday.com/world-news/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds-13087140",
+        "published": "2026-12-03 01:22:23"
+      },
+      {
+        "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+        "source": "",
+        "url": "https://www.torontotoday.ca/world-news/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules-13087029",
+        "published": "2026-12-03 01:16:24"
+      },
+      {
+        "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+        "source": "",
+        "url": "https://www.barrietoday.com/world-news/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules-13087029",
+        "published": "2026-12-03 01:16:24"
+      },
+      {
+        "title": "'Strain' on infrastructure puts giant tower plan on hold for now",
+        "source": "",
+        "url": "https://www.barrietoday.com/local-news/strain-on-infrastructure-puts-giant-tower-plan-on-hold-for-now-13087248",
+        "published": "2026-12-03 01:05:00"
+      },
+      {
+        "title": "Conservative house leader says B.C. legislature will return to full in-person debates",
+        "source": "",
+        "url": "https://www.barrietoday.com/national-news/conservative-house-leader-says-bc-legislature-will-return-to-full-in-person-debates-13084743",
+        "published": "2026-12-03 01:01:07"
+      },
+      {
+        "title": "Conservative house leader says B.C. legislature will return to full in-person debates",
+        "source": "",
+        "url": "https://www.torontotoday.ca/national-news/conservative-house-leader-says-bc-legislature-will-return-to-full-in-person-debates-13084743",
+        "published": "2026-12-03 01:01:07"
+      },
+      {
+        "title": "This new train service from Toronto takes you to beautiful little villages and lakeside towns",
+        "source": "",
+        "url": "https://www.narcity.com/toronto/ontario-northlander-train-service-toronto-muskoka",
+        "published": "2026-12-03 01:00:01"
+      },
+      {
+        "title": "Trade negotiator says interim deal possible after U.S. midterms sent clear message",
+        "source": "",
+        "url": "https://www.barrietoday.com/national-news/trade-negotiator-says-interim-deal-possible-after-us-midterms-sent-clear-message-13084429",
+        "published": "2026-12-03 00:46:46"
+      },
+      {
+        "title": "Trade negotiator says interim deal possible after U.S. midterms sent clear message",
+        "source": "",
+        "url": "https://www.torontotoday.ca/national-news/trade-negotiator-says-interim-deal-possible-after-us-midterms-sent-clear-message-13084429",
+        "published": "2026-12-03 00:46:46"
+      }
+    ]
   }
 }
