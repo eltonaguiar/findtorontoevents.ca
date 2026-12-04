@@ -10982,12 +10982,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 04:13:34 EST",
+      "resolved_price": 0.8435,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.33,
+      "pnl_dollar": -43.33
     },
     {
       "id": "Short-Term Reversal_crypto_BTC-USD_2026-12-03",
@@ -11208,12 +11208,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-24",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 04:13:34 EST",
+      "resolved_price": 0.8435,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.33,
+      "pnl_dollar": -43.33
     },
     {
       "id": "Meta Learner_crypto_BNB-USD_2026-12-03",
@@ -12272,15 +12272,15 @@
   ],
   "summary": {
     "total_picks": 421,
-    "open": 314,
+    "open": 312,
     "won": 52,
-    "lost": 55,
-    "win_rate": 48.6,
-    "avg_pnl_pct": 0.31,
-    "total_pnl_pct": 33.51,
+    "lost": 57,
+    "win_rate": 47.7,
+    "avg_pnl_pct": 0.23,
+    "total_pnl_pct": 24.85,
     "last_generate": "2026-12-03 14:44:41 EST",
-    "last_resolve": "2026-12-04 00:49:19 EST"
+    "last_resolve": "2026-12-04 04:13:34 EST"
   },
   "last_generate": "2026-12-03 14:44:41 EST",
-  "last_resolve": "2026-12-04 00:49:19 EST"
+  "last_resolve": "2026-12-04 04:13:34 EST"
 }
