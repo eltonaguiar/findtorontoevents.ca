@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-04 13:10:26",
+    "timestamp": "2026-12-04 13:21:34",
     "total_picks": 3,
     "picks": [
         {
@@ -17,7 +17,7 @@
             "risk_pct": "2.2",
             "pick_date": "2026-12-04 12:34:24",
             "status": "active",
-            "collected_at": "2026-12-04 13:10:26",
+            "collected_at": "2026-12-04 13:21:34",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
@@ -88,7 +88,7 @@
             "risk_pct": "2.1",
             "pick_date": "2026-12-04 12:55:57",
             "status": "active",
-            "collected_at": "2026-12-04 13:10:26",
+            "collected_at": "2026-12-04 13:21:34",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
@@ -156,9 +156,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-12-04 13:10:26",
+            "pick_date": "2026-12-04 13:21:34",
             "status": "active",
-            "collected_at": "2026-12-04 13:10:26"
+            "collected_at": "2026-12-04 13:21:34"
         }
     ]
 }
