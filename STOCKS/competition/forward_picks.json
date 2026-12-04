@@ -3365,12 +3365,12 @@
       "generated_date": "2026-11-26",
       "expiry_date": "2027-01-07",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 0.0537,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.01,
+      "pnl_dollar": -60.07
     },
     {
       "id": "Value + Quality_crypto_ETH-USD_2026-11-26",
@@ -3565,12 +3565,12 @@
       "generated_date": "2026-11-26",
       "expiry_date": "2027-01-07",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 0.0537,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.01,
+      "pnl_dollar": -60.07
     },
     {
       "id": "Classic Momentum_stocks_TMO_2026-11-27",
@@ -6911,12 +6911,12 @@
       "generated_date": "2026-12-01",
       "expiry_date": "2027-01-12",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 284.18,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.2,
+      "pnl_dollar": -41.98
     },
     {
       "id": "Consecutive Beats_stocks_TSLA_2026-12-01",
@@ -6998,12 +6998,12 @@
       "generated_date": "2026-12-01",
       "expiry_date": "2027-01-12",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 284.18,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.2,
+      "pnl_dollar": -41.98
     },
     {
       "id": "ML Ranker_stocks_HD_2026-12-01",
@@ -9463,12 +9463,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-01-13",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 2.41,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.3,
+      "pnl_dollar": -53.05
     },
     {
       "id": "Earnings Drift_penny_stocks_RIOT_2026-12-02",
@@ -10924,12 +10924,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -8.0,
+      "pnl_dollar": -79.98
     },
     {
       "id": "Bollinger MR_crypto_SOL-USD_2026-12-03",
@@ -10953,12 +10953,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 61.8,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.97,
+      "pnl_dollar": -69.7
     },
     {
       "id": "Bollinger MR_crypto_XRP-USD_2026-12-03",
@@ -11094,12 +11094,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2027-01-14",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -8.0,
+      "pnl_dollar": -79.98
     },
     {
       "id": "Value + Quality_crypto_BNB-USD_2026-12-03",
@@ -11122,12 +11122,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2027-01-14",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 480.44,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.67,
+      "pnl_dollar": -66.69
     },
     {
       "id": "Value + Quality_crypto_ETH-USD_2026-12-03",
@@ -11179,12 +11179,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-24",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -8.0,
+      "pnl_dollar": -79.98
     },
     {
       "id": "Meta Learner_crypto_XRP-USD_2026-12-03",
@@ -11237,12 +11237,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-24",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 480.44,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.67,
+      "pnl_dollar": -66.69
     },
     {
       "id": "Trend Following_forex_UUP_2026-12-03",
@@ -11879,12 +11879,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2027-01-14",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 2.41,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.11,
+      "pnl_dollar": -51.14
     },
     {
       "id": "Earnings Drift_penny_stocks_RIOT_2026-12-03",
@@ -13047,12 +13047,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-18",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 410.16,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.02,
+      "pnl_dollar": -30.17
     },
     {
       "id": "Meta Learner_stocks_PG_2026-12-04",
@@ -13163,12 +13163,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-09",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 0.7722,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.32,
+      "pnl_dollar": -53.21
     },
     {
       "id": "Bollinger MR_crypto_SOL-USD_2026-12-04",
@@ -13192,12 +13192,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-09",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 61.8,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.13,
+      "pnl_dollar": -51.27
     },
     {
       "id": "Bollinger MR_crypto_BTC-USD_2026-12-04",
@@ -13221,12 +13221,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-09",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.69,
+      "pnl_dollar": -56.88
     },
     {
       "id": "Short-Term Reversal_crypto_BTC-USD_2026-12-04",
@@ -13249,12 +13249,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-07",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.69,
+      "pnl_dollar": -56.88
     },
     {
       "id": "Short-Term Reversal_crypto_XRP-USD_2026-12-04",
@@ -13277,12 +13277,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-07",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 0.7722,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.32,
+      "pnl_dollar": -53.21
     },
     {
       "id": "Short-Term Reversal_crypto_BNB-USD_2026-12-04",
@@ -13305,12 +13305,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-07",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 480.44,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.76,
+      "pnl_dollar": -47.62
     },
     {
       "id": "Value + Quality_crypto_BTC-USD_2026-12-04",
@@ -13333,12 +13333,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.69,
+      "pnl_dollar": -56.88
     },
     {
       "id": "Value + Quality_crypto_BNB-USD_2026-12-04",
@@ -13418,12 +13418,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-25",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 0.7722,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.32,
+      "pnl_dollar": -53.21
     },
     {
       "id": "Meta Learner_crypto_BTC-USD_2026-12-04",
@@ -13447,12 +13447,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-25",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 48492.6289,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.69,
+      "pnl_dollar": -56.88
     },
     {
       "id": "Meta Learner_crypto_SOL-USD_2026-12-04",
@@ -13476,12 +13476,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-25",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 61.8,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.13,
+      "pnl_dollar": -51.27
     },
     {
       "id": "Trend Following_forex_UUP_2026-12-04",
@@ -13918,12 +13918,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-07",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 10.2711,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.28,
+      "pnl_dollar": -42.77
     },
     {
       "id": "Short-Term Reversal_penny_stocks_NIO_2026-12-04",
@@ -14060,12 +14060,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 31.48,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -7.86,
+      "pnl_dollar": -78.56
     },
     {
       "id": "Earnings Drift_penny_stocks_PLTR_2026-12-04",
@@ -14176,12 +14176,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 31.48,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -7.86,
+      "pnl_dollar": -78.56
     },
     {
       "id": "ML Ranker_penny_stocks_RIOT_2026-12-04",
@@ -14242,12 +14242,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-18",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-04 20:12:40 EST",
+      "resolved_price": 177.88,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.26,
+      "pnl_dollar": -32.57
     },
     {
       "id": "Meta Learner_penny_stocks_RIOT_2026-12-04",
@@ -14457,15 +14457,15 @@
   ],
   "summary": {
     "total_picks": 496,
-    "open": 357,
+    "open": 330,
     "won": 56,
-    "lost": 83,
-    "win_rate": 40.3,
-    "avg_pnl_pct": -0.67,
-    "total_pnl_pct": -92.75,
+    "lost": 110,
+    "win_rate": 33.7,
+    "avg_pnl_pct": -1.49,
+    "total_pnl_pct": -247.91,
     "last_generate": "2026-12-04 14:37:36 EST",
-    "last_resolve": "2026-12-04 16:15:14 EST"
+    "last_resolve": "2026-12-04 20:12:40 EST"
   },
   "last_generate": "2026-12-04 14:37:36 EST",
-  "last_resolve": "2026-12-04 16:15:14 EST"
+  "last_resolve": "2026-12-04 20:12:40 EST"
 }
