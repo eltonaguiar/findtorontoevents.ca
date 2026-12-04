@@ -1,69 +1,69 @@
 {
-    "timestamp": "2026-12-04 12:09:13",
+    "timestamp": "2026-12-04 13:06:55",
     "total_picks": 3,
     "picks": [
         {
-            "uuid": "meme_132",
-            "symbol": "BULLA",
-            "name": "BULLA",
+            "uuid": "meme_133",
+            "symbol": "VINE",
+            "name": "VINE",
             "type": "meme_coin",
             "source": "meme_scanner",
             "algorithm": "meme_scanner",
             "direction": "long",
-            "entry_price": "0.070566",
+            "entry_price": "0.00849329",
             "score": "79",
             "confidence": "79",
-            "target_pct": "8.7",
-            "risk_pct": "4",
-            "pick_date": "2026-12-04 10:26:28",
+            "target_pct": "4.1",
+            "risk_pct": "2.2",
+            "pick_date": "2026-12-04 12:34:24",
             "status": "active",
-            "collected_at": "2026-12-04 12:09:13",
+            "collected_at": "2026-12-04 13:06:55",
             "factors": {
                 "explosive_volume": {
                     "score": 10,
                     "max": 25,
-                    "vol_usd_24h": 13348793,
+                    "vol_usd_24h": 10446683,
                     "method": "aggregate"
                 },
                 "parabolic_momentum": {
                     "score": 20,
                     "max": 20,
-                    "mom_15m": 50.21,
-                    "mom_5m": 52.17
+                    "mom_15m": 11.01,
+                    "mom_5m": 13.33
                 },
                 "rsi_hype_zone": {
                     "score": 15,
                     "max": 15,
-                    "rsi": 76.9
+                    "rsi": 78.4
                 },
                 "social_proxy": {
                     "score": 15,
                     "max": 15,
-                    "velocity": 100.4,
-                    "mom_1h": 50.21,
+                    "velocity": 22,
+                    "mom_1h": 11.01,
                     "vol_rank": 2,
                     "method": "aggregate"
                 },
                 "volume_concentration": {
                     "score": 8,
                     "max": 10,
-                    "pct": 50.1,
+                    "pct": 56.3,
                     "method": "price_range"
                 },
                 "breakout_4h": {
                     "score": 10,
                     "max": 10,
-                    "breakout_pct": 9.97,
-                    "high_4h": 0.064167
+                    "breakout_pct": 15.46,
+                    "high_4h": 0.00735609
                 },
                 "low_cap_bonus": {
                     "score": 1,
                     "max": 5,
-                    "vol_usd": 13348793
+                    "vol_usd": 10446683
                 },
                 "volatility": {
-                    "atr": 0.0041077,
-                    "atr_pct": 5.82
+                    "atr": 0.00023481,
+                    "atr_pct": 2.76
                 },
                 "btc_regime": {
                     "regime": "chop",
@@ -74,73 +74,73 @@
             }
         },
         {
-            "uuid": "meme_131",
-            "symbol": "BULLA",
-            "name": "BULLA",
+            "uuid": "meme_134",
+            "symbol": "VINE",
+            "name": "VINE",
             "type": "meme_coin",
             "source": "meme_scanner",
             "algorithm": "meme_scanner",
             "direction": "long",
-            "entry_price": "0.074351",
-            "score": "75",
-            "confidence": "75",
-            "target_pct": "8.3",
-            "risk_pct": "4",
-            "pick_date": "2026-12-04 10:14:08",
+            "entry_price": "0.00882737",
+            "score": "79",
+            "confidence": "79",
+            "target_pct": "4",
+            "risk_pct": "2.1",
+            "pick_date": "2026-12-04 12:55:57",
             "status": "active",
-            "collected_at": "2026-12-04 12:09:13",
+            "collected_at": "2026-12-04 13:06:55",
             "factors": {
                 "explosive_volume": {
-                    "score": 6,
+                    "score": 10,
                     "max": 25,
-                    "vol_usd_24h": 5581311,
+                    "vol_usd_24h": 11327547,
                     "method": "aggregate"
                 },
                 "parabolic_momentum": {
                     "score": 20,
                     "max": 20,
-                    "mom_15m": 50.21,
-                    "mom_5m": 52.17
+                    "mom_15m": 11.01,
+                    "mom_5m": 13.33
                 },
                 "rsi_hype_zone": {
                     "score": 15,
                     "max": 15,
-                    "rsi": 76.9
+                    "rsi": 78.4
                 },
                 "social_proxy": {
                     "score": 15,
                     "max": 15,
-                    "velocity": 75.3,
-                    "mom_1h": 50.21,
-                    "vol_rank": 1.5,
+                    "velocity": 22,
+                    "mom_1h": 11.01,
+                    "vol_rank": 2,
                     "method": "aggregate"
                 },
                 "volume_concentration": {
                     "score": 8,
                     "max": 10,
-                    "pct": 50.1,
+                    "pct": 56.3,
                     "method": "price_range"
                 },
                 "breakout_4h": {
                     "score": 10,
                     "max": 10,
-                    "breakout_pct": 15.87,
-                    "high_4h": 0.064167
+                    "breakout_pct": 20,
+                    "high_4h": 0.00735609
                 },
                 "low_cap_bonus": {
                     "score": 1,
                     "max": 5,
-                    "vol_usd": 5581311
+                    "vol_usd": 11327547
                 },
                 "volatility": {
-                    "atr": 0.0041077,
-                    "atr_pct": 5.52
+                    "atr": 0.00023481,
+                    "atr_pct": 2.66
                 },
                 "btc_regime": {
                     "regime": "chop",
                     "btc_trend_pct": 0,
                     "adjustment": 0,
-                    "raw_score": 75
+                    "raw_score": 79
                 }
             }
         },
@@ -156,9 +156,9 @@
             "odds": 1.9259,
             "ev_pct": 2.9,
             "confidence": 29,
-            "pick_date": "2026-12-04 12:09:13",
+            "pick_date": "2026-12-04 13:06:55",
             "status": "active",
-            "collected_at": "2026-12-04 12:09:13"
+            "collected_at": "2026-12-04 13:06:55"
         }
     ]
 }
