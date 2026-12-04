@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03T02:02:25Z",
-  "date_display": "Wednesday, December 02, 2026",
+  "generated_at": "2026-12-04T22:09:14Z",
+  "date_display": "Friday, December 04, 2026",
   "quote": {
-    "text": "Opportunities don't happen. You create them.",
-    "author": "Chris Grosser"
+    "text": "If you are working on something that you really care about, you don't have to be pushed. The vision pulls you.",
+    "author": "Steve Jobs"
   },
   "weather": {
-    "current_temp": 4.4,
-    "feels_like": 0.6,
-    "high": 7.9,
-    "low": 0.7,
-    "precipitation_mm": 0.0,
-    "weather_code": 3,
-    "weather_desc": "Overcast",
+    "current_temp": 8.1,
+    "feels_like": 3.8,
+    "high": 9.6,
+    "low": 3.6,
+    "precipitation_mm": 0.5,
+    "weather_code": 61,
+    "weather_desc": "Slight rain",
     "jacket_needed": "yes",
     "jacket_message": "Cold out there. A warm jacket is definitely needed."
   },
   "freebies": {
-    "count": 14,
+    "count": 15,
     "top_5": [
       {
         "id": "f1",
@@ -220,19 +220,29 @@
         "source_url": "https://www.torontopubliclibrary.ca/torontoreferencelibrary/"
       },
       {
-        "id": "w7",
-        "name": "Bata Shoe Museum — Pay What You Can",
-        "description": "13,000+ shoes spanning 4,500 years. Normally $14.",
-        "hours": "5pm-8pm",
-        "address": "327 Bloor St W",
+        "id": "w8",
+        "name": "MOCA — Late Friday (PWYC)",
+        "description": "Contemporary art museum, extended hours until 9pm.",
+        "hours": "10am-9pm",
+        "address": "158 Sterling Rd",
         "category": "museum",
-        "savings": 14,
-        "source_url": "https://batashoemuseum.ca/visit/",
-        "lat": 43.6673,
-        "lng": -79.4002
+        "savings": 10,
+        "source_url": "https://moca.ca/visit/",
+        "lat": 43.6614,
+        "lng": -79.4507
+      },
+      {
+        "id": "w9",
+        "name": "First Friday Gallery Crawl (1st Fri/month)",
+        "description": "Dozens of galleries open late with free receptions.",
+        "hours": "7pm-11pm",
+        "address": "Queen West, Ossington, Dundas West",
+        "category": "gallery",
+        "savings": 0,
+        "source_url": "https://www.blogto.com/arts/"
       }
     ],
-    "today_day": "thursday",
+    "today_day": "friday",
     "link": "https://findtorontoevents.ca/fc/api/deals.php"
   },
   "financial": {
@@ -286,64 +296,64 @@
     "count": 10,
     "stories": [
       {
-        "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+        "title": "Mulvihill Split Capital Share ETF Declares Monthly Distribution",
         "source": "",
-        "url": "https://www.torontotoday.ca/world-news/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds-13087140",
-        "published": "2026-12-03 01:22:23"
+        "url": "https://www.mississauga.com/globenewswire/mulvihill-split-capital-share-etf-declares-monthly-distribution/article_2f7a29ba-a200-5a70-a4c3-7e87411e5cab.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+        "title": "Mulvihill Split Preferred Share ETF Declares Monthly Distribution",
         "source": "",
-        "url": "https://www.barrietoday.com/world-news/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds-13087140",
-        "published": "2026-12-03 01:22:23"
+        "url": "https://www.mississauga.com/globenewswire/mulvihill-split-preferred-share-etf-declares-monthly-distribution/article_1f156353-34dc-51fa-9399-f2aff53d6fc9.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+        "title": "Mulvihill Enhanced Split Preferred Share ETF Declares Monthly Distribution",
         "source": "",
-        "url": "https://www.torontotoday.ca/world-news/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules-13087029",
-        "published": "2026-12-03 01:16:24"
+        "url": "https://www.mississauga.com/globenewswire/mulvihill-enhanced-split-preferred-share-etf-declares-monthly-distribution/article_9dc4762a-d0cf-549f-86cf-817c47a9be22.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+        "title": "Mulvihill Premium Yield Fund Declares Monthly Distribution for Its ETF Class",
         "source": "",
-        "url": "https://www.barrietoday.com/world-news/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules-13087029",
-        "published": "2026-12-03 01:16:24"
+        "url": "https://www.mississauga.com/globenewswire/mulvihill-premium-yield-fund-declares-monthly-distribution-for-its-etf-class/article_eea89351-5e0d-5831-b8d5-15626fb21743.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "'Strain' on infrastructure puts giant tower plan on hold for now",
+        "title": "Mulvihill Corporate Bond Fund Declares Monthly Distribution for Its ETF Class",
         "source": "",
-        "url": "https://www.barrietoday.com/local-news/strain-on-infrastructure-puts-giant-tower-plan-on-hold-for-now-13087248",
-        "published": "2026-12-03 01:05:00"
+        "url": "https://www.mississauga.com/globenewswire/mulvihill-corporate-bond-fund-declares-monthly-distribution-for-its-etf-class/article_2c470b34-3165-543e-a23c-8e49adc56144.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "Conservative house leader says B.C. legislature will return to full in-person debates",
+        "title": "Mulvihill Canadian Bank ETF Declares Monthly Distribution",
         "source": "",
-        "url": "https://www.barrietoday.com/national-news/conservative-house-leader-says-bc-legislature-will-return-to-full-in-person-debates-13084743",
-        "published": "2026-12-03 01:01:07"
+        "url": "https://www.mississauga.com/globenewswire/mulvihill-canadian-bank-etf-declares-monthly-distribution/article_b7868e3b-fd08-52ee-aa05-6f394a0b7529.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "Conservative house leader says B.C. legislature will return to full in-person debates",
+        "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
         "source": "",
-        "url": "https://www.torontotoday.ca/national-news/conservative-house-leader-says-bc-legislature-will-return-to-full-in-person-debates-13084743",
-        "published": "2026-12-03 01:01:07"
+        "url": "https://www.mississauga.com/globenewswire/xenon-pharmaceuticals-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4/article_2c693f73-e788-5db5-9fac-77ac24e156a9.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "This new train service from Toronto takes you to beautiful little villages and lakeside towns",
+        "title": "Premium Global Income Split Fund Declares Monthly Distribution",
         "source": "",
-        "url": "https://www.narcity.com/toronto/ontario-northlander-train-service-toronto-muskoka",
-        "published": "2026-12-03 01:00:01"
+        "url": "https://www.mississauga.com/globenewswire/premium-global-income-split-fund-declares-monthly-distribution/article_c345923a-8652-580a-b687-1f4ee7dbfdef.html",
+        "published": "2026-12-04 21:01:00"
       },
       {
-        "title": "Trade negotiator says interim deal possible after U.S. midterms sent clear message",
+        "title": "‘So many things to so many people,’ Inside the new exhibition celebrating 50 years of The 519, Toronto’s 2SLGBTQIA+ community hub",
         "source": "",
-        "url": "https://www.barrietoday.com/national-news/trade-negotiator-says-interim-deal-possible-after-us-midterms-sent-clear-message-13084429",
-        "published": "2026-12-03 00:46:46"
+        "url": "https://nowtoronto.com/culture/toronto-the-519-50th-anniversary-exhibition-queer-history-queer-and-now/",
+        "published": "2026-12-04 21:00:00"
       },
       {
-        "title": "Trade negotiator says interim deal possible after U.S. midterms sent clear message",
+        "title": "Founder Group Accelerates Solar Asset Ownership Strategy with Proposed US$100 Million Investment Program",
         "source": "",
-        "url": "https://www.torontotoday.ca/national-news/trade-negotiator-says-interim-deal-possible-after-us-midterms-sent-clear-message-13084429",
-        "published": "2026-12-03 00:46:46"
+        "url": "https://www.mississauga.com/globenewswire/founder-group-accelerates-solar-asset-ownership-strategy-with-proposed-us-100-million-investment-program/article_5dce53ac-18cf-5953-883b-468ffaa4ee53.html",
+        "published": "2026-12-04 20:30:00"
       }
     ]
   }
