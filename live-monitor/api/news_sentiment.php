@@ -26,7 +26,7 @@ $now    = date('Y-m-d H:i:s');
 $today  = date('Y-m-d');
 
 // Finnhub API key (from db_config.php)
-$FINNHUB_KEY = isset($FINNHUB_API_KEY) ? $FINNHUB_API_KEY : 'cvstlkhr01qhup0t0j7gcvstlkhr01qhup0t0j80';
+$FINNHUB_KEY = _lm_cred('FINNHUB_API_KEY', '');
 
 // Stock universe with sectors
 $TICKERS_SECTORS = array(

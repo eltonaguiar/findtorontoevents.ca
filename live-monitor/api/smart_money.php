@@ -21,7 +21,7 @@ $today  = date('Y-m-d');
 //  API Key
 // ────────────────────────────────────────────────────────────
 
-$FINNHUB_KEY = isset($FINNHUB_API_KEY) ? $FINNHUB_API_KEY : 'cvstlkhr01qhup0t0j7gcvstlkhr01qhup0t0j80';
+$FINNHUB_KEY = _lm_cred('FINNHUB_API_KEY', '');
 
 // ────────────────────────────────────────────────────────────
 //  Ticker universe

@@ -36,7 +36,7 @@ $now       = date('Y-m-d H:i:s');
 $today     = date('Y-m-d');
 
 // Finnhub API key (from db_config or hardcoded fallback)
-$FINNHUB_KEY_VAL = isset($FINNHUB_API_KEY) ? $FINNHUB_API_KEY : 'cvstlkhr01qhup0t0j7gcvstlkhr01qhup0t0j80';
+$FINNHUB_KEY_VAL = _lm_cred('FINNHUB_API_KEY', '');
 
 // Ticker universe (same as multi_dimensional.php)
 $ENRICH_TICKERS = array('AAPL','MSFT','GOOGL','AMZN','NVDA','META','JPM','WMT','XOM','NFLX','JNJ','BAC');
