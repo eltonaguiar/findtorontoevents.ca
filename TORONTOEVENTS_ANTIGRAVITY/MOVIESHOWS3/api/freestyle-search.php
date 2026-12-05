@@ -13,7 +13,7 @@ header('Access-Control-Allow-Origin: *');
 
 $TMDB_API_KEY = 'b84ff7bfe35ffad8779b77bcbbda317f';
 $TMDB_READ_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiODRmZjdiZmUzNWZmYWQ4Nzc5Yjc3YmNiYmRhMzE3ZiIsIm5iZiI6MTU4NTg2ODk2NC41Mzc5OTk5LCJzdWIiOiI1ZTg2NzBhNGE1NzQzZDAwMTEwZmU3MWUiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.zKkPzhHNhnlghJQeJJz2GddR8NEI_TzXAUgU96Ky_Q4';
-$YOUTUBE_API_KEY = 'AIzaSyDNuBsKqOLKBpC_d8DFiUv0rFNZOoD4laI';
+$YOUTUBE_API_KEY = '<REDACTED>';
 
 $query = isset($_GET['q']) ? trim($_GET['q']) : '';
 $type = isset($_GET['type']) ? $_GET['type'] : 'multi';
