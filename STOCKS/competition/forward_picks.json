@@ -12436,12 +12436,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-25",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 16:14:08 EST",
+      "resolved_price": 250.95,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.7,
+      "pnl_dollar": -36.96
     },
     {
       "id": "Breakout Momentum_stocks_PG_2026-12-04",
@@ -14002,12 +14002,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 16:14:08 EST",
+      "resolved_price": 10.185,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.08,
+      "pnl_dollar": -50.79
     },
     {
       "id": "Earnings Drift_penny_stocks_RIOT_2026-12-04",
@@ -14089,12 +14089,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 16:14:08 EST",
+      "resolved_price": 176.28,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.13,
+      "pnl_dollar": -41.27
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-04",
@@ -14118,12 +14118,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 16:14:08 EST",
+      "resolved_price": 176.28,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.13,
+      "pnl_dollar": -41.27
     },
     {
       "id": "Consecutive Beats_penny_stocks_RIOT_2026-12-04",
@@ -14300,12 +14300,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-25",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 16:14:08 EST",
+      "resolved_price": 176.28,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.13,
+      "pnl_dollar": -41.27
     },
     {
       "id": "Bollinger MR_meme_coins_SHIB-USD_2026-12-04",
@@ -14476,12 +14476,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-28",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 16:14:08 EST",
+      "resolved_price": 250.95,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.2,
+      "pnl_dollar": -41.99
     },
     {
       "id": "Classic Momentum_stocks_TMO_2026-12-07",
@@ -16500,15 +16500,15 @@
   ],
   "summary": {
     "total_picks": 566,
-    "open": 371,
+    "open": 365,
     "won": 59,
-    "lost": 136,
-    "win_rate": 30.3,
-    "avg_pnl_pct": -2.43,
-    "total_pnl_pct": -474.23,
+    "lost": 142,
+    "win_rate": 29.4,
+    "avg_pnl_pct": -2.49,
+    "total_pnl_pct": -499.6,
     "last_generate": "2026-12-07 14:37:18 EST",
-    "last_resolve": "2026-12-07 14:37:23 EST"
+    "last_resolve": "2026-12-07 16:14:08 EST"
   },
   "last_generate": "2026-12-07 14:37:18 EST",
-  "last_resolve": "2026-12-07 14:37:23 EST"
+  "last_resolve": "2026-12-07 16:14:08 EST"
 }
