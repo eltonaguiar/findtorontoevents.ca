@@ -12577,12 +12577,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-07",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 00:34:26 EST",
+      "resolved_price": 450.0,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -1.0,
+      "pnl_dollar": -9.96
     },
     {
       "id": "Short-Term Reversal_stocks_NVDA_2026-12-04",
@@ -12605,12 +12605,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-07",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-07 00:34:26 EST",
+      "resolved_price": 138.81,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.52,
+      "pnl_dollar": -5.22
     },
     {
       "id": "Quality Compounders_stocks_COST_2026-12-04",
@@ -14457,15 +14457,15 @@
   ],
   "summary": {
     "total_picks": 496,
-    "open": 312,
+    "open": 310,
     "won": 59,
-    "lost": 125,
-    "win_rate": 32.1,
-    "avg_pnl_pct": -1.97,
-    "total_pnl_pct": -362.34,
+    "lost": 127,
+    "win_rate": 31.7,
+    "avg_pnl_pct": -1.96,
+    "total_pnl_pct": -363.86,
     "last_generate": "2026-12-04 14:37:36 EST",
-    "last_resolve": "2026-12-06 20:12:00 EST"
+    "last_resolve": "2026-12-07 00:34:26 EST"
   },
   "last_generate": "2026-12-04 14:37:36 EST",
-  "last_resolve": "2026-12-06 20:12:00 EST"
+  "last_resolve": "2026-12-07 00:34:26 EST"
 }
