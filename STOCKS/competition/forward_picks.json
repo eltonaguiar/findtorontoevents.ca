@@ -10310,12 +10310,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-08 00:31:14 EST",
+      "resolved_price": 96.34,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 2.41,
+      "pnl_dollar": 24.13
     },
     {
       "id": "Short-Term Reversal_stocks_CRM_2026-12-03",
@@ -11351,12 +11351,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-08 00:31:14 EST",
+      "resolved_price": 100.3,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.49,
+      "pnl_dollar": 4.91
     },
     {
       "id": "Bollinger MR_forex_FXB_2026-12-03",
@@ -11380,12 +11380,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-08 00:31:14 EST",
+      "resolved_price": 124.914,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.24,
+      "pnl_dollar": 2.43
     },
     {
       "id": "Bollinger MR_forex_UDN_2026-12-03",
@@ -11409,12 +11409,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-08",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-08 00:31:14 EST",
+      "resolved_price": 17.36,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.45,
+      "pnl_dollar": 4.5
     },
     {
       "id": "Quality Compounders_forex_UUP_2026-12-03",
@@ -12291,12 +12291,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2026-12-25",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-08 00:31:14 EST",
+      "resolved_price": 247.95,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.85,
+      "pnl_dollar": -48.47
     },
     {
       "id": "Classic Momentum_stocks_TMO_2026-12-04",
@@ -16500,15 +16500,15 @@
   ],
   "summary": {
     "total_picks": 566,
-    "open": 365,
-    "won": 59,
-    "lost": 142,
-    "win_rate": 29.4,
-    "avg_pnl_pct": -2.49,
-    "total_pnl_pct": -499.6,
+    "open": 360,
+    "won": 63,
+    "lost": 143,
+    "win_rate": 30.6,
+    "avg_pnl_pct": -2.43,
+    "total_pnl_pct": -500.86,
     "last_generate": "2026-12-07 14:37:18 EST",
-    "last_resolve": "2026-12-07 20:11:45 EST"
+    "last_resolve": "2026-12-08 00:31:14 EST"
   },
   "last_generate": "2026-12-07 14:37:18 EST",
-  "last_resolve": "2026-12-07 20:11:45 EST"
+  "last_resolve": "2026-12-08 00:31:14 EST"
 }
