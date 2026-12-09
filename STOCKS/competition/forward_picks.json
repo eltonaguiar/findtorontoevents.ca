@@ -4787,12 +4787,12 @@
       "generated_date": "2026-11-27",
       "expiry_date": "2027-01-08",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 20:14:32 EST",
+      "resolved_price": 11.1327,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.01,
+      "pnl_dollar": -60.14
     },
     {
       "id": "Classic Momentum_meme_coins_PEPE24478-USD_2026-11-27",
@@ -6798,12 +6798,12 @@
       "generated_date": "2026-12-01",
       "expiry_date": "2027-01-12",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 20:14:32 EST",
+      "resolved_price": 280.82,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.33,
+      "pnl_dollar": -53.31
     },
     {
       "id": "Dividend Aristocrats_stocks_HD_2026-12-01",
@@ -14735,12 +14735,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-10",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 20:14:32 EST",
+      "resolved_price": 351.74,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.49,
+      "pnl_dollar": -24.93
     },
     {
       "id": "Quality Compounders_stocks_COST_2026-12-07",
@@ -16076,12 +16076,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 20:14:32 EST",
+      "resolved_price": 11.1327,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -8.3,
+      "pnl_dollar": -82.97
     },
     {
       "id": "Value + Quality_penny_stocks_PATH_2026-12-07",
@@ -18258,12 +18258,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2027-01-19",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 20:14:32 EST",
+      "resolved_price": 9.885,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.68,
+      "pnl_dollar": -56.77
     },
     {
       "id": "Earnings Drift_penny_stocks_PLTR_2026-12-08",
@@ -18839,12 +18839,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-12",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 20:14:32 EST",
+      "resolved_price": 351.74,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.32,
+      "pnl_dollar": -23.2
     },
     {
       "id": "Short-Term Reversal_stocks_NVDA_2026-12-09",
@@ -20344,15 +20344,15 @@
   ],
   "summary": {
     "total_picks": 698,
-    "open": 447,
+    "open": 441,
     "won": 78,
-    "lost": 173,
-    "win_rate": 31.1,
-    "avg_pnl_pct": -2.09,
-    "total_pnl_pct": -525.48,
+    "lost": 179,
+    "win_rate": 30.4,
+    "avg_pnl_pct": -2.16,
+    "total_pnl_pct": -555.61,
     "last_generate": "2026-12-09 14:39:40 EST",
-    "last_resolve": "2026-12-09 16:16:57 EST"
+    "last_resolve": "2026-12-09 20:14:32 EST"
   },
   "last_generate": "2026-12-09 14:39:40 EST",
-  "last_resolve": "2026-12-09 16:16:57 EST"
+  "last_resolve": "2026-12-09 20:14:32 EST"
 }
