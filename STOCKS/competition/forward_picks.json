@@ -15293,12 +15293,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-12",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 04:17:25 EST",
+      "resolved_price": 7.171,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.17,
+      "pnl_dollar": -31.73
     },
     {
       "id": "Bollinger MR_crypto_DOT-USD_2026-12-07",
@@ -17505,12 +17505,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-13",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 04:17:25 EST",
+      "resolved_price": 7.171,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.84,
+      "pnl_dollar": -38.35
     },
     {
       "id": "Bollinger MR_crypto_BNB-USD_2026-12-08",
@@ -17562,12 +17562,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-11",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 04:17:25 EST",
+      "resolved_price": 0.5181,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.61,
+      "pnl_dollar": -26.13
     },
     {
       "id": "Short-Term Reversal_crypto_LINK-USD_2026-12-08",
@@ -18563,15 +18563,15 @@
   ],
   "summary": {
     "total_picks": 637,
-    "open": 403,
+    "open": 400,
     "won": 69,
-    "lost": 165,
-    "win_rate": 29.5,
-    "avg_pnl_pct": -2.42,
-    "total_pnl_pct": -565.59,
+    "lost": 168,
+    "win_rate": 29.1,
+    "avg_pnl_pct": -2.43,
+    "total_pnl_pct": -575.21,
     "last_generate": "2026-12-08 14:37:18 EST",
-    "last_resolve": "2026-12-09 00:31:46 EST"
+    "last_resolve": "2026-12-09 04:17:25 EST"
   },
   "last_generate": "2026-12-08 14:37:18 EST",
-  "last_resolve": "2026-12-09 00:31:46 EST"
+  "last_resolve": "2026-12-09 04:17:25 EST"
 }
