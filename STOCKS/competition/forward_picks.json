@@ -8635,12 +8635,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-01-13",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 282.745,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.23,
+      "pnl_dollar": -42.32
     },
     {
       "id": "Consecutive Beats_stocks_AMZN_2026-12-02",
@@ -15322,12 +15322,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-12",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 0.5388,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 5.48,
+      "pnl_dollar": 54.82
     },
     {
       "id": "Bollinger MR_crypto_BNB-USD_2026-12-07",
@@ -15492,12 +15492,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-28",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 50628.1016,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.97,
+      "pnl_dollar": 89.73
     },
     {
       "id": "Trend Following_forex_UUP_2026-12-07",
@@ -16020,12 +16020,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-10",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 10.04,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.62,
+      "pnl_dollar": -26.18
     },
     {
       "id": "Value + Quality_penny_stocks_NIO_2026-12-07",
@@ -19925,12 +19925,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-14",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 2.48,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 9.25,
+      "pnl_dollar": 92.51
     },
     {
       "id": "Short-Term Reversal_penny_stocks_LCID_2026-12-09",
@@ -19953,12 +19953,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-12",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 2.48,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 9.25,
+      "pnl_dollar": 92.51
     },
     {
       "id": "Short-Term Reversal_penny_stocks_MARA_2026-12-09",
@@ -19981,12 +19981,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-12",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-09 16:16:57 EST",
+      "resolved_price": 5.45,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 4.81,
+      "pnl_dollar": 48.06
     },
     {
       "id": "Short-Term Reversal_penny_stocks_RIOT_2026-12-09",
@@ -20344,15 +20344,15 @@
   ],
   "summary": {
     "total_picks": 698,
-    "open": 454,
-    "won": 73,
-    "lost": 171,
-    "win_rate": 29.9,
-    "avg_pnl_pct": -2.28,
-    "total_pnl_pct": -556.39,
+    "open": 447,
+    "won": 78,
+    "lost": 173,
+    "win_rate": 31.1,
+    "avg_pnl_pct": -2.09,
+    "total_pnl_pct": -525.48,
     "last_generate": "2026-12-09 14:39:40 EST",
-    "last_resolve": "2026-12-09 14:39:46 EST"
+    "last_resolve": "2026-12-09 16:16:57 EST"
   },
   "last_generate": "2026-12-09 14:39:40 EST",
-  "last_resolve": "2026-12-09 14:39:46 EST"
+  "last_resolve": "2026-12-09 16:16:57 EST"
 }
