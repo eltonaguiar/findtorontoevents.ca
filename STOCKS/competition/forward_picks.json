@@ -3104,12 +3104,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2027-01-06",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-10 00:36:00 EST",
+      "resolved_price": 10.81,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -7.37,
+      "pnl_dollar": -73.69
     },
     {
       "id": "ML Ranker_penny_stocks_RIOT_2026-11-25",
@@ -16104,12 +16104,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-10 00:36:00 EST",
+      "resolved_price": 9.79,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.04,
+      "pnl_dollar": -50.43
     },
     {
       "id": "Earnings Drift_penny_stocks_IONQ_2026-12-07",
@@ -16457,12 +16457,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-10",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-10 00:36:00 EST",
+      "resolved_price": 0.0489,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.64,
+      "pnl_dollar": 6.38
     },
     {
       "id": "ML Ranker_meme_coins_BONK-USD_2026-12-07",
@@ -16891,12 +16891,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-11",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-10 00:36:00 EST",
+      "resolved_price": 349.02,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.03,
+      "pnl_dollar": -20.29
     },
     {
       "id": "Short-Term Reversal_stocks_AVGO_2026-12-08",
@@ -20009,12 +20009,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-12",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-10 00:36:00 EST",
+      "resolved_price": 18.88,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 6.43,
+      "pnl_dollar": 64.26
     },
     {
       "id": "Value + Quality_penny_stocks_NIO_2026-12-09",
@@ -20344,15 +20344,15 @@
   ],
   "summary": {
     "total_picks": 698,
-    "open": 441,
-    "won": 78,
-    "lost": 179,
-    "win_rate": 30.4,
-    "avg_pnl_pct": -2.16,
-    "total_pnl_pct": -555.61,
+    "open": 436,
+    "won": 80,
+    "lost": 182,
+    "win_rate": 30.5,
+    "avg_pnl_pct": -2.15,
+    "total_pnl_pct": -562.98,
     "last_generate": "2026-12-09 14:39:40 EST",
-    "last_resolve": "2026-12-09 20:14:32 EST"
+    "last_resolve": "2026-12-10 00:36:00 EST"
   },
   "last_generate": "2026-12-09 14:39:40 EST",
-  "last_resolve": "2026-12-09 20:14:32 EST"
+  "last_resolve": "2026-12-10 00:36:00 EST"
 }
