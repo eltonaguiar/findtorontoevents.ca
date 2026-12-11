@@ -1597,12 +1597,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2026-12-16",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-11 20:14:35 EST",
+      "resolved_price": 1058.5,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.02,
+      "pnl_dollar": -30.19
     },
     {
       "id": "Trend Following_stocks_PG_2026-11-25",
@@ -4324,12 +4324,12 @@
       "generated_date": "2026-11-27",
       "expiry_date": "2026-12-18",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-11 20:14:35 EST",
+      "resolved_price": 506.81,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.2,
+      "pnl_dollar": -42.04
     },
     {
       "id": "Value + Quality_crypto_XRP-USD_2026-11-27",
@@ -4988,12 +4988,12 @@
       "generated_date": "2026-11-30",
       "expiry_date": "2026-12-21",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-11 20:14:35 EST",
+      "resolved_price": 1058.5,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.06,
+      "pnl_dollar": -30.64
     },
     {
       "id": "Trend Following_stocks_PG_2026-11-30",
@@ -18611,12 +18611,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-30",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-11 20:14:35 EST",
+      "resolved_price": 667.055,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.37,
+      "pnl_dollar": -43.7
     },
     {
       "id": "Classic Momentum_stocks_MA_2026-12-09",
@@ -24069,15 +24069,15 @@
   ],
   "summary": {
     "total_picks": 826,
-    "open": 488,
+    "open": 484,
     "won": 91,
-    "lost": 247,
-    "win_rate": 26.9,
-    "avg_pnl_pct": -2.29,
-    "total_pnl_pct": -775.56,
+    "lost": 251,
+    "win_rate": 26.6,
+    "avg_pnl_pct": -2.31,
+    "total_pnl_pct": -790.21,
     "last_generate": "2026-12-11 14:40:41 EST",
-    "last_resolve": "2026-12-11 16:16:45 EST"
+    "last_resolve": "2026-12-11 20:14:35 EST"
   },
   "last_generate": "2026-12-11 14:40:41 EST",
-  "last_resolve": "2026-12-11 16:16:45 EST"
+  "last_resolve": "2026-12-11 20:14:35 EST"
 }
