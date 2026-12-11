@@ -16519,12 +16519,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-29",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-11 16:16:45 EST",
+      "resolved_price": 236.38,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.28,
+      "pnl_dollar": -52.77
     },
     {
       "id": "Classic Momentum_stocks_TMO_2026-12-08",
@@ -16835,12 +16835,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-13",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-11 16:16:45 EST",
+      "resolved_price": 344.69,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.24,
+      "pnl_dollar": -32.45
     },
     {
       "id": "Short-Term Reversal_stocks_NVDA_2026-12-08",
@@ -24069,15 +24069,15 @@
   ],
   "summary": {
     "total_picks": 826,
-    "open": 490,
+    "open": 488,
     "won": 91,
-    "lost": 245,
-    "win_rate": 27.1,
-    "avg_pnl_pct": -2.28,
-    "total_pnl_pct": -767.04,
+    "lost": 247,
+    "win_rate": 26.9,
+    "avg_pnl_pct": -2.29,
+    "total_pnl_pct": -775.56,
     "last_generate": "2026-12-11 14:40:41 EST",
-    "last_resolve": "2026-12-11 14:40:46 EST"
+    "last_resolve": "2026-12-11 16:16:45 EST"
   },
   "last_generate": "2026-12-11 14:40:41 EST",
-  "last_resolve": "2026-12-11 14:40:46 EST"
+  "last_resolve": "2026-12-11 16:16:45 EST"
 }
