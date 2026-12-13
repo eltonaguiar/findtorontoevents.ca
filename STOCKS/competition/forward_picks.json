@@ -10195,12 +10195,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-13",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-13 00:40:00 EST",
+      "resolved_price": 173.06,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.18,
+      "pnl_dollar": -1.82
     },
     {
       "id": "Breakout Momentum_stocks_MA_2026-12-03",
@@ -10223,12 +10223,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-13",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-13 00:40:00 EST",
+      "resolved_price": 661.33,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.49,
+      "pnl_dollar": 4.88
     },
     {
       "id": "Bollinger MR_stocks_CRM_2026-12-03",
@@ -11294,12 +11294,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-13",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-13 00:40:00 EST",
+      "resolved_price": 30.17,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.45,
+      "pnl_dollar": 4.49
     },
     {
       "id": "Breakout Momentum_forex_FXB_2026-12-03",
@@ -11322,12 +11322,12 @@
       "generated_date": "2026-12-03",
       "expiry_date": "2026-12-13",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-13 00:40:00 EST",
+      "resolved_price": 124.18,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.35,
+      "pnl_dollar": -3.47
     },
     {
       "id": "Bollinger MR_forex_FXE_2026-12-03",
@@ -16777,12 +16777,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-13",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-13 00:40:00 EST",
+      "resolved_price": 133.97,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -1.87,
+      "pnl_dollar": -18.68
     },
     {
       "id": "Bollinger MR_stocks_NVDA_2026-12-08",
@@ -17534,12 +17534,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-13",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-13 00:40:00 EST",
+      "resolved_price": 451.27,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 1.05,
+      "pnl_dollar": 10.52
     },
     {
       "id": "Short-Term Reversal_crypto_DOT-USD_2026-12-08",
@@ -24069,15 +24069,15 @@
   ],
   "summary": {
     "total_picks": 826,
-    "open": 467,
-    "won": 95,
-    "lost": 264,
-    "win_rate": 26.5,
-    "avg_pnl_pct": -2.28,
-    "total_pnl_pct": -819.41,
+    "open": 461,
+    "won": 98,
+    "lost": 267,
+    "win_rate": 26.8,
+    "avg_pnl_pct": -2.25,
+    "total_pnl_pct": -819.82,
     "last_generate": "2026-12-11 14:40:41 EST",
-    "last_resolve": "2026-12-12 20:13:15 EST"
+    "last_resolve": "2026-12-13 00:40:00 EST"
   },
   "last_generate": "2026-12-11 14:40:41 EST",
-  "last_resolve": "2026-12-12 20:13:15 EST"
+  "last_resolve": "2026-12-13 00:40:00 EST"
 }
