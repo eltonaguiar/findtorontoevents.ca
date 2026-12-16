@@ -19094,12 +19094,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2027-02-10",
       "hold_days_max": 63,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 326.84,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.04,
+      "pnl_dollar": -60.41
     },
     {
       "id": "Dividend Aristocrats_stocks_JNJ_2026-12-09",
@@ -22799,12 +22799,12 @@
       "generated_date": "2026-12-11",
       "expiry_date": "2027-02-12",
       "hold_days_max": 63,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 326.84,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.1,
+      "pnl_dollar": -61.05
     },
     {
       "id": "Dividend Aristocrats_stocks_JNJ_2026-12-11",
@@ -24491,12 +24491,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2027-01-25",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 259.83,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.25,
+      "pnl_dollar": -52.51
     },
     {
       "id": "Value + Quality_stocks_CRM_2026-12-14",
@@ -25547,12 +25547,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2027-01-25",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 8.875,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.05,
+      "pnl_dollar": -50.55
     },
     {
       "id": "Earnings Drift_penny_stocks_PLTR_2026-12-14",
@@ -25842,12 +25842,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2027-01-05",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 216.04,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.51,
+      "pnl_dollar": -55.15
     },
     {
       "id": "Classic Momentum_stocks_TMO_2026-12-15",
@@ -27355,12 +27355,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-18",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 8.875,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.0,
+      "pnl_dollar": -30.02
     },
     {
       "id": "Value + Quality_penny_stocks_PATH_2026-12-15",
@@ -28547,12 +28547,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-19",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 1312.95,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.14,
+      "pnl_dollar": -21.37
     },
     {
       "id": "Trend Following_forex_UUP_2026-12-16",
@@ -29135,12 +29135,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-21",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 0.8825,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.33,
+      "pnl_dollar": -33.3
     },
     {
       "id": "Short-Term Reversal_penny_stocks_MARA_2026-12-16",
@@ -29163,12 +29163,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-19",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 4.09,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.19,
+      "pnl_dollar": -61.95
     },
     {
       "id": "Short-Term Reversal_penny_stocks_DNA_2026-12-16",
@@ -29219,12 +29219,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-19",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-16 16:11:02 EST",
+      "resolved_price": 0.8825,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.33,
+      "pnl_dollar": -33.3
     },
     {
       "id": "Value + Quality_penny_stocks_PATH_2026-12-16",
@@ -29465,15 +29465,15 @@
   ],
   "summary": {
     "total_picks": 1011,
-    "open": 468,
+    "open": 458,
     "won": 118,
-    "lost": 425,
-    "win_rate": 21.7,
-    "avg_pnl_pct": -2.58,
-    "total_pnl_pct": -1402.47,
+    "lost": 435,
+    "win_rate": 21.3,
+    "avg_pnl_pct": -2.62,
+    "total_pnl_pct": -1448.41,
     "last_generate": "2026-12-16 14:37:33 EST",
-    "last_resolve": "2026-12-16 14:37:40 EST"
+    "last_resolve": "2026-12-16 16:11:02 EST"
   },
   "last_generate": "2026-12-16 14:37:33 EST",
-  "last_resolve": "2026-12-16 14:37:40 EST"
+  "last_resolve": "2026-12-16 16:11:02 EST"
 }
