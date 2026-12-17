@@ -8606,12 +8606,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-01-13",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 16:12:35 EST",
+      "resolved_price": 701.28,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.09,
+      "pnl_dollar": 80.86
     },
     {
       "id": "Earnings Drift_stocks_GOOGL_2026-12-02",
@@ -8693,12 +8693,12 @@
       "generated_date": "2026-12-02",
       "expiry_date": "2027-01-13",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 16:12:35 EST",
+      "resolved_price": 701.28,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.09,
+      "pnl_dollar": 80.86
     },
     {
       "id": "Consecutive Beats_stocks_TSLA_2026-12-02",
@@ -12890,12 +12890,12 @@
       "generated_date": "2026-12-04",
       "expiry_date": "2027-01-15",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 16:12:35 EST",
+      "resolved_price": 701.28,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.04,
+      "pnl_dollar": 80.42
     },
     {
       "id": "Consecutive Beats_stocks_TSLA_2026-12-04",
@@ -23714,12 +23714,12 @@
       "generated_date": "2026-12-11",
       "expiry_date": "2027-01-01",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 16:12:35 EST",
+      "resolved_price": 190.45,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.4,
+      "pnl_dollar": 84.01
     },
     {
       "id": "Bollinger MR_penny_stocks_OPEN_2026-12-11",
@@ -29106,12 +29106,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-21",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 16:12:35 EST",
+      "resolved_price": 12.6706,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 5.33,
+      "pnl_dollar": 53.25
     },
     {
       "id": "Bollinger MR_penny_stocks_OPEN_2026-12-16",
@@ -29280,12 +29280,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-30",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 16:12:35 EST",
+      "resolved_price": 190.45,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 6.02,
+      "pnl_dollar": 60.21
     },
     {
       "id": "Bollinger MR_meme_coins_BONK-USD_2026-12-16",
@@ -31309,15 +31309,15 @@
   ],
   "summary": {
     "total_picks": 1074,
-    "open": 506,
-    "won": 126,
+    "open": 500,
+    "won": 132,
     "lost": 442,
-    "win_rate": 22.2,
-    "avg_pnl_pct": -2.48,
-    "total_pnl_pct": -1408.57,
+    "win_rate": 23.0,
+    "avg_pnl_pct": -2.38,
+    "total_pnl_pct": -1364.6,
     "last_generate": "2026-12-17 14:37:07 EST",
-    "last_resolve": "2026-12-17 14:37:12 EST"
+    "last_resolve": "2026-12-17 16:12:35 EST"
   },
   "last_generate": "2026-12-17 14:37:07 EST",
-  "last_resolve": "2026-12-17 14:37:12 EST"
+  "last_resolve": "2026-12-17 16:12:35 EST"
 }
