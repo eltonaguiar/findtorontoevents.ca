@@ -14991,12 +14991,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 704.77,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.52,
+      "pnl_dollar": 85.2
     },
     {
       "id": "Consecutive Beats_stocks_META_2026-12-07",
@@ -15020,12 +15020,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 704.77,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.52,
+      "pnl_dollar": 85.2
     },
     {
       "id": "Consecutive Beats_stocks_PG_2026-12-07",
@@ -16162,12 +16162,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 9.61,
+      "pnl_dollar": 96.07
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-07",
@@ -16191,12 +16191,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 9.61,
+      "pnl_dollar": 96.07
     },
     {
       "id": "Consecutive Beats_penny_stocks_IONQ_2026-12-07",
@@ -16315,12 +16315,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2026-12-28",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 9.61,
+      "pnl_dollar": 96.07
     },
     {
       "id": "Classic Momentum_meme_coins_PEPE24478-USD_2026-12-07",
@@ -18287,12 +18287,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2027-01-19",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.07,
+      "pnl_dollar": 80.73
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-08",
@@ -18316,12 +18316,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2027-01-19",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.07,
+      "pnl_dollar": 80.73
     },
     {
       "id": "ML Ranker_penny_stocks_PLTR_2026-12-08",
@@ -18349,12 +18349,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-22",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.07,
+      "pnl_dollar": 80.73
     },
     {
       "id": "Meta Learner_penny_stocks_PLTR_2026-12-08",
@@ -18378,12 +18378,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2026-12-29",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 195.38,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.07,
+      "pnl_dollar": 80.73
     },
     {
       "id": "Classic Momentum_meme_coins_PEPE24478-USD_2026-12-08",
@@ -26468,12 +26468,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2027-01-26",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-17 20:11:15 EST",
+      "resolved_price": 387.16,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.56,
+      "pnl_dollar": 85.64
     },
     {
       "id": "Consecutive Beats_stocks_MCD_2026-12-15",
@@ -31309,15 +31309,15 @@
   ],
   "summary": {
     "total_picks": 1074,
-    "open": 500,
-    "won": 132,
+    "open": 490,
+    "won": 142,
     "lost": 442,
-    "win_rate": 23.0,
-    "avg_pnl_pct": -2.38,
-    "total_pnl_pct": -1364.6,
+    "win_rate": 24.3,
+    "avg_pnl_pct": -2.19,
+    "total_pnl_pct": -1277.89,
     "last_generate": "2026-12-17 14:37:07 EST",
-    "last_resolve": "2026-12-17 16:12:35 EST"
+    "last_resolve": "2026-12-17 20:11:15 EST"
   },
   "last_generate": "2026-12-17 14:37:07 EST",
-  "last_resolve": "2026-12-17 16:12:35 EST"
+  "last_resolve": "2026-12-17 20:11:15 EST"
 }
