@@ -31027,12 +31027,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-20",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-18 04:13:04 EST",
+      "resolved_price": 4.35,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -8.03,
+      "pnl_dollar": -80.34
     },
     {
       "id": "Value + Quality_penny_stocks_PATH_2026-12-17",
@@ -31084,12 +31084,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-28",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-18 04:13:04 EST",
+      "resolved_price": 29.97,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.58,
+      "pnl_dollar": -55.77
     },
     {
       "id": "Earnings Drift_penny_stocks_PLTR_2026-12-17",
@@ -31208,12 +31208,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-31",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-18 04:13:04 EST",
+      "resolved_price": 29.97,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.58,
+      "pnl_dollar": -55.77
     },
     {
       "id": "Meta Learner_penny_stocks_PLTR_2026-12-17",
@@ -31309,15 +31309,15 @@
   ],
   "summary": {
     "total_picks": 1074,
-    "open": 478,
+    "open": 475,
     "won": 147,
-    "lost": 449,
-    "win_rate": 24.7,
-    "avg_pnl_pct": -2.14,
-    "total_pnl_pct": -1277.05,
+    "lost": 452,
+    "win_rate": 24.5,
+    "avg_pnl_pct": -2.16,
+    "total_pnl_pct": -1296.24,
     "last_generate": "2026-12-17 14:37:07 EST",
-    "last_resolve": "2026-12-18 00:28:42 EST"
+    "last_resolve": "2026-12-18 04:13:04 EST"
   },
   "last_generate": "2026-12-17 14:37:07 EST",
-  "last_resolve": "2026-12-18 00:28:42 EST"
+  "last_resolve": "2026-12-18 04:13:04 EST"
 }
