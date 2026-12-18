@@ -19179,12 +19179,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2027-01-20",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 713.99,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.63,
+      "pnl_dollar": 86.27
     },
     {
       "id": "Consecutive Beats_stocks_V_2026-12-09",
@@ -27850,12 +27850,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-19",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 153.325,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 4.33,
+      "pnl_dollar": 43.31
     },
     {
       "id": "Short-Term Reversal_stocks_CRM_2026-12-16",
@@ -29799,12 +29799,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-20",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 227.505,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 4.73,
+      "pnl_dollar": 47.35
     },
     {
       "id": "Short-Term Reversal_stocks_CRM_2026-12-17",
@@ -30999,12 +30999,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-07",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 205.3899,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.95,
+      "pnl_dollar": 89.49
     },
     {
       "id": "Short-Term Reversal_penny_stocks_MARA_2026-12-17",
@@ -31113,12 +31113,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-28",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 205.3899,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.95,
+      "pnl_dollar": 89.49
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-17",
@@ -31142,12 +31142,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-28",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 205.3899,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.95,
+      "pnl_dollar": 89.49
     },
     {
       "id": "ML Ranker_penny_stocks_PLTR_2026-12-17",
@@ -31175,12 +31175,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-31",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 205.3899,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.95,
+      "pnl_dollar": 89.49
     },
     {
       "id": "ML Ranker_penny_stocks_IONQ_2026-12-17",
@@ -31237,12 +31237,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-07",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 205.3899,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.95,
+      "pnl_dollar": 89.49
     },
     {
       "id": "Bollinger MR_meme_coins_BONK-USD_2026-12-17",
@@ -31643,12 +31643,12 @@
       "generated_date": "2026-12-18",
       "expiry_date": "2026-12-21",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-18 16:12:18 EST",
+      "resolved_price": 227.505,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 4.06,
+      "pnl_dollar": 40.64
     },
     {
       "id": "Quality Compounders_stocks_PG_2026-12-18",
@@ -33155,15 +33155,15 @@
   ],
   "summary": {
     "total_picks": 1137,
-    "open": 533,
-    "won": 152,
+    "open": 524,
+    "won": 161,
     "lost": 452,
-    "win_rate": 25.2,
-    "avg_pnl_pct": -2.07,
-    "total_pnl_pct": -1252.57,
+    "win_rate": 26.3,
+    "avg_pnl_pct": -1.93,
+    "total_pnl_pct": -1186.07,
     "last_generate": "2026-12-18 14:36:37 EST",
-    "last_resolve": "2026-12-18 14:36:47 EST"
+    "last_resolve": "2026-12-18 16:12:18 EST"
   },
   "last_generate": "2026-12-18 14:36:37 EST",
-  "last_resolve": "2026-12-18 14:36:47 EST"
+  "last_resolve": "2026-12-18 16:12:18 EST"
 }
