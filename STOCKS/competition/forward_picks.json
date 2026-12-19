@@ -18811,12 +18811,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-19",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 174.28,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -1.2,
+      "pnl_dollar": -11.99
     },
     {
       "id": "Short-Term Reversal_stocks_TSLA_2026-12-09",
@@ -19480,12 +19480,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-19",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 30.49,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 1.94,
+      "pnl_dollar": 19.39
     },
     {
       "id": "Bollinger MR_forex_FXY_2026-12-09",
@@ -24320,12 +24320,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2026-12-19",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 254.11,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.44,
+      "pnl_dollar": -4.39
     },
     {
       "id": "Short-Term Reversal_stocks_CRM_2026-12-14",
@@ -25019,12 +25019,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2026-12-19",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 64.0084,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.13,
+      "pnl_dollar": -1.27
     },
     {
       "id": "Bollinger MR_forex_UDN_2026-12-14",
@@ -25048,12 +25048,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2026-12-19",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 17.05,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.7,
+      "pnl_dollar": -6.98
     },
     {
       "id": "Bollinger MR_forex_FXF_2026-12-14",
@@ -25077,12 +25077,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2026-12-19",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 101.12,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.61,
+      "pnl_dollar": -6.1
     },
     {
       "id": "Quality Compounders_forex_UUP_2026-12-14",
@@ -27878,12 +27878,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-19",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 157.66,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.17,
+      "pnl_dollar": 1.75
     },
     {
       "id": "Short-Term Reversal_stocks_ACN_2026-12-16",
@@ -32996,12 +32996,12 @@
       "generated_date": "2026-12-18",
       "expiry_date": "2027-01-01",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-19 00:26:32 EST",
+      "resolved_price": 36.72,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 6.48,
+      "pnl_dollar": 64.81
     },
     {
       "id": "Meta Learner_penny_stocks_IONQ_2026-12-18",
@@ -33155,15 +33155,15 @@
   ],
   "summary": {
     "total_picks": 1137,
-    "open": 524,
-    "won": 161,
-    "lost": 452,
-    "win_rate": 26.3,
-    "avg_pnl_pct": -1.93,
-    "total_pnl_pct": -1186.07,
+    "open": 516,
+    "won": 164,
+    "lost": 457,
+    "win_rate": 26.4,
+    "avg_pnl_pct": -1.9,
+    "total_pnl_pct": -1180.56,
     "last_generate": "2026-12-18 14:36:37 EST",
-    "last_resolve": "2026-12-18 20:11:21 EST"
+    "last_resolve": "2026-12-19 00:26:32 EST"
   },
   "last_generate": "2026-12-18 14:36:37 EST",
-  "last_resolve": "2026-12-18 20:11:21 EST"
+  "last_resolve": "2026-12-19 00:26:32 EST"
 }
