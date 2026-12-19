@@ -32257,12 +32257,12 @@
       "generated_date": "2026-12-18",
       "expiry_date": "2026-12-21",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-19 04:12:36 EST",
+      "resolved_price": 46948.2812,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 5.94,
+      "pnl_dollar": 59.35
     },
     {
       "id": "Trend Following_forex_UUP_2026-12-18",
@@ -33155,15 +33155,15 @@
   ],
   "summary": {
     "total_picks": 1137,
-    "open": 516,
-    "won": 164,
+    "open": 515,
+    "won": 165,
     "lost": 457,
-    "win_rate": 26.4,
-    "avg_pnl_pct": -1.9,
-    "total_pnl_pct": -1180.56,
+    "win_rate": 26.5,
+    "avg_pnl_pct": -1.89,
+    "total_pnl_pct": -1174.62,
     "last_generate": "2026-12-18 14:36:37 EST",
-    "last_resolve": "2026-12-19 00:26:32 EST"
+    "last_resolve": "2026-12-19 04:12:36 EST"
   },
   "last_generate": "2026-12-18 14:36:37 EST",
-  "last_resolve": "2026-12-19 00:26:32 EST"
+  "last_resolve": "2026-12-19 04:12:36 EST"
 }
