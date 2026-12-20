@@ -20564,12 +20564,12 @@
       "generated_date": "2026-12-10",
       "expiry_date": "2026-12-20",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 174.28,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.89,
+      "pnl_dollar": -8.93
     },
     {
       "id": "Breakout Momentum_stocks_MA_2026-12-10",
@@ -21290,12 +21290,12 @@
       "generated_date": "2026-12-10",
       "expiry_date": "2026-12-20",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 30.49,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 1.17,
+      "pnl_dollar": 11.68
     },
     {
       "id": "Bollinger MR_forex_FXF_2026-12-10",
@@ -26042,12 +26042,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-20",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 1041.02,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 1.11,
+      "pnl_dollar": 11.1
     },
     {
       "id": "Bollinger MR_stocks_JPM_2026-12-15",
@@ -26071,12 +26071,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-20",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 304.23,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 4.38,
+      "pnl_dollar": 43.85
     },
     {
       "id": "Bollinger MR_stocks_AAPL_2026-12-15",
@@ -26100,12 +26100,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-20",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 337.76,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 1.56,
+      "pnl_dollar": 15.58
     },
     {
       "id": "Short-Term Reversal_stocks_CRM_2026-12-15",
@@ -26769,12 +26769,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-20",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 64.01,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.28,
+      "pnl_dollar": 2.8
     },
     {
       "id": "Bollinger MR_forex_UDN_2026-12-15",
@@ -26798,12 +26798,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-20",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 17.05,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.64,
+      "pnl_dollar": -6.41
     },
     {
       "id": "Bollinger MR_forex_FXE_2026-12-15",
@@ -26827,12 +26827,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2026-12-20",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 98.44,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.72,
+      "pnl_dollar": -7.16
     },
     {
       "id": "Quality Compounders_forex_UUP_2026-12-15",
@@ -29827,12 +29827,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-20",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 157.66,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.75,
+      "pnl_dollar": 7.51
     },
     {
       "id": "Short-Term Reversal_stocks_XOM_2026-12-17",
@@ -29855,12 +29855,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-20",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-20 00:29:18 EST",
+      "resolved_price": 154.31,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 3.72,
+      "pnl_dollar": 37.17
     },
     {
       "id": "Quality Compounders_stocks_PG_2026-12-17",
@@ -33155,15 +33155,15 @@
   ],
   "summary": {
     "total_picks": 1137,
-    "open": 515,
-    "won": 165,
-    "lost": 457,
-    "win_rate": 26.5,
-    "avg_pnl_pct": -1.89,
-    "total_pnl_pct": -1174.62,
+    "open": 505,
+    "won": 172,
+    "lost": 460,
+    "win_rate": 27.2,
+    "avg_pnl_pct": -1.84,
+    "total_pnl_pct": -1163.9,
     "last_generate": "2026-12-18 14:36:37 EST",
-    "last_resolve": "2026-12-19 20:10:17 EST"
+    "last_resolve": "2026-12-20 00:29:18 EST"
   },
   "last_generate": "2026-12-18 14:36:37 EST",
-  "last_resolve": "2026-12-19 20:10:17 EST"
+  "last_resolve": "2026-12-20 00:29:18 EST"
 }
