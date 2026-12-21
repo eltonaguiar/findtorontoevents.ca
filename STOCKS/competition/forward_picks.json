@@ -29713,12 +29713,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2026-12-22",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-21 20:11:24 EST",
+      "resolved_price": 341.695,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 5.05,
+      "pnl_dollar": 50.5
     },
     {
       "id": "Bollinger MR_stocks_COST_2026-12-17",
@@ -34896,15 +34896,15 @@
   ],
   "summary": {
     "total_picks": 1196,
-    "open": 514,
-    "won": 199,
+    "open": 513,
+    "won": 200,
     "lost": 483,
-    "win_rate": 29.2,
-    "avg_pnl_pct": -1.57,
-    "total_pnl_pct": -1073.94,
+    "win_rate": 29.3,
+    "avg_pnl_pct": -1.56,
+    "total_pnl_pct": -1068.89,
     "last_generate": "2026-12-21 14:37:28 EST",
-    "last_resolve": "2026-12-21 16:12:51 EST"
+    "last_resolve": "2026-12-21 20:11:24 EST"
   },
   "last_generate": "2026-12-21 14:37:28 EST",
-  "last_resolve": "2026-12-21 16:12:51 EST"
+  "last_resolve": "2026-12-21 20:11:24 EST"
 }
