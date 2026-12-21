@@ -22229,12 +22229,12 @@
       "generated_date": "2026-12-11",
       "expiry_date": "2027-01-01",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-21 16:12:51 EST",
+      "resolved_price": 724.56,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.24,
+      "pnl_dollar": 82.39
     },
     {
       "id": "Classic Momentum_stocks_ACN_2026-12-11",
@@ -25871,12 +25871,12 @@
       "generated_date": "2026-12-15",
       "expiry_date": "2027-01-05",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-21 16:12:51 EST",
+      "resolved_price": 724.56,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.78,
+      "pnl_dollar": 87.76
     },
     {
       "id": "Classic Momentum_stocks_ABBV_2026-12-15",
@@ -27678,12 +27678,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2027-01-06",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-21 16:12:51 EST",
+      "resolved_price": 724.56,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.49,
+      "pnl_dollar": 84.88
     },
     {
       "id": "Classic Momentum_stocks_MA_2026-12-16",
@@ -34896,15 +34896,15 @@
   ],
   "summary": {
     "total_picks": 1196,
-    "open": 517,
-    "won": 196,
+    "open": 514,
+    "won": 199,
     "lost": 483,
-    "win_rate": 28.9,
-    "avg_pnl_pct": -1.62,
-    "total_pnl_pct": -1099.45,
+    "win_rate": 29.2,
+    "avg_pnl_pct": -1.57,
+    "total_pnl_pct": -1073.94,
     "last_generate": "2026-12-21 14:37:28 EST",
-    "last_resolve": "2026-12-21 14:37:35 EST"
+    "last_resolve": "2026-12-21 16:12:51 EST"
   },
   "last_generate": "2026-12-21 14:37:28 EST",
-  "last_resolve": "2026-12-21 14:37:35 EST"
+  "last_resolve": "2026-12-21 16:12:51 EST"
 }
