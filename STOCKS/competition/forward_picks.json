@@ -36613,12 +36613,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-01-05",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-22 20:11:26 EST",
+      "resolved_price": 13.24,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.92,
+      "pnl_dollar": -39.18
     },
     {
       "id": "ML Ranker_penny_stocks_IONQ_2026-12-22",
@@ -36704,12 +36704,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-01-12",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-22 20:11:26 EST",
+      "resolved_price": 32.795,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.3,
+      "pnl_dollar": -52.99
     },
     {
       "id": "Meta Learner_penny_stocks_PLTR_2026-12-22",
@@ -36805,15 +36805,15 @@
   ],
   "summary": {
     "total_picks": 1261,
-    "open": 556,
+    "open": 554,
     "won": 205,
-    "lost": 500,
-    "win_rate": 29.1,
-    "avg_pnl_pct": -1.58,
-    "total_pnl_pct": -1114.42,
+    "lost": 502,
+    "win_rate": 29.0,
+    "avg_pnl_pct": -1.59,
+    "total_pnl_pct": -1123.64,
     "last_generate": "2026-12-22 14:36:16 EST",
-    "last_resolve": "2026-12-22 16:12:37 EST"
+    "last_resolve": "2026-12-22 20:11:26 EST"
   },
   "last_generate": "2026-12-22 14:36:16 EST",
-  "last_resolve": "2026-12-22 16:12:37 EST"
+  "last_resolve": "2026-12-22 20:11:26 EST"
 }
