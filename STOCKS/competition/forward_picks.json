@@ -36288,12 +36288,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-01-12",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-22 16:12:37 EST",
+      "resolved_price": 4.11,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.73,
+      "pnl_dollar": -57.34
     },
     {
       "id": "Breakout Momentum_penny_stocks_PLTR_2026-12-22",
@@ -36646,12 +36646,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-01-05",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-22 16:12:37 EST",
+      "resolved_price": 33.575,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.05,
+      "pnl_dollar": -30.46
     },
     {
       "id": "Meta Learner_penny_stocks_RIVN_2026-12-22",
@@ -36805,15 +36805,15 @@
   ],
   "summary": {
     "total_picks": 1261,
-    "open": 558,
+    "open": 556,
     "won": 205,
-    "lost": 498,
-    "win_rate": 29.2,
-    "avg_pnl_pct": -1.57,
-    "total_pnl_pct": -1105.64,
+    "lost": 500,
+    "win_rate": 29.1,
+    "avg_pnl_pct": -1.58,
+    "total_pnl_pct": -1114.42,
     "last_generate": "2026-12-22 14:36:16 EST",
-    "last_resolve": "2026-12-22 14:36:22 EST"
+    "last_resolve": "2026-12-22 16:12:37 EST"
   },
   "last_generate": "2026-12-22 14:36:16 EST",
-  "last_resolve": "2026-12-22 14:36:22 EST"
+  "last_resolve": "2026-12-22 16:12:37 EST"
 }
