@@ -14850,12 +14850,12 @@
       "generated_date": "2026-12-07",
       "expiry_date": "2027-01-18",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-23 16:13:17 EST",
+      "resolved_price": 64.435,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 10.37,
+      "pnl_dollar": 103.72
     },
     {
       "id": "Value + Quality_stocks_GOOGL_2026-12-07",
@@ -32901,12 +32901,12 @@
       "generated_date": "2026-12-18",
       "expiry_date": "2027-01-29",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-23 16:13:17 EST",
+      "resolved_price": 2.875,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.43,
+      "pnl_dollar": -54.28
     },
     {
       "id": "Consecutive Beats_penny_stocks_IONQ_2026-12-18",
@@ -36460,12 +36460,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-02-02",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-23 16:13:17 EST",
+      "resolved_price": 2.875,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.41,
+      "pnl_dollar": -64.13
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-22",
@@ -38257,12 +38257,12 @@
       "generated_date": "2026-12-23",
       "expiry_date": "2027-02-03",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-23 16:13:17 EST",
+      "resolved_price": 2.875,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.27,
+      "pnl_dollar": -52.72
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-23",
@@ -38602,15 +38602,15 @@
   ],
   "summary": {
     "total_picks": 1322,
-    "open": 597,
-    "won": 210,
-    "lost": 515,
-    "win_rate": 29.0,
+    "open": 593,
+    "won": 211,
+    "lost": 518,
+    "win_rate": 28.9,
     "avg_pnl_pct": -1.57,
-    "total_pnl_pct": -1139.59,
+    "total_pnl_pct": -1146.33,
     "last_generate": "2026-12-23 14:36:56 EST",
-    "last_resolve": "2026-12-23 14:37:01 EST"
+    "last_resolve": "2026-12-23 16:13:17 EST"
   },
   "last_generate": "2026-12-23 14:36:56 EST",
-  "last_resolve": "2026-12-23 14:37:01 EST"
+  "last_resolve": "2026-12-23 16:13:17 EST"
 }
