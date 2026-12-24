@@ -24117,12 +24117,12 @@
       "generated_date": "2026-12-14",
       "expiry_date": "2027-01-04",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-24 20:11:11 EST",
+      "resolved_price": 728.27,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.16,
+      "pnl_dollar": 81.6
     },
     {
       "id": "Classic Momentum_stocks_ABBV_2026-12-14",
@@ -40109,12 +40109,12 @@
       "generated_date": "2026-12-24",
       "expiry_date": "2027-02-04",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-24 20:11:11 EST",
+      "resolved_price": 1.19,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.18,
+      "pnl_dollar": -51.79
     },
     {
       "id": "Consecutive Beats_penny_stocks_PLTR_2026-12-24",
@@ -40458,15 +40458,15 @@
   ],
   "summary": {
     "total_picks": 1385,
-    "open": 634,
-    "won": 225,
-    "lost": 526,
+    "open": 632,
+    "won": 226,
+    "lost": 527,
     "win_rate": 30.0,
     "avg_pnl_pct": -1.4,
-    "total_pnl_pct": -1053.99,
+    "total_pnl_pct": -1051.01,
     "last_generate": "2026-12-24 14:36:48 EST",
-    "last_resolve": "2026-12-24 16:12:59 EST"
+    "last_resolve": "2026-12-24 20:11:11 EST"
   },
   "last_generate": "2026-12-24 14:36:48 EST",
-  "last_resolve": "2026-12-24 16:12:59 EST"
+  "last_resolve": "2026-12-24 20:11:11 EST"
 }
