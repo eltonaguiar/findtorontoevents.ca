@@ -17034,12 +17034,12 @@
       "generated_date": "2026-12-08",
       "expiry_date": "2027-01-19",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-24 16:12:59 EST",
+      "resolved_price": 65.7025,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 10.11,
+      "pnl_dollar": 101.1
     },
     {
       "id": "Value + Quality_stocks_GOOGL_2026-12-08",
@@ -22715,12 +22715,12 @@
       "generated_date": "2026-12-11",
       "expiry_date": "2027-01-22",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-24 16:12:59 EST",
+      "resolved_price": 65.7025,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 10.36,
+      "pnl_dollar": 103.59
     },
     {
       "id": "Value + Quality_stocks_GOOGL_2026-12-11",
@@ -29970,12 +29970,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-28",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-24 16:12:59 EST",
+      "resolved_price": 65.7025,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 10.24,
+      "pnl_dollar": 102.39
     },
     {
       "id": "Value + Quality_stocks_CRM_2026-12-17",
@@ -40458,15 +40458,15 @@
   ],
   "summary": {
     "total_picks": 1385,
-    "open": 637,
-    "won": 222,
+    "open": 634,
+    "won": 225,
     "lost": 526,
-    "win_rate": 29.7,
-    "avg_pnl_pct": -1.45,
-    "total_pnl_pct": -1084.7,
+    "win_rate": 30.0,
+    "avg_pnl_pct": -1.4,
+    "total_pnl_pct": -1053.99,
     "last_generate": "2026-12-24 14:36:48 EST",
-    "last_resolve": "2026-12-24 14:36:51 EST"
+    "last_resolve": "2026-12-24 16:12:59 EST"
   },
   "last_generate": "2026-12-24 14:36:48 EST",
-  "last_resolve": "2026-12-24 14:36:51 EST"
+  "last_resolve": "2026-12-24 16:12:59 EST"
 }
