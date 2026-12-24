@@ -589,6 +589,10 @@ const INITIAL_DATA: Creator[] = ensureAvatarForCreators([
 
 const DATA_VERSION = "14.0"; // Increment this to force reset localStorage
 const QUICK_ADD_DEFAULT_TAGS = ["LOVE THEIR CONTENT"];
+/** Platforms that always get checkLive=true on Quick Add, regardless of user preference. */
+const ALWAYS_LIVE_PLATFORMS: Platform[] = ["kick", "twitch", "youtube"];
+/** Platforms accepted in the Quick Add "platform:name" / "name:platform" suffix. */
+const QUICK_ADD_NAME_PLATFORMS = ["kick", "twitch", "youtube", "tiktok", "instagram"];
 
 /** Parse a pasted social URL (e.g. https://www.tiktok.com/@sunnystoktik) into platform + username + url. */
 function parseSocialUrl(input: string): { platform: Platform; username: string; url: string } | null {
@@ -612,6 +616,7 @@ function parseSocialUrl(input: string): { platform: Platform; username: string; 
     let username = "";
     if (path.startsWith("/@")) username = path.slice(2).split("/")[0] || "";
     else if (path.startsWith("/channel/")) username = path.split("/")[2] || "";
+    else if (path.startsWith("/user/")) username = path.slice(6).split("/")[0] || "";
     else if (path.startsWith("/c/")) username = path.slice(3).split("/")[0] || "";
     if (!username) return null;
     const canonical = host === "youtu.be" ? `https://youtube.com/@${username}` : url.toString();
@@ -621,6 +626,24 @@ function parseSocialUrl(input: string): { platform: Platform; username: string; 
     const username = path.slice(1).split("/")[0] || "";
     if (!username) return null;
     return { platform: "instagram", username, url: `https://instagram.com/${username}` };
+  }
+  if (host === "reddit.com" || host === "old.reddit.com") {
+    let username = "";
+    if (path.startsWith("/user/")) username = path.slice(6).split("/")[0] || "";
+    else if (path.startsWith("/u/")) username = path.slice(3).split("/")[0] || "";
+    if (!username) return null;
+    return { platform: "reddit", username, url: `https://www.reddit.com/user/${username}` };
+  }
+  if (host === "open.spotify.com" && path.startsWith("/user/")) {
+    const username = path.slice(6).split("/")[0] || "";
+    if (!username) return null;
+    return { platform: "spotify", username, url: `https://open.spotify.com/user/${username}` };
+  }
+  if (host === "twitter.com" || host === "x.com") {
+    if (path.length < 2) return null;
+    const username = path.slice(1).split("/")[0] || "";
+    if (!username) return null;
+    return { platform: "twitter", username, url: `https://x.com/${username}` };
   }
   if (host === "kick.com" && path.length > 1) {
     const username = path.slice(1).split("/")[0] || "";
@@ -732,7 +755,6 @@ function App() {
 
   const [creators, setCreators] = useState<Creator[]>(() => {
     try {
-      if (isGuestMode) return INITIAL_DATA;
       const savedVersion = localStorage.getItem("fav_creators_version");
       // Reset data if version mismatch (categories changed)
       if (savedVersion !== DATA_VERSION) {
@@ -947,7 +969,7 @@ function App() {
   const [showAdminFollowed, setShowAdminFollowed] = useState(false);
 
   /** Update text under Quick Add: success (creator + platforms), error, or loading. Clears after 8s (except loading). */
-  const [quickAddUpdate, setQuickAddUpdate] = useState<{ type: "success" | "error" | "loading"; message: string } | null>(null);
+  const [quickAddUpdate, setQuickAddUpdate] = useState<{ type: "success" | "error" | "warning" | "loading"; message: string } | null>(null);
 
   // Custom Categories State
   const [categories, setCategories] = useState<string[]>(() => {
@@ -1696,10 +1718,15 @@ function App() {
               /* ignore */
             }
           }
-          // Only apply guest list if user did NOT log in while we were fetching (otherwise we overwrite their list and e.g. Brunitarte disappears)
+          // Only apply guest list if user did NOT log in while we were fetching (otherwise we overwrite their list and e.g. Brunitarte disappears).
+          // Merge instead of replace: keep any locally-added creators the server list has not persisted yet.
           if (!authUserRef.current || authUserRef.current.id === 0) {
-            // Clear stale live states - these will be refreshed by live check
-            setCreators(clearLiveStates(withNotes));
+            setCreators((prev) => {
+              const serverIds = new Set(withNotes.map((c) => c.id));
+              const kept = prev.filter((c) => !serverIds.has(c.id));
+              // Clear stale live states - these will be refreshed by live check
+              return clearLiveStates(kept.length ? withNotes.concat(kept) : withNotes);
+            });
             setCreatorsLoadedFromApi(true);
           }
         } else {
@@ -2327,8 +2354,19 @@ function App() {
     // Show loading message while we query social media accounts
     setQuickAddUpdate({ type: "loading", message: "Searching social media accounts..." });
 
-    // If user pasted a URL (e.g. https://www.tiktok.com/@sunnystoktik), parse and add that single account
-    const parsedUrl = parseSocialUrl(quickAddValue);
+    // If user pasted a URL (e.g. https://www.tiktok.com/@sunnystoktik), parse and add that single account.
+    // Schemeless fallback: "tiktok.com/@user" (with or without scheme/www) still parses.
+    const quickAddInput = quickAddValue.trim();
+    const schemelessTiktok = /^(?:https?:\/\/)?(?:www\.)?tiktok\.com+\/?@([^/?#]+)/i.exec(quickAddInput);
+    const parsedUrl =
+      parseSocialUrl(quickAddValue) ||
+      (schemelessTiktok
+        ? {
+            platform: "tiktok" as Platform,
+            username: schemelessTiktok[1].toLowerCase(),
+            url: `https://www.tiktok.com/@${schemelessTiktok[1].toLowerCase()}`,
+          }
+        : null);
     if (parsedUrl) {
       const stableId = `${parsedUrl.username}-${parsedUrl.platform}`;
       if (creators.some((c) => c.id === stableId)) {
@@ -2341,7 +2379,9 @@ function App() {
         .split(/[-_.]/)
         .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
         .join(" ");
-      const shouldCheckLive = userPreferences.defaultLivePlatforms.includes(parsedUrl.platform);
+      const shouldCheckLive =
+        userPreferences.defaultLivePlatforms.includes(parsedUrl.platform) ||
+        ALWAYS_LIVE_PLATFORMS.includes(parsedUrl.platform);
       const account: SocialAccount = {
         id: crypto.randomUUID(),
         platform: parsedUrl.platform,
@@ -2379,10 +2419,17 @@ function App() {
       const platformLabel = parsedUrl.platform.charAt(0).toUpperCase() + parsedUrl.platform.slice(1);
       try {
         await saveCreatorsToBackend(newList);
-        setQuickAddUpdate({
-          type: "success",
-          message: `Added ${nameFromUsername} with 1 platform: ${platformLabel}.`,
-        });
+        setQuickAddUpdate(
+          authUser
+            ? {
+                type: "success",
+                message: `Added ${nameFromUsername} with 1 platform: ${platformLabel}. Tap the 🔔 bell on their card to track live notifications.`,
+              }
+            : {
+                type: "warning",
+                message: `Added ${nameFromUsername} with 1 platform: ${platformLabel}. ⚠ Not signed in — sign in to persist your followed users!`,
+              },
+        );
       } catch (e) {
         console.error("Quick add save failed", e);
         setQuickAddUpdate({
@@ -2393,9 +2440,18 @@ function App() {
       return;
     }
 
-    const parts = quickAddValue.split(":").map((p) => p.trim());
-    const name = parts[0];
-    let requestedPlatforms = parts.slice(1);
+    // Name:platform path. Supports "platform:name" (e.g. "kick:exampleuser") as well as "name:platform".
+    const tiktokUrlMatch = /^https?:\/\/(?:www\.)?tiktok\.com\/@([^/?#]+)/i.exec(quickAddValue.trim());
+    const colonParts = (() => {
+      const parts = quickAddValue.split(":").map((p) => p.trim());
+      return parts.length === 2 &&
+        QUICK_ADD_NAME_PLATFORMS.includes(parts[0].toLowerCase()) &&
+        !QUICK_ADD_NAME_PLATFORMS.includes(parts[1].toLowerCase())
+        ? [parts[1], parts[0]]
+        : parts;
+    })();
+    const name = tiktokUrlMatch ? tiktokUrlMatch[1] : colonParts[0];
+    let requestedPlatforms = tiktokUrlMatch ? ["tiktok"] : colonParts.slice(1);
 
     if (!name) return;
 
@@ -2436,7 +2492,9 @@ function App() {
         username: cleanUsername,
         followers: dummyFollowers,
         lastChecked: now,
-        checkLive: userPreferences.defaultLivePlatforms.includes(platform),
+        checkLive:
+          userPreferences.defaultLivePlatforms.includes(platform) ||
+          ALWAYS_LIVE_PLATFORMS.includes(platform),
       };
 
       if (platform === "kick") {
@@ -2470,6 +2528,15 @@ function App() {
       }
     });
 
+    if (accounts.length === 0 || name.includes("/")) {
+      setQuickAddUpdate({
+        type: "error",
+        message:
+          "Couldn't parse a supported profile. Paste a profile URL (tiktok, youtube, instagram, kick, twitch, twitter/x, reddit, spotify) or use name:platform with tiktok,kick,twitch,youtube,instagram.",
+      });
+      return;
+    }
+
     let avatarResult: string | null = null;
     if (accounts.length > 0) {
       try {
@@ -2480,7 +2547,11 @@ function App() {
     }
 
     // Mark as live streamer if any of the accounts' platforms are in the user's default live platforms
-    const hasLiveAccount = accounts.some((a) => userPreferences.defaultLivePlatforms.includes(a.platform));
+    const hasLiveAccount = accounts.some(
+      (a) =>
+        userPreferences.defaultLivePlatforms.includes(a.platform) ||
+        ALWAYS_LIVE_PLATFORMS.includes(a.platform),
+    );
     const newCreator: Creator = {
       id: crypto.randomUUID(),
       name: name
@@ -2509,10 +2580,17 @@ function App() {
     const platformsList = [...new Set(accounts.map((a) => a.platform))].map((p) => p.charAt(0).toUpperCase() + p.slice(1)).join(", ");
     try {
       await saveCreatorsToBackend(newList);
-      setQuickAddUpdate({
-        type: "success",
-        message: `Added ${newCreator.name} with platforms: ${platformsList}.`,
-      });
+      setQuickAddUpdate(
+        authUser
+          ? {
+              type: "success",
+              message: `Added ${newCreator.name} with platforms: ${platformsList}. Tap the 🔔 bell on their card to track live notifications.`,
+            }
+          : {
+              type: "warning",
+              message: `Added ${newCreator.name} with platforms: ${platformsList}. ⚠ Not signed in — sign in to persist your followed users!`,
+            },
+      );
     } catch (e) {
       console.error("Quick add save failed", e);
       setQuickAddUpdate({
@@ -3307,7 +3385,7 @@ function App() {
               WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent'
             }}>Sign in to continue</h2>
             <p style={{ color: '#94a3b8', fontSize: '0.95rem', lineHeight: 1.6, margin: '0 0 1.5rem 0' }}>
-              You&apos;ve been using Favorite Creators for a while! Create a free account to keep tracking your creators and unlock all features.
+              You&apos;ve been using Favorite Creators for a couple of days! Create a free account to keep tracking your creators and unlock all features.
             </p>
             <div style={{ textAlign: 'left', color: '#cbd5e1', fontSize: '0.85rem', marginBottom: '1.5rem', paddingLeft: '1rem' }}>
               &bull; Track creators across Twitch, Kick, TikTok &amp; YouTube<br/>
@@ -4016,21 +4094,27 @@ function App() {
               background:
                 quickAddUpdate.type === "success"
                   ? "rgba(34, 197, 94, 0.15)"
-                  : quickAddUpdate.type === "loading"
-                    ? "rgba(99, 102, 241, 0.15)"
-                    : "rgba(239, 68, 68, 0.15)",
+                  : quickAddUpdate.type === "warning"
+                    ? "rgba(251, 191, 36, 0.15)"
+                    : quickAddUpdate.type === "loading"
+                      ? "rgba(99, 102, 241, 0.15)"
+                      : "rgba(239, 68, 68, 0.15)",
               border: `1px solid ${quickAddUpdate.type === "success"
                 ? "rgba(34, 197, 94, 0.4)"
-                : quickAddUpdate.type === "loading"
-                  ? "rgba(99, 102, 241, 0.4)"
-                  : "rgba(239, 68, 68, 0.4)"
+                : quickAddUpdate.type === "warning"
+                  ? "rgba(251, 191, 36, 0.4)"
+                  : quickAddUpdate.type === "loading"
+                    ? "rgba(99, 102, 241, 0.4)"
+                    : "rgba(239, 68, 68, 0.4)"
                 }`,
               color:
                 quickAddUpdate.type === "success"
                   ? "#86efac"
-                  : quickAddUpdate.type === "loading"
-                    ? "#a5b4fc"
-                    : "#fca5a5",
+                  : quickAddUpdate.type === "warning"
+                    ? "#fcd34d"
+                    : quickAddUpdate.type === "loading"
+                      ? "#a5b4fc"
+                      : "#fca5a5",
               display: "flex",
               alignItems: "center",
               gap: "6px",
@@ -4038,6 +4122,8 @@ function App() {
           >
             {quickAddUpdate.type === "success" ? (
               "✓ "
+            ) : quickAddUpdate.type === "warning" ? (
+              "⚠ "
             ) : quickAddUpdate.type === "loading" ? (
               <span
                 style={{

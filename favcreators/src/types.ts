@@ -7,6 +7,7 @@ export type Platform =
   | "twitch"
   | "spotify"
   | "twitter"
+  | "reddit"
   | "other";
 
 export interface SocialAccount {

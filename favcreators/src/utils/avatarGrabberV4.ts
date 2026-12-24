@@ -73,6 +73,8 @@ async function fetchWithTimeout(
 // Utility: Validate URL is an actual image
 async function validateImageUrl(url: string): Promise<boolean> {
   if (!url || !url.startsWith("http")) return false;
+  // Reject default/placeholder art (Kick social logo, Twitch default avatars, …) at the shared gate.
+  if (isDefaultAvatar(url)) return false;
 
   // Quick validation: check for known image extensions or CDN patterns
   const imagePatterns = [
@@ -94,7 +96,7 @@ async function validateImageUrl(url: string): Promise<boolean> {
 }
 
 // Helper: Check if URL is a default/placeholder avatar (not a real custom avatar)
-function isDefaultAvatar(url: string): boolean {
+export function isDefaultAvatar(url: string): boolean {
   const defaultPatterns = [
     /user-default-pictures/i, // Twitch default avatars
     /default.*profile/i, // Generic default profile
@@ -102,9 +104,25 @@ function isDefaultAvatar(url: string): boolean {
     /no-profile/i, // No profile image
     /avatar-default/i, // Default avatar
     /default-avatar/i, // Default avatar
+    /kick-social-logo/i, // Kick social share card (kick.com/img/kick-social-logo-1200x630.png)
   ];
 
   return defaultPatterns.some((pattern) => pattern.test(url));
+}
+
+/**
+ * Accept a candidate avatar URL, rejecting default/placeholder images.
+ * Both Kick return sites go through here so they cannot drift apart.
+ */
+function acceptAvatarUrl(strategy: string, raw: unknown): string | null {
+  if (typeof raw !== "string") return null;
+  const url = raw.trim();
+  if (!url.startsWith("http")) return null;
+  if (isDefaultAvatar(url)) {
+    console.log(`[V4] ${strategy} returned default avatar, skipping`);
+    return null;
+  }
+  return url;
 }
 
 // Strategy 1: Twitch DecAPI
@@ -156,7 +174,8 @@ async function fetchKickAvatar(
       const resp = await fetchWithTimeout(apiUrl, 8000);
       if (resp.ok) {
         const data = await resp.json();
-        if (data?.user?.profile_pic) return data.user.profile_pic;
+        const accepted = acceptAvatarUrl(strategy, data?.user?.profile_pic);
+        if (accepted) return accepted;
       }
     } catch {
       // Direct fetch failed, try server/public proxies (no allorigins — CORS/429)
@@ -166,7 +185,8 @@ async function fetchKickAvatar(
     if (text && text.includes('"user"') && text.includes('"profile_pic"')) {
       try {
         const data = JSON.parse(text);
-        if (data?.user?.profile_pic) return data.user.profile_pic;
+        const accepted = acceptAvatarUrl(strategy, data?.user?.profile_pic);
+        if (accepted) return accepted;
       } catch {
         /* ignore */
       }

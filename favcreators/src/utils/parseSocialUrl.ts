@@ -22,6 +22,7 @@ export function parseSocialUrl(input: string): { platform: Platform; username: s
     let username = "";
     if (path.startsWith("/@")) username = path.slice(2).split("/")[0] || "";
     else if (path.startsWith("/channel/")) username = path.split("/")[2] || "";
+    else if (path.startsWith("/user/")) username = path.slice(6).split("/")[0] || "";
     else if (path.startsWith("/c/")) username = path.slice(3).split("/")[0] || "";
     if (!username) return null;
     const canonical = host === "youtu.be" ? `https://youtube.com/@${username}` : url.toString();
@@ -32,6 +33,24 @@ export function parseSocialUrl(input: string): { platform: Platform; username: s
     if (!username) return null;
     return { platform: "instagram", username, url: `https://instagram.com/${username}` };
   }
+  if (host === "reddit.com" || host === "old.reddit.com") {
+    let username = "";
+    if (path.startsWith("/user/")) username = path.slice(6).split("/")[0] || "";
+    else if (path.startsWith("/u/")) username = path.slice(3).split("/")[0] || "";
+    if (!username) return null;
+    return { platform: "reddit", username, url: `https://www.reddit.com/user/${username}` };
+  }
+  if (host === "open.spotify.com" && path.startsWith("/user/")) {
+    const username = path.slice(6).split("/")[0] || "";
+    if (!username) return null;
+    return { platform: "spotify", username, url: `https://open.spotify.com/user/${username}` };
+  }
+  if (host === "twitter.com" || host === "x.com") {
+    if (path.length < 2) return null;
+    const username = path.slice(1).split("/")[0] || "";
+    if (!username) return null;
+    return { platform: "twitter", username, url: `https://x.com/${username}` };
+  }
   if (host === "kick.com" && path.length > 1) {
     const username = path.slice(1).split("/")[0] || "";
     if (!username) return null;
@@ -41,11 +60,6 @@ export function parseSocialUrl(input: string): { platform: Platform; username: s
     const username = path.slice(1).split("/")[0] || "";
     if (!username) return null;
     return { platform: "twitch", username, url: `https://twitch.tv/${username}` };
-  }
-  if ((host === "twitter.com" || host === "x.com") && path.length > 1) {
-    const username = path.slice(1).split("/")[0] || "";
-    if (!username) return null;
-    return { platform: "twitter", username, url: `https://twitter.com/${username}` };
   }
   return null;
 }

@@ -4,6 +4,7 @@ import {
     fetchKickAvatar,
     fetchUnavatar,
     scrapeAvatarFromHtml,
+    isDefaultAvatar,
 } from "./avatarGrabberV4";
 
 /**
@@ -44,12 +45,11 @@ export async function fetchAllAvatars(
         // Skip if we've seen this URL before
         if (seenUrls.has(normalizedUrl)) return;
 
-        // Skip default/placeholder avatars
+        // Skip default/placeholder avatars (includes Kick's social share card)
         if (
             url.includes("dicebear.com") ||
             url.includes("ui-avatars.com") ||
-            url.includes("default-avatar") ||
-            url.includes("placeholder")
+            isDefaultAvatar(url)
         ) {
             return;
         }
