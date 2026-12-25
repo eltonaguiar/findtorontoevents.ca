@@ -17,6 +17,7 @@ header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
 
 require_once dirname(__FILE__) . '/session_auth.php';
 require_once dirname(__FILE__) . '/db_connect.php';
+require_once dirname(__FILE__) . '/live_status_window.php';
 require_once dirname(__FILE__) . '/creator_status_updates_schema.php';
 
 if (!isset($conn) || !$conn) {
@@ -149,7 +150,7 @@ if (!empty($account_keys)) {
                 'content_preview' => $row['content_preview'],
                 'content_thumbnail' => $row['content_thumbnail'],
                 'content_id' => $row['content_id'],
-                'is_live' => $row['is_live'] == 1,
+                'is_live' => fc_fresh_live_flag($row['is_live'] == 1, $row['last_checked']),
                 'viewer_count' => intval($row['viewer_count']),
                 'like_count' => intval($row['like_count']),
                 'comment_count' => intval($row['comment_count']),
@@ -160,7 +161,7 @@ if (!empty($account_keys)) {
                 'source' => 'status_updates'
             );
             
-            if ($row['is_live'] == 1) {
+            if (fc_fresh_live_flag($row['is_live'] == 1, $row['last_checked'])) {
                 $cache_stats['live_count']++;
             }
             

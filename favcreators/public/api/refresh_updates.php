@@ -114,6 +114,11 @@ foreach ($accounts as $account) {
         foreach ($fetch_result['updates'] as $update) {
             save_status_update_direct($conn, $creator_id, $creator_name, $platform, $username, $update);
         }
+        // A confirmed offline check clears any stored live stream row for this account.
+        if (empty($fetch_result['is_live'])) {
+            require_once dirname(__FILE__) . '/live_status_window.php';
+            fc_reset_live_on_offline($conn, $creator_id, $platform, $username);
+        }
         $updated_count++;
         
         $results[] = array(

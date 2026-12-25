@@ -121,15 +121,24 @@ if ($_FETCH_PLATFORM_DIRECT_ACCESS) {
 
     // Optionally save results to DB
     if ($save && !empty($result['updates'])) {
+        // db_config.php defines global $username for the DB user, so keep the
+        // account username in a variable it does not overwrite.
+        $checked_username = $username;
         require_once dirname(__FILE__) . '/db_connect.php';
         require_once dirname(__FILE__) . '/creator_status_updates_schema.php';
 
-        $cid = $creator_id ? $creator_id : $username;
-        $cname = $creator_name ? $creator_name : $username;
+        $cid = $creator_id ? $creator_id : $checked_username;
+        $cname = $creator_name ? $creator_name : $checked_username;
 
         foreach ($result['updates'] as $update) {
             // Save directly to DB (no internal POST needed)
-            save_status_update_direct($conn, $cid, $cname, $platform, $username, $update);
+            save_status_update_direct($conn, $cid, $cname, $platform, $checked_username, $update);
+        }
+
+        // If the check says offline, clear any stored live stream row for this account.
+        if (empty($result['is_live'])) {
+            require_once dirname(__FILE__) . '/live_status_window.php';
+            fc_reset_live_on_offline($conn, $cid, $platform, $checked_username);
         }
 
         $result['saved'] = true;
@@ -309,13 +318,15 @@ function fetch_tiktok_status($username) {
     $response = http_fetch($live_url);
 
     if ($response !== false) {
-        // TikTok live pages contain "LIVE" indicators and room_id when streaming
-        if (preg_match('/"isLiveStreaming"\s*:\s*true/i', $response) ||
-            preg_match('/room_id/i', $response) ||
-            (stripos($response, '"status":2') !== false && stripos($response, 'LiveRoom') !== false)) {
+        // Use the TLC.php-compatible detector (SIGI_STATE LiveRoom user.status / liveRoom.status,
+        // __UNIVERSAL_DATA_FOR_REHYDRATION__, then explicit live markers).
+        // Never match a bare "room_id" substring: offline pages contain it inside stream_data.
+        require_once dirname(__FILE__) . '/tiktok_live_detection.php';
+        $live_detection = fc_detect_tiktok_live($response);
+        if ($live_detection['live'] === true) {
             $is_live = true;
-            $title = '';
-            if (preg_match('/"title"\s*:\s*"([^"]+)"/i', $response, $m)) {
+            $title = $live_detection['title'] !== '' ? $live_detection['title'] : '';
+            if ($title === '' && preg_match('/"title"\s*:\s*"([^"]+)"/i', $response, $m)) {
                 $title = $m[1];
             }
             $updates[] = array(

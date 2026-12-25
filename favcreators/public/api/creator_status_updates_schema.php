@@ -64,10 +64,12 @@ $status_tables = array(
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
 );
 
-foreach ($status_tables as $name => $sql) {
-    $result = $conn->query($sql);
-    if (!$result) {
-        error_log("Failed to create table $name: " . $conn->error);
+// Use underscore-prefixed locals so including this file never clobbers the
+// caller's $result (fetch_platform_status.php keeps its response array there).
+foreach ($status_tables as $_schema_table => $_schema_sql) {
+    $_schema_result = $conn->query($_schema_sql);
+    if (!$_schema_result) {
+        error_log("Failed to create table $_schema_table: " . $conn->error);
     }
 }
 ?>
