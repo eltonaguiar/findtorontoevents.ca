@@ -142,6 +142,10 @@ test.describe('stale live indicator regressions', () => {
     expect(output).toContain('offline SIGI_STATE user.status=4 is not live');
     expect(output).toContain('fetch_tiktok_status offline page returns is_live=false');
     expect(output).toContain('fetch_tiktok_status offline page has no "Currently live on TikTok" row');
+    expect(output).toContain('D1 failed live fetch returns is_live null');
+    expect(output).toContain('D1 failed live fetch returns live_checked=false');
+    expect(output).toContain('D1 fetch_tiktok_status failed live fetch does not reset live row');
+    expect(output).toContain('D1 fetch_tiktok_status confirmed offline resets live row');
     expect(output).toContain('is_live=1 with last_checked 125 min ago is stale');
   });
 

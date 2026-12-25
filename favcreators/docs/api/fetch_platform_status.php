@@ -135,15 +135,21 @@ if ($_FETCH_PLATFORM_DIRECT_ACCESS) {
             save_status_update_direct($conn, $cid, $cname, $platform, $checked_username, $update);
         }
 
-        // If the check says offline, clear any stored live stream row for this account.
-        if (empty($result['is_live'])) {
-            require_once dirname(__FILE__) . '/live_status_window.php';
-            fc_reset_live_on_offline($conn, $cid, $platform, $checked_username);
-        }
+        // Only a confirmed offline check clears any stored live stream row for this account.
+        // A failed/undetermined live fetch (is_live === null, e.g. TikTok WAF/rate limit)
+        // must not destroy a stored live row.
+        require_once dirname(__FILE__) . '/live_status_window.php';
+        fc_reset_live_if_confirmed_offline($conn, $result, $cid, $platform, $checked_username);
 
         $result['saved'] = true;
         $conn->close();
     }
+
+    // Keep the response's is_live a boolean (false unless confirmed live) for existing
+    // consumers; live_checked tells whether the live check actually ran.
+    require_once dirname(__FILE__) . '/live_status_window.php';
+    $result['live_checked'] = fc_live_checked($result);
+    $result['is_live'] = ($result['is_live'] === true);
 
     echo json_encode(array_merge(array('ok' => true), $result));
     exit;
@@ -310,7 +316,11 @@ function fetch_kick_status($username) {
 function fetch_tiktok_status($username) {
     $updates = array();
     $error = null;
-    $is_live = false;
+    // Tri-state: true = detected live, false = detected offline,
+    // null = live status could not be determined (fetch failed / detector undetermined).
+    // Callers must not treat null as a confirmed offline result.
+    $is_live = null;
+    $live_checked = false;
     $account_url = "https://www.tiktok.com/@" . urlencode($username);
 
     // Check TikTok live status via the page
@@ -325,6 +335,7 @@ function fetch_tiktok_status($username) {
         $live_detection = fc_detect_tiktok_live($response);
         if ($live_detection['live'] === true) {
             $is_live = true;
+            $live_checked = true;
             $title = $live_detection['title'] !== '' ? $live_detection['title'] : '';
             if ($title === '' && preg_match('/"title"\s*:\s*"([^"]+)"/i', $response, $m)) {
                 $title = $m[1];
@@ -339,7 +350,12 @@ function fetch_tiktok_status($username) {
                 'viewer_count' => 0,
                 'content_published_at' => date('Y-m-d H:i:s')
             );
+        } elseif ($live_detection['live'] === false) {
+            // Confirmed offline.
+            $is_live = false;
+            $live_checked = true;
         }
+        // else: live === null (undetermined) -> is_live stays null, live_checked stays false
     }
 
     // Try to get recent post info from profile page
@@ -451,6 +467,7 @@ function fetch_tiktok_status($username) {
         'account_url' => $account_url,
         'found' => !empty($updates),
         'is_live' => $is_live,
+        'live_checked' => $live_checked,
         'updates' => $updates,
         'error' => $error
     );

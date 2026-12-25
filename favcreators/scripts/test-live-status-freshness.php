@@ -96,11 +96,17 @@ echo "fetch_tiktok_status()\n";
 class FcFakeHttp
 {
     public static $pages = array();
+    public static $fail = array();
     private $data = '';
     private $pos = 0;
 
     public function stream_open($path, $mode, $options, &$opened_path)
     {
+        foreach (self::$fail as $needle) {
+            if (strpos($path, $needle) !== false) {
+                return false; // simulate WAF block / rate limit / network error
+            }
+        }
         $this->data = '';
         foreach (self::$pages as $needle => $body) {
             if (strpos($path, $needle) !== false) {
@@ -151,7 +157,9 @@ if (function_exists('curl_init')) {
         '@callmedaddynow' => '<html><title>Download TikTok Lite - Make Your Day</title>' . $pad . '</html>',
     );
     $result = fetch_tiktok_status('callmedaddynow');
+    $tiktok_offline_result = $result;
     t_check('fetch_tiktok_status offline page returns is_live=false', $result['is_live'] === false, json_encode($result['is_live']));
+    t_check('fetch_tiktok_status offline page returns live_checked=true', $result['live_checked'] === true);
     $streamUpdates = array_values(array_filter($result['updates'], function ($u) {
         return isset($u['update_type']) && $u['update_type'] === 'stream';
     }));
@@ -167,11 +175,48 @@ if (function_exists('curl_init')) {
     );
     $result = fetch_tiktok_status('callmedaddynow');
     t_check('fetch_tiktok_status live page returns is_live=true', $result['is_live'] === true, json_encode($result['is_live']));
+    t_check('fetch_tiktok_status live page returns live_checked=true', $result['live_checked'] === true);
     $streamUpdates = array_values(array_filter($result['updates'], function ($u) {
         return isset($u['update_type']) && $u['update_type'] === 'stream' && !empty($u['is_live']);
     }));
     t_check('fetch_tiktok_status live page has one live stream update', count($streamUpdates) === 1, json_encode($streamUpdates));
     t_check('fetch_tiktok_status live stream title comes from SIGI_STATE', isset($streamUpdates[0]['content_title']) && $streamUpdates[0]['content_title'] === 'ROBLOX yes', isset($streamUpdates[0]['content_title']) ? $streamUpdates[0]['content_title'] : '');
+
+    // D1: live page fetch fails (WAF / rate limit / network error) while the profile page loads.
+    // Must be reported as undetermined (is_live null, live_checked false), never as offline.
+    FcFakeHttp::$pages = array(
+        '@callmedaddynow/live' => $liveSigi,
+        '@callmedaddynow' => '<html><title>Download TikTok Lite - Make Your Day</title>' . $pad . '</html>',
+    );
+    FcFakeHttp::$fail = array('@callmedaddynow/live');
+    $result = fetch_tiktok_status('callmedaddynow');
+    $tiktok_failed_result = $result;
+    t_check('D1 failed live fetch returns is_live null', $result['is_live'] === null, var_export($result['is_live'], true));
+    t_check('D1 failed live fetch returns live_checked=false', $result['live_checked'] === false);
+    t_check('D1 failed live fetch still returns profile updates', !empty($result['updates']), json_encode($result['updates']));
+    $livePreviews = array_values(array_filter($result['updates'], function ($u) {
+        return isset($u['content_preview']) && $u['content_preview'] === 'Currently live on TikTok';
+    }));
+    t_check('D1 failed live fetch has no "Currently live on TikTok" row', count($livePreviews) === 0);
+
+    // D1: live page fetch returns a short/unparseable body -> detector undetermined.
+    FcFakeHttp::$fail = array();
+    FcFakeHttp::$pages = array(
+        '@callmedaddynow/live' => '<html></html>',
+        '@callmedaddynow' => '<html><title>Download TikTok Lite - Make Your Day</title>' . $pad . '</html>',
+    );
+    $result = fetch_tiktok_status('callmedaddynow');
+    t_check('D1 undetermined detector result returns is_live null', $result['is_live'] === null, var_export($result['is_live'], true));
+    t_check('D1 undetermined detector result returns live_checked=false', $result['live_checked'] === false);
+    t_check('D1 undetermined detector result still returns profile updates', !empty($result['updates']));
+
+    // Both pages fail -> undetermined, not offline.
+    FcFakeHttp::$fail = array('@callmedaddynow');
+    FcFakeHttp::$pages = array();
+    $result = fetch_tiktok_status('callmedaddynow');
+    t_check('D1 both pages failing returns is_live null', $result['is_live'] === null, var_export($result['is_live'], true));
+    t_check('D1 both pages failing returns live_checked=false', $result['live_checked'] === false);
+    FcFakeHttp::$fail = array();
 }
 
 // ---------- 3. live window freshness ----------
@@ -196,6 +241,7 @@ class FcFakeConn
 {
     public $last_query = '';
     public $affected_rows = 1;
+    public $query_count = 0;
     public function real_escape_string($value)
     {
         return addslashes($value);
@@ -203,6 +249,7 @@ class FcFakeConn
     public function query($sql)
     {
         $this->last_query = $sql;
+        $this->query_count++;
         return true;
     }
 }
@@ -212,6 +259,35 @@ t_check('fc_reset_live_on_offline returns affected rows', $updated === 1, (strin
 t_check('fc_reset_live_on_offline sets is_live = 0', strpos($fakeConn->last_query, 'SET is_live = 0') !== false, $fakeConn->last_query);
 t_check('fc_reset_live_on_offline scopes to creator/platform/username/stream', strpos($fakeConn->last_query, "creator_id = 'callmedaddynow-tiktok'") !== false && strpos($fakeConn->last_query, "platform = 'tiktok'") !== false && strpos($fakeConn->last_query, "username = 'callmedaddynow'") !== false && strpos($fakeConn->last_query, "update_type = 'stream'") !== false && strpos($fakeConn->last_query, 'is_live = 1') !== false, $fakeConn->last_query);
 t_check('fc_reset_live_on_offline returns 0 without a connection', fc_reset_live_on_offline(null, 'x', 'tiktok', 'y') === 0);
+
+// D1 guard: fc_reset_live_if_confirmed_offline() is the only call site helper.
+// A failed/undetermined live fetch must NEVER issue the reset UPDATE.
+$guardConn = new FcFakeConn();
+$reset = fc_reset_live_if_confirmed_offline($guardConn, array('is_live' => null, 'live_checked' => false), 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+t_check('D1 undetermined (is_live null, live_checked false) does not reset live row', $reset === 0 && $guardConn->query_count === 0, 'reset=' . $reset . ' queries=' . $guardConn->query_count);
+$reset = fc_reset_live_if_confirmed_offline($guardConn, array('is_live' => false, 'live_checked' => false), 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+t_check('D1 is_live false with live_checked=false does not reset live row', $reset === 0 && $guardConn->query_count === 0, 'reset=' . $reset . ' queries=' . $guardConn->query_count);
+$reset = fc_reset_live_if_confirmed_offline($guardConn, array('is_live' => true, 'live_checked' => true), 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+t_check('D1 confirmed live does not reset live row', $reset === 0 && $guardConn->query_count === 0, 'reset=' . $reset . ' queries=' . $guardConn->query_count);
+$reset = fc_reset_live_if_confirmed_offline($guardConn, array('is_live' => false, 'live_checked' => true), 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+t_check('D1 confirmed offline DOES reset live row', $reset === 1 && $guardConn->query_count === 1 && strpos($guardConn->last_query, 'SET is_live = 0') !== false, 'reset=' . $reset . ' queries=' . $guardConn->query_count);
+$guardConn = new FcFakeConn();
+$reset = fc_reset_live_if_confirmed_offline($guardConn, array('is_live' => false), 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+t_check('D1 legacy fetcher result (no live_checked) with is_live=false DOES reset', $reset === 1 && $guardConn->query_count === 1, 'reset=' . $reset);
+$guardConn = new FcFakeConn();
+$reset = fc_reset_live_if_confirmed_offline($guardConn, array('is_live' => null), 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+t_check('D1 legacy fetcher result with is_live=null does not reset', $reset === 0 && $guardConn->query_count === 0);
+
+// D1 guard composed with real fetcher output (FcFakeHttp, curl disabled):
+// fetched offline -> resets; failed live fetch -> does not reset.
+if (isset($tiktok_offline_result) && isset($tiktok_failed_result)) {
+    $guardConn = new FcFakeConn();
+    $reset = fc_reset_live_if_confirmed_offline($guardConn, $tiktok_failed_result, 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+    t_check('D1 fetch_tiktok_status failed live fetch does not reset live row', $reset === 0 && $guardConn->query_count === 0, 'reset=' . $reset . ' queries=' . $guardConn->query_count);
+    $guardConn = new FcFakeConn();
+    $reset = fc_reset_live_if_confirmed_offline($guardConn, $tiktok_offline_result, 'callmedaddynow-tiktok', 'tiktok', 'callmedaddynow');
+    t_check('D1 fetch_tiktok_status confirmed offline resets live row', $reset === 1 && $guardConn->query_count === 1, 'reset=' . $reset . ' queries=' . $guardConn->query_count);
+}
 
 echo "\n" . ($__total - $__failures) . "/" . $__total . " checks passed\n";
 
