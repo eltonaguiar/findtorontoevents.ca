@@ -1,11 +1,19 @@
 name: Send Event Notifications
 
 on:
-  schedule:
-    # Daily notifications at 8:00 AM ET (13:00 UTC)
-    - cron: '0 13 * * *'
-    # Weekly notifications at 8:00 AM ET on Mondays (13:00 UTC)
-    - cron: '0 13 * * 1'
+  # SCHEDULE DISABLED 2026-12-25: fails every run with HTTP 401 Unauthorized.
+  # This repo has no EVENT_NOTIFY_API_KEY secret, the server's /fc/api/.env has
+  # no matching key (deploy-fc-api-hotfix in findtorontoevents_antigravity.ca
+  # rewrites that .env from FC_API_ENV_EXTRAS, which is not set either), and
+  # send_event_notifications.php is not in this repo's source tree, so it cannot
+  # be maintained from here. The older antigravity copy was disabled on
+  # 2026-02-26 for the same 401 auth issue. Re-enable only after both the repo
+  # secret and the server .env carry the same key.
+  # schedule:
+  #   # Daily notifications at 8:00 AM ET (13:00 UTC)
+  #   - cron: '0 13 * * *'
+  #   # Weekly notifications at 8:00 AM ET on Mondays (13:00 UTC)
+  #   - cron: '0 13 * * 1'
   workflow_dispatch:
     inputs:
       notification_type:
