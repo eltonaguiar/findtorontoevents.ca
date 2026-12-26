@@ -27735,12 +27735,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-26",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-26 00:28:45 EST",
+      "resolved_price": 176.49,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 2.9,
+      "pnl_dollar": 28.98
     },
     {
       "id": "Bollinger MR_stocks_COST_2026-12-16",
@@ -28604,12 +28604,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-26",
       "hold_days_max": 10,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-26 00:28:45 EST",
+      "resolved_price": 29.68,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -2.41,
+      "pnl_dollar": -24.08
     },
     {
       "id": "Bollinger MR_forex_UDN_2026-12-16",
@@ -33963,12 +33963,12 @@
       "generated_date": "2026-12-21",
       "expiry_date": "2026-12-26",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-26 00:28:45 EST",
+      "resolved_price": 16.46,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.09,
+      "pnl_dollar": 0.91
     },
     {
       "id": "Quality Compounders_forex_UUP_2026-12-21",
@@ -41050,15 +41050,15 @@
   ],
   "summary": {
     "total_picks": 1405,
-    "open": 637,
-    "won": 231,
-    "lost": 537,
-    "win_rate": 30.1,
+    "open": 634,
+    "won": 233,
+    "lost": 538,
+    "win_rate": 30.2,
     "avg_pnl_pct": -1.37,
-    "total_pnl_pct": -1054.91,
+    "total_pnl_pct": -1054.33,
     "last_generate": "2026-12-25 14:36:23 EST",
-    "last_resolve": "2026-12-25 20:11:01 EST"
+    "last_resolve": "2026-12-26 00:28:45 EST"
   },
   "last_generate": "2026-12-25 14:36:23 EST",
-  "last_resolve": "2026-12-25 20:11:01 EST"
+  "last_resolve": "2026-12-26 00:28:45 EST"
 }
