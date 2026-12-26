@@ -1,10 +1,18 @@
 name: Send Morning Goal Follow-Ups
 
 on:
-  schedule:
-    # Run at 14:00 UTC = 9:00 AM EST / 10:00 AM EDT
-    # The PHP endpoint has its own 8-10 AM EST window check as a safety net
-    - cron: '0 14 * * *'
+  # SCHEDULE DISABLED 2026-12-25: fails every run with HTTP 403 Unauthorized.
+  # This repo has no EVENT_NOTIFY_API_KEY secret, and the server's /fc/api/.env
+  # has no matching ACCOUNTABILITY_REMINDER_KEY / EVENT_NOTIFY_API_KEY (the
+  # .env is rewritten by the deploy-fc-api-hotfix workflow in
+  # findtorontoevents_antigravity.ca from FC_API_ENV_EXTRAS, which is not set).
+  # The same workflow was disabled in findtorontoevents_antigravity.ca on
+  # 2026-05-23 (HTTP 403, missing EVENT_NOTIFY_API_KEY). Re-enable only after
+  # both the repo secret and the server .env carry the same key.
+  # schedule:
+  #   # Run at 14:00 UTC = 9:00 AM EST / 10:00 AM EDT
+  #   # The PHP endpoint has its own 8-10 AM EST window check as a safety net
+  #   - cron: '0 14 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
