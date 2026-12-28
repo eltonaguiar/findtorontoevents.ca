@@ -30168,12 +30168,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-28",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-28 20:10:21 EST",
+      "resolved_price": 400.9615,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.02,
+      "pnl_dollar": 80.21
     },
     {
       "id": "Consecutive Beats_stocks_META_2026-12-17",
@@ -30226,12 +30226,12 @@
       "generated_date": "2026-12-17",
       "expiry_date": "2027-01-28",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-28 20:10:21 EST",
+      "resolved_price": 400.9615,
+      "resolved_reason": "TP_HIT",
+      "pnl_pct": 8.02,
+      "pnl_dollar": 80.21
     },
     {
       "id": "Consecutive Beats_stocks_TMO_2026-12-17",
@@ -42839,15 +42839,15 @@
   ],
   "summary": {
     "total_picks": 1466,
-    "open": 647,
-    "won": 245,
+    "open": 645,
+    "won": 247,
     "lost": 574,
-    "win_rate": 29.9,
-    "avg_pnl_pct": -1.41,
-    "total_pnl_pct": -1156.35,
+    "win_rate": 30.1,
+    "avg_pnl_pct": -1.39,
+    "total_pnl_pct": -1140.31,
     "last_generate": "2026-12-28 14:36:58 EST",
-    "last_resolve": "2026-12-28 16:12:40 EST"
+    "last_resolve": "2026-12-28 20:10:21 EST"
   },
   "last_generate": "2026-12-28 14:36:58 EST",
-  "last_resolve": "2026-12-28 16:12:40 EST"
+  "last_resolve": "2026-12-28 20:10:21 EST"
 }
