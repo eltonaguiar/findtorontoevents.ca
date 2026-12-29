@@ -5283,6 +5283,11 @@ function mpOpenSocket() {
     MP.socket.on('host_changed', function(data) {
       addChatMessage(null, data.newHostName + ' is now the host', true);
       if (data.newHostId === MP.playerId) MP.isHost = true;
+      // Reflect the new host immediately: the start button was only rendered
+      // in showWaitingRoom, so a promoted host kept seeing 'Waiting for host'
+      // with no start button until the next full render.
+      var sb = document.getElementById('mp-start-btn');
+      if (sb) sb.style.display = MP.isHost ? 'block' : 'none';
       if (!state.gameStarted) refreshWaitingRoom();
     });
 
