@@ -63,7 +63,7 @@ const WEAPONS = {
 
 class FPSGameServer {
   constructor(options = {}) {
-    this.port = options.port || process.env.FPS_PORT || 3003;
+    this.port = options.port || process.env.PORT || process.env.FPS_PORT || 3003;
     this.corsOrigin = options.corsOrigin || process.env.CORS_ORIGIN || '*';
 
     this.app = express();
@@ -211,6 +211,13 @@ class FPSGameServer {
   // ─── REST API ROUTES ───────────────────────────────────────────────────────
   setupRoutes() {
     // Health check
+    // Root health route: most hosting platforms health-check '/' by default,
+    // and a bare socket.io server answers 404 there, so the deploy never goes live.
+    this.app.get('/', (req, res) => {
+      res.json({ status: 'ok', service: 'fps-server', rooms: this.rooms.size,
+                 players: this.playerSockets.size });
+    });
+
     this.app.get('/health', (req, res) => {
       res.json({
         status: 'ok',
@@ -1183,7 +1190,7 @@ class FPSGameServer {
 // Start if run directly
 if (require.main === module) {
   const server = new FPSGameServer({
-    port: process.env.FPS_PORT || 3003,
+    port: process.env.PORT || process.env.FPS_PORT || 3003,
     corsOrigin: process.env.CORS_ORIGIN || '*'
   });
 

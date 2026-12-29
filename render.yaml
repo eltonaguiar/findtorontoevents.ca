@@ -1,0 +1,18 @@
+# Render blueprint for the FPS Arena realtime server (vr/server/fps-server.js).
+# One-click deploy: Render dashboard -> New -> Blueprint -> this repo.
+# The service is a long-running Node process with WebSockets; the free plan
+# spins down after 15 idle minutes and wakes on the first request (~1 min).
+# After Render assigns the URL (https://<name>.onrender.com), set it in
+# vr/game-arena/fps-arena.html as MP_SERVER_ORIGIN (no :3003 suffix).
+services:
+  - type: web
+    name: fps-server
+    runtime: node
+    rootDir: vr/server
+    buildCommand: npm ci --omit=dev || npm install --omit=dev
+    startCommand: node fps-server.js
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
