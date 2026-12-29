@@ -5222,6 +5222,7 @@ function mpOpenSocket() {
       // The lobby may have asked for the room list before the socket was up
       // (selectGameMode fires both at once) - refresh it now that we are online.
       if (MP.gameMode === 'multiplayer') refreshRoomList();
+      if (MP.pendingCreate) createMultiplayerRoom();
     });
 
     MP.socket.on('disconnect', function() {
@@ -5464,7 +5465,16 @@ window.joinRoom = function(roomId) {
 };
 
 window.createMultiplayerRoom = function() {
-  if (!MP.connected) { mpConnect(); return; }
+  if (!MP.connected) {
+    // Queue the click: without this the button silently did nothing while
+    // the socket was still connecting (the common case right after entering
+    // the lobby), and the intent was dropped.
+    MP.pendingCreate = true;
+    showToast('Connecting to server...');
+    mpConnect();
+    return;
+  }
+  MP.pendingCreate = false;
   MP.socket.emit('create_room', {
     userId: state.userId,
     userName: state.userName,
