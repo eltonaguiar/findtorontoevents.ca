@@ -5114,6 +5114,19 @@ function showToast(text) {
 // =============================================================================
 // MULTIPLAYER CLIENT MODULE
 // =============================================================================
+// Realtime server location.
+// Default: this host on port 3003 - only reachable when fps-server runs next
+// to the site, which shared hosting cannot do. When the server is hosted
+// elsewhere (e.g. Render), set MP_SERVER_ORIGIN to its origin, e.g.
+// 'https://findtorontoevents-fps.onrender.com' - no :3003 suffix.
+var MP_SERVER_ORIGIN = '';
+function mpHttpBase() {
+  return MP_SERVER_ORIGIN || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
+}
+function mpWsUrl() {
+  return mpHttpBase().replace(/^http/, 'ws');
+}
+
 var MP = {
   socket: null,
   connected: false,
@@ -5122,7 +5135,7 @@ var MP = {
   isHost: false,
   gameMode: 'solo',
   remotePlayers: {},
-  serverUrl: (window.location.protocol === 'https:' ? 'wss://' : 'ws://') + window.location.hostname + ':3003',
+  serverUrl: mpWsUrl(),
   lobbyDifficulty: 'normal',
   failedAttempts: 0,
   offline: false,
@@ -5139,7 +5152,7 @@ function mpServerReachable(cb) {
   if (MP.probeInFlight) { MP.probeCallbacks.push(cb); return; }
   MP.probeInFlight = true;
   MP.probeCallbacks = [cb];
-  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms';
+  var url = mpHttpBase() + '/api/fps/rooms';
   var done = false;
   var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
   var timer = setTimeout(function() { finish(false); }, 4000);
@@ -5394,7 +5407,7 @@ window.refreshRoomList = function() {
     mpConnect();
     return;
   }
-  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms';
+  var url = mpHttpBase() + '/api/fps/rooms';
   fetch(url).then(function(r) { return r.json(); }).then(function(data) {
     var list = document.getElementById('mp-room-list');
     if (!data.rooms || data.rooms.length === 0) {
@@ -5464,7 +5477,7 @@ function showWaitingRoom(room) {
 
 function refreshWaitingRoom() {
   if (!MP.roomId) return;
-  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms/' + MP.roomId;
+  var url = mpHttpBase() + '/api/fps/rooms/' + MP.roomId;
   fetch(url).then(function(r) { return r.json(); }).then(function(data) {
     if (data.room) renderWaitingPlayers(data.room.players);
   }).catch(function() {});
