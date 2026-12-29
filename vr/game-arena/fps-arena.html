@@ -5200,6 +5200,9 @@ function mpOpenSocket() {
       MP.failedAttempts = 0;
       MP.offline = false;
       updateMPStatus('connected', 'Online');
+      // The lobby may have asked for the room list before the socket was up
+      // (selectGameMode fires both at once) - refresh it now that we are online.
+      if (MP.gameMode === 'multiplayer') refreshRoomList();
     });
 
     MP.socket.on('disconnect', function() {
