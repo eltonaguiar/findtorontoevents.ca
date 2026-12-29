@@ -798,6 +798,9 @@
     <div id="age-gate-actions">
       <button class="age-btn login-btn" id="btn-login" style="display:none" onclick="goToLogin()">Log In to FavCreators</button>
       <button class="age-btn confirm" id="btn-confirm-age" disabled onclick="confirmAge()">I am 18+ &mdash; Enter Arena</button>
+      <p style="margin-top: 12px; font-size: 13px;">
+        📱 <a href="fps-arena-mobile.html" style="color: #7cc4ff; text-decoration: underline;">Mobile version</a> - touch controls
+      </p>
       <button class="age-btn cancel" onclick="window.location.href='/vr/game-arena/'">Go Back</button>
     </div>
     <p class="age-gate-footer">
@@ -1238,6 +1241,14 @@
 // ─── CONSTANTS ──────────────────────────────────────────────────────────────
 var FC_SESSION_URL = '/fc/api/session_check.php';
 var FC_LOGIN_URL = '/fc/';
+// Temporary test window (owner request, 72h): the FavCreators login
+// requirement is bypassed until this timestamp so the game can be tested on
+// other devices. The 18+ confirmation stays required. Once the timestamp
+// passes the gate reverts to login-only with no further edits needed.
+var AGE_GATE_LOGIN_BYPASS_UNTIL = '2027-01-02T05:00:00Z';
+function loginBypassActive() {
+  return Date.now() < Date.parse(AGE_GATE_LOGIN_BYPASS_UNTIL);
+}
 
 var ARENA_SIZE = 80;
 var MATCH_DURATION = 300; // 5 minutes
@@ -2523,9 +2534,17 @@ function checkAuth() {
 
   function showNotLoggedIn() {
     statusEl.className = 'login-status not-logged-in';
-    statusText.innerHTML = '&#10007; Not logged in. You must log in with a FavCreators account to play.';
-    btnLogin.style.display = 'inline-block';
-    btnConfirm.disabled = true;
+    if (loginBypassActive()) {
+      state.userId = 0;
+      state.userName = 'Guest';
+      statusText.innerHTML = '&#9888; Guest mode - login bypassed for testing until ' + AGE_GATE_LOGIN_BYPASS_UNTIL + '. Confirm you are 18+ to enter.';
+      btnLogin.style.display = 'none';
+      btnConfirm.disabled = false;
+    } else {
+      statusText.innerHTML = '&#10007; Not logged in. You must log in with a FavCreators account to play.';
+      btnLogin.style.display = 'inline-block';
+      btnConfirm.disabled = true;
+    }
   }
 }
 
@@ -2534,7 +2553,7 @@ window.goToLogin = function() {
 };
 
 window.confirmAge = function() {
-  if (!state.authenticated) return;
+  if (!state.authenticated && !loginBypassActive()) return;
   sessionStorage.setItem('fps_age_confirmed', 'true');
   enterGame();
 };
