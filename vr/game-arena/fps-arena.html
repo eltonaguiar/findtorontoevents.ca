@@ -5130,10 +5130,49 @@ var MP = {
 };
 
 // ─── MP: Connect to Server ─────────────────────────────────────────────────
+// Pre-flight probe: the realtime server (vr/server/fps-server.js, a Node
+// process on port 3003) cannot run on the shared host, so in production the
+// endpoint is unreachable. Probing the HTTP endpoint first means we never
+// open a WebSocket to a dead port (which spams the console with
+// 'WebSocket connection ... failed' on every retry).
+function mpServerReachable(cb) {
+  if (MP.probeInFlight) { MP.probeCallbacks.push(cb); return; }
+  MP.probeInFlight = true;
+  MP.probeCallbacks = [cb];
+  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms';
+  var done = false;
+  var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+  var timer = setTimeout(function() { finish(false); }, 4000);
+  function finish(ok) {
+    if (done) return;
+    done = true; clearTimeout(timer);
+    if (ctrl) { try { ctrl.abort(); } catch (e) {} }
+    MP.probeInFlight = false;
+    var cbs = MP.probeCallbacks; MP.probeCallbacks = [];
+    cbs.forEach(function(f) { f(ok); });
+  }
+  fetch(url, ctrl ? { signal: ctrl.signal } : {})
+    .then(function(r) { finish(r.ok); })
+    .catch(function() { finish(false); });
+}
+
 function mpConnect() {
   if (MP.socket && MP.socket.connected) return;
   if (typeof io === 'undefined') { console.warn('[MP] Socket.io not loaded'); return; }
+  if (MP.offline) { showMpOfflineNotice(); return; }
+  mpServerReachable(function(reachable) {
+    if (!reachable) {
+      MP.offline = true;
+      updateMPStatus('disconnected', 'Multiplayer server offline');
+      showMpOfflineNotice();
+      return;
+    }
+    mpOpenSocket();
+  });
+}
 
+function mpOpenSocket() {
+  if (MP.socket && MP.socket.connected) return;
   try {
     MP.socket = io(MP.serverUrl, {
       transports: ['websocket', 'polling'],

@@ -9,6 +9,9 @@ on:
       - 'STOCKS/competition/**'
       - 'STOCKS/algorithm-competition.html'
       - 'updates/index.html'
+      - 'vr/game-arena/fps-arena.html'
+      - 'vr/game-arena/fps-v5/prototype-realistic.html'
+      - 'vr/game-arena/fps-v5/prototype-krunker.html'
   workflow_dispatch:
   workflow_run:
     workflows: ["Algorithm Competition Refresh"]
@@ -69,6 +72,15 @@ jobs:
           # Upload updated updates page
           cd $REMOTE_BASE/updates
           put updates/index.html
+
+          # VR game files: FPS Arena (multiplayer offline fallback) and the
+          # fps-v5 prototypes (camera-subtree raycast fix).
+          mkdir -p $REMOTE_BASE/vr/game-arena/fps-v5
+          cd $REMOTE_BASE/vr/game-arena
+          put vr/game-arena/fps-arena.html
+          cd $REMOTE_BASE/vr/game-arena/fps-v5
+          put vr/game-arena/fps-v5/prototype-realistic.html
+          put vr/game-arena/fps-v5/prototype-krunker.html
 
           echo "Upload complete"
           bye
