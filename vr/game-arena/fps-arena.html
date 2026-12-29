@@ -5123,7 +5123,10 @@ var MP = {
   gameMode: 'solo',
   remotePlayers: {},
   serverUrl: (window.location.protocol === 'https:' ? 'wss://' : 'ws://') + window.location.hostname + ':3003',
-  lobbyDifficulty: 'normal'
+  lobbyDifficulty: 'normal',
+  failedAttempts: 0,
+  offline: false,
+  quickAttempts: 0
 };
 
 // ─── MP: Connect to Server ─────────────────────────────────────────────────
@@ -5142,6 +5145,8 @@ function mpConnect() {
 
     MP.socket.on('connect', function() {
       MP.connected = true;
+      MP.failedAttempts = 0;
+      MP.offline = false;
       updateMPStatus('connected', 'Online');
     });
 
@@ -5152,7 +5157,17 @@ function mpConnect() {
 
     MP.socket.on('connect_error', function() {
       MP.connected = false;
-      updateMPStatus('disconnected', 'Server unavailable');
+      MP.failedAttempts++;
+      // The realtime server (vr/server/fps-server.js, port 3003) is a Node
+      // process that cannot run on the shared host, so in production this
+      // endpoint is simply unreachable. Fail fast instead of retrying forever.
+      if (MP.failedAttempts >= 2 && !MP.offline) {
+        MP.offline = true;
+        updateMPStatus('disconnected', 'Multiplayer server offline');
+        showMpOfflineNotice();
+      } else {
+        updateMPStatus('disconnected', 'Server unavailable');
+      }
     });
 
     // Room events
@@ -5318,8 +5333,23 @@ window.startSoloGame = function() {
   initGame();
 };
 
+// ─── MP: Offline fallback ───────────────────────────────────────────────────
+// The socket.io server (vr/server/fps-server.js) is a Node process on port
+// 3003 and cannot run on the shared host, so PvP is unreachable in production
+// until it is deployed somewhere. Offer the bot match instead of a dead lobby.
+function showMpOfflineNotice() {
+  var list = document.getElementById('mp-room-list');
+  if (list) {
+    list.innerHTML = '<div style="text-align:center;padding:16px;font-size:13px;color:#ef4444;">' +
+      'Multiplayer server is offline.' +
+      '<div style="color:#94a3b8;margin:6px 0 12px;">The realtime server for this game is not running, so PvP rooms are unavailable right now.</div>' +
+      '<button class="lobby-btn" onclick="startSoloGame()">Play vs bots instead</button></div>';
+  }
+}
+
 // ─── MP: Room Management ───────────────────────────────────────────────────
 window.refreshRoomList = function() {
+  if (MP.offline) { showMpOfflineNotice(); return; }
   if (!MP.connected) {
     document.getElementById('mp-room-list').innerHTML = '<div style="text-align:center;color:#ef4444;padding:16px;font-size:13px;">Not connected to server. Retrying...</div>';
     mpConnect();
@@ -5365,7 +5395,17 @@ window.createMultiplayerRoom = function() {
 };
 
 window.startQuickMatch = function() {
-  if (!MP.connected) { mpConnect(); setTimeout(startQuickMatch, 2000); return; }
+  if (!MP.connected) {
+    if (MP.offline || MP.quickAttempts >= 3) {
+      showToast('Multiplayer server offline - starting a bot match');
+      startSoloGame();
+      return;
+    }
+    MP.quickAttempts++;
+    mpConnect();
+    setTimeout(startQuickMatch, 2000);
+    return;
+  }
   MP.socket.emit('quick_match', {
     userId: state.userId,
     userName: state.userName,

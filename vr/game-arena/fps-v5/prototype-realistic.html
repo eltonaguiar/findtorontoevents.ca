@@ -1694,7 +1694,13 @@ function shoot() {
   for (let p=0;p<pellets;p++) {
     const dir = new THREE.Vector3((Math.random()-0.5)*spread,(Math.random()-0.5)*spread,-1).normalize();
     raycaster.set(camera.position, dir.applyQuaternion(camera.quaternion)); raycaster.far = 250;
-    const hits = raycaster.intersectObjects(scene.children, true);
+    // Exclude the camera's own subtree (weapon viewmodel, muzzle flash): it
+    // always sits closer than any target, so hits[0] used to be the gun and
+    // every shot against a bot silently did nothing.
+    const hits = raycaster.intersectObjects(scene.children, true).filter(h => {
+      for (let o = h.object; o; o = o.parent) { if (o === camera) return false; }
+      return true;
+    });
     if (hits.length > 0) {
       const hit = hits[0];
       if (hit.face) addBulletHole(hit.point, hit.face.normal);
