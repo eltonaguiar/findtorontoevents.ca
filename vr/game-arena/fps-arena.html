@@ -5119,7 +5119,7 @@ function showToast(text) {
 // to the site, which shared hosting cannot do. When the server is hosted
 // elsewhere (e.g. Render), set MP_SERVER_ORIGIN to its origin, e.g.
 // 'https://findtorontoevents-fps.onrender.com' - no :3003 suffix.
-var MP_SERVER_ORIGIN = '';
+var MP_SERVER_ORIGIN = 'https://fps-server-5t1x.onrender.com';
 function mpHttpBase() {
   return MP_SERVER_ORIGIN || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
 }
