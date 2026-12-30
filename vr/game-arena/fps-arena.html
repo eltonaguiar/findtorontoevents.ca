@@ -4002,6 +4002,9 @@ function updatePlayerMovement(dt) {
       // Low camera
       var slideHeight = PLAYER_HEIGHT - 0.8;
       if (camera.position.y > slideHeight) camera.position.y = slideHeight;
+      // Sliding must respect walls too - it used to skip collision entirely
+      // and end the slide stuck inside a structure (then get snapped out = "teleport").
+      resolveStructureCollision(camera.position);
       return; // Skip normal movement during slide
     }
   }
@@ -4059,30 +4062,43 @@ function updatePlayerMovement(dt) {
   newPos.x = Math.max(-half, Math.min(half, newPos.x));
   newPos.z = Math.max(-half, Math.min(half, newPos.z));
 
-  // Simple structure collision
-  arenaObjects.forEach(function(obj) {
-    if (!obj.geometry || !obj.geometry.parameters) return;
-    var p = obj.geometry.parameters;
-    var w = (p.width || 0) / 2 + 0.3;
-    var h = (p.height || 0) / 2;
-    var d = (p.depth || 0) / 2 + 0.3;
-    var op = obj.position;
-
-    if (Math.abs(newPos.x - op.x) < w &&
-        Math.abs(newPos.y - op.y) < h + PLAYER_HEIGHT * 0.5 &&
-        Math.abs(newPos.z - op.z) < d) {
-      // Push out
-      var dx = newPos.x - op.x;
-      var dz = newPos.z - op.z;
-      if (Math.abs(dx / w) > Math.abs(dz / d)) {
-        newPos.x = op.x + (dx > 0 ? w : -w);
-      } else {
-        newPos.z = op.z + (dz > 0 ? d : -d);
-      }
-    }
-  });
+  // Structure collision (two passes so corners settle instead of jittering)
+  resolveStructureCollision(newPos);
 
   camera.position.copy(newPos);
+}
+
+// Push a position out of any arena structure it overlaps.
+// These boxes are only ever rotated about Y (the boundary walls are 90 deg),
+// so the world-space half extents must be swapped for rotated boxes -
+// reading the unrotated geometry made the side walls phantom slabs.
+function resolveStructureCollision(pos) {
+  var eyeHeight = PLAYER_HEIGHT - (state.crouchLerp * 0.6);
+  var feet = pos.y - eyeHeight;
+  for (var pass = 0; pass < 2; pass++) {
+    arenaObjects.forEach(function(obj) {
+      if (!obj.geometry || !obj.geometry.parameters) return;
+      var p = obj.geometry.parameters;
+      var hw = (p.width || 0) / 2 + 0.3;
+      var hd = (p.depth || 0) / 2 + 0.3;
+      if (Math.abs(Math.sin(obj.rotation.y)) > 0.7) { var t = hw; hw = hd; hd = t; }
+      var h = (p.height || 0) / 2;
+      var op = obj.position;
+
+      // no vertical overlap with the player's body -> can't block
+      if (op.y + h <= feet || op.y - h >= pos.y) return;
+
+      if (Math.abs(pos.x - op.x) < hw && Math.abs(pos.z - op.z) < hd) {
+        var dx = pos.x - op.x;
+        var dz = pos.z - op.z;
+        if (Math.abs(dx / hw) > Math.abs(dz / hd)) {
+          pos.x = op.x + (dx > 0 ? hw : -hw);
+        } else {
+          pos.z = op.z + (dz > 0 ? hd : -hd);
+        }
+      }
+    });
+  }
 }
 
 // ─── ENHANCED BOT AI ────────────────────────────────────────────────────────
@@ -4245,6 +4261,7 @@ function updateBots(dt) {
       var p = obj.geometry.parameters;
       var ow = (p.width || 0) / 2 + 0.8;
       var od = (p.depth || 0) / 2 + 0.8;
+      if (Math.abs(Math.sin(obj.rotation.y)) > 0.7) { var ot = ow; ow = od; od = ot; }
       var op = obj.position;
       if (Math.abs(bot.position.x - op.x) < ow && Math.abs(bot.position.z - op.z) < od) {
         var dx = bot.position.x - op.x;
