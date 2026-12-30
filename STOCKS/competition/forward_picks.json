@@ -18669,12 +18669,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-30",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 175.31,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.62,
+      "pnl_dollar": -6.15
     },
     {
       "id": "Trend Following_stocks_V_2026-12-09",
@@ -19394,12 +19394,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-30",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 175.31,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.62,
+      "pnl_dollar": -6.15
     },
     {
       "id": "Meta Learner_stocks_LIN_2026-12-09",
@@ -19452,12 +19452,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-30",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 29.92,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.03,
+      "pnl_dollar": 0.33
     },
     {
       "id": "Breakout Momentum_forex_UUP_2026-12-09",
@@ -19780,12 +19780,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-30",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 29.92,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 0.03,
+      "pnl_dollar": 0.33
     },
     {
       "id": "Meta Learner_forex_FXY_2026-12-09",
@@ -19809,12 +19809,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2026-12-30",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 56.25,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -1.01,
+      "pnl_dollar": -10.14
     },
     {
       "id": "Meta Learner_forex_UDN_2026-12-09",
@@ -28310,12 +28310,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-30",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 1056.83,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 5.81,
+      "pnl_dollar": 58.08
     },
     {
       "id": "ML Ranker_stocks_KO_2026-12-16",
@@ -28343,12 +28343,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-30",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 94.7,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 2.97,
+      "pnl_dollar": 29.74
     },
     {
       "id": "ML Ranker_stocks_MCD_2026-12-16",
@@ -28376,12 +28376,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-30",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "WON",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 290.14,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": 2.81,
+      "pnl_dollar": 28.1
     },
     {
       "id": "Meta Learner_stocks_PG_2026-12-16",
@@ -28895,12 +28895,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-30",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 29.92,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -1.62,
+      "pnl_dollar": -16.19
     },
     {
       "id": "ML Ranker_forex_UDN_2026-12-16",
@@ -28961,12 +28961,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2026-12-30",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 00:28:50 EST",
+      "resolved_price": 98.1,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.72,
+      "pnl_dollar": -7.16
     },
     {
       "id": "Meta Learner_forex_UUP_2026-12-16",
@@ -44800,15 +44800,15 @@
   ],
   "summary": {
     "total_picks": 1533,
-    "open": 691,
-    "won": 255,
-    "lost": 587,
-    "win_rate": 30.3,
-    "avg_pnl_pct": -1.36,
-    "total_pnl_pct": -1141.33,
+    "open": 681,
+    "won": 260,
+    "lost": 592,
+    "win_rate": 30.5,
+    "avg_pnl_pct": -1.33,
+    "total_pnl_pct": -1134.27,
     "last_generate": "2026-12-29 14:36:42 EST",
-    "last_resolve": "2026-12-29 20:11:44 EST"
+    "last_resolve": "2026-12-30 00:28:50 EST"
   },
   "last_generate": "2026-12-29 14:36:42 EST",
-  "last_resolve": "2026-12-29 20:11:44 EST"
+  "last_resolve": "2026-12-30 00:28:50 EST"
 }
