@@ -74,8 +74,10 @@ class FPSGameServer {
         methods: ['GET', 'POST']
       },
       transports: ['websocket', 'polling'],
-      pingTimeout: 60000,
-      pingInterval: 25000
+      // Stalled clients used to hold room slots for up to a minute (KILO
+      // review finding 1) - shorten the detection window.
+      pingTimeout: 20000,
+      pingInterval: 10000
     });
 
     // Active game rooms: roomId -> Room object
