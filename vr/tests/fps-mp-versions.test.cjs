@@ -63,6 +63,25 @@ async function main() {
     }
   });
 
+  await test('all 3 pages show the player what version is loading', () => {
+    for (const [name, html] of Object.entries(pages)) {
+      assert(html.includes('id="age-version-line"'), `${name}: age gate version line`);
+      assert(html.includes('id="loading-version-line"'), `${name}: loading screen version line`);
+      assert(html.includes('id="lobby-version-line"'), `${name}: lobby version line`);
+      assert(html.includes('id="version-badge"'), `${name}: in-game version badge`);
+      assert(html.includes('function gameVersionInfo()'), `${name}: gameVersionInfo`);
+      assert(html.includes('function updateVersionInfo()'), `${name}: updateVersionInfo`);
+      assert(html.includes('__lastServerBotAiVersion(data);'), `${name}: hooks room_created/room_joined`);
+      assert(html.includes("var GAME_UI_VERSION = 'v2.1';"), `${name}: UI version`);
+      assert(html.includes("var GAME_BUILD_COMMIT = '6bb6936';"), `${name}: build commit`);
+      assert(html.includes('You are loading: <b>'), `${name}: player-facing wording`);
+      assert(html.includes("mpHttpBase().replace(/^https?:\\/\\//, '')"), `${name}: shows server host`);
+    }
+    assert(pages.classic.includes("var GAME_VARIANT = 'Classic';"));
+    assert(pages.parallel.includes("var GAME_VARIANT = 'Parallel MP Test v2';"));
+    assert(pages.mobile.includes("var GAME_VARIANT = 'Mobile';"));
+  });
+
   await test('mobile preserves touch controls and synthetic fire', () => {
     assert(pages.mobile.includes('<script src="mobile-controls.js"></script>'), 'mobile controls script');
     assert(pages.mobile.includes('window.__touchLook = true;'), 'touch look gate');
@@ -132,6 +151,8 @@ async function main() {
       assert.notStrictEqual(r1.roomId, r2.roomId);
       assert.strictEqual(s.rooms.get(r1.roomId).botAiVersion, 1, 'classic room should use v1 AI');
       assert.strictEqual(s.rooms.get(r2.roomId).botAiVersion, 2, 'parallel room should use v2 AI');
+      assert.strictEqual(s.rooms.get(r1.roomId).botAiVersion, r1.room.botAiVersion, 'room_created reports actual AI version (v1)');
+      assert.strictEqual(s.rooms.get(r2.roomId).botAiVersion, r2.room.botAiVersion, 'room_created reports actual AI version (v2)');
       const resp = await fetch(base + '/api/fps/rooms');
       const data = await resp.json();
       assert.strictEqual(data.rooms.length, 2, 'room list should show both rooms');

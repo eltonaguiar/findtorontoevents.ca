@@ -358,6 +358,18 @@
     .diff-btn:hover { background: rgba(255,255,255,0.1); color: #fff; }
     .diff-btn.active { background: rgba(239,68,68,0.2); border-color: #ef4444; color: #ef4444; }
 
+    /* ========== VERSION BADGE (what the player is loading) ========== */
+    #version-badge {
+      position: fixed; bottom: 4px; left: 50%; transform: translateX(-50%);
+      z-index: 9998; background: rgba(0,0,0,0.72);
+      border: 1px solid rgba(251,191,36,0.45); border-radius: 8px;
+      padding: 3px 10px; font-size: 10px; line-height: 1.4; color: #cbd5e1;
+      font-family: monospace; pointer-events: none; max-width: 92vw;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .version-line { font-size: 12px; color: #94a3b8; margin-top: 6px; }
+    .version-line b { color: #fbbf24; }
+
     /* ========== MULTIPLAYER LOBBY ========== */
     #mp-lobby {
       position: fixed; inset: 0; z-index: 1000;
@@ -795,6 +807,7 @@
       This first-person shooter game contains simulated violence and is restricted to users aged 18 and over.
       You must be logged in with a verified FavCreators account to access this content.
     </p>
+    <div id="age-version-line" class="version-line">Loading version info...</div>
     <div class="login-status not-logged-in" id="login-status">
       <span id="login-status-text">Checking login status...</span>
     </div>
@@ -820,11 +833,14 @@
 <div id="loading-screen" class="hidden">
   <h1>FPS ARENA</h1>
   <p>Loading weapons and arena...</p>
+  <p class="version-line" id="loading-version-line"></p>
   <div class="load-bar"><div class="load-bar-fill" id="load-fill"></div></div>
 </div>
 
 <!-- ========== GAME CANVAS ========== -->
 <canvas id="game-canvas"></canvas>
+
+<div id="version-badge" title="Page version, build, bot AI and server">Loading version...</div>
 
 <!-- ========== HUD ========== -->
 <div id="hud" style="display:none">
@@ -1128,6 +1144,7 @@
   <div class="lobby-card">
     <h2>FPS ARENA</h2>
     <p class="lobby-subtitle">Choose your mode and fight!</p>
+    <p class="lobby-subtitle" id="lobby-version-line" style="margin-top:-16px;"></p>
 
     <!-- Mode selector -->
     <div class="lobby-mode-select">
@@ -5175,6 +5192,57 @@ function mpWsUrl() {
   return mpHttpBase().replace(/^http/, 'ws');
 }
 
+// ── Player-visible version info ────────────────────────────────────────────
+// Shows the player exactly what they are loading: page variant, UI version,
+// build commit, bot AI version and multiplayer server host.
+// Bump GAME_UI_VERSION and GAME_BUILD_COMMIT when this page changes.
+var GAME_VARIANT = 'Parallel MP Test v2';
+var GAME_UI_VERSION = 'v2.1';
+var GAME_BUILD_COMMIT = '6bb6936';
+var GAME_BOT_AI_REQUESTED = 2;
+window.__serverBotAiVersion = null;
+function versionEsc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function versionAiText() {
+  var req = 'v' + GAME_BOT_AI_REQUESTED;
+  var srv = window.__serverBotAiVersion;
+  if (srv === null || srv === undefined) return req;
+  if (Number(srv) === GAME_BOT_AI_REQUESTED) return req + ' (server confirms)';
+  return 'v' + srv + ' (server) - you requested v' + GAME_BOT_AI_REQUESTED;
+}
+function gameVersionInfo() {
+  var host = '';
+  try { host = mpHttpBase().replace(/^https?:\/\//, ''); } catch (e) {}
+  var ai = versionAiText();
+  return {
+    short: GAME_VARIANT + ' ' + GAME_UI_VERSION + ' · Bot AI ' + ai + ' · server ' + host,
+    full: 'You are loading: <b>' + versionEsc(GAME_VARIANT) + ' ' + GAME_UI_VERSION +
+      '</b> · Build <b>' + GAME_BUILD_COMMIT + '</b> · Bot AI <b>' + versionEsc(ai) +
+      '</b> · Server <b>' + versionEsc(host) + '</b>'
+  };
+}
+function updateVersionInfo() {
+  var info = gameVersionInfo();
+  var badge = document.getElementById('version-badge');
+  if (badge) badge.textContent = info.short;
+  var age = document.getElementById('age-version-line');
+  if (age) age.innerHTML = info.full;
+  var load = document.getElementById('loading-version-line');
+  if (load) load.innerHTML = info.full;
+  var lobby = document.getElementById('lobby-version-line');
+  if (lobby) lobby.innerHTML = info.full;
+}
+var __lastServerBotAiVersion = function(data) {
+  if (data && data.room && data.room.botAiVersion !== undefined && data.room.botAiVersion !== null) {
+    window.__serverBotAiVersion = data.room.botAiVersion;
+    updateVersionInfo();
+  }
+};
+
+updateVersionInfo();
+
+
 var MP = {
   socket: null,
   connected: false,
@@ -5282,6 +5350,7 @@ function mpOpenSocket() {
 
     // Room events
     MP.socket.on('room_created', function(data) {
+      __lastServerBotAiVersion(data);
       MP.roomId = data.roomId;
       MP.playerId = data.playerId;
       MP.isHost = true;
@@ -5294,6 +5363,7 @@ function mpOpenSocket() {
     });
 
     MP.socket.on('room_joined', function(data) {
+      __lastServerBotAiVersion(data);
       MP.roomId = data.roomId;
       MP.playerId = data.playerId;
       MP.isHost = false;
