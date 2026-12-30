@@ -5730,7 +5730,14 @@ function updateRemotePlayers(dt) {
   Object.keys(MP.remotePlayers).forEach(function(id) {
     var rp = MP.remotePlayers[id];
     if (!rp || !rp.mesh) return;
-    rp.mesh.position.lerp(rp.targetPos, Math.min(1, dt * 10));
+    // Frame-rate independent and snappier than the old dt*10 (which left
+    // ~50-100 ms of persistent smoothing lag); snap on respawn/teleport
+    // instead of sliding through walls.
+    if (rp.mesh.position.distanceToSquared(rp.targetPos) > 64) {
+      rp.mesh.position.copy(rp.targetPos);
+    } else {
+      rp.mesh.position.lerp(rp.targetPos, 1 - Math.exp(-20 * dt));
+    }
     // Human meshes are built facing +Z while the camera's forward at yaw 0 is
     // -Z: without the PI offset every remote human faced backwards.
     var yawOffset = (rp.state && rp.state.isBot) ? 0 : Math.PI;
