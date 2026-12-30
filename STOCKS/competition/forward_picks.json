@@ -19596,12 +19596,12 @@
       "generated_date": "2026-12-09",
       "expiry_date": "2027-02-10",
       "hold_days_max": 63,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 16.3101,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.1,
+      "pnl_dollar": -61.02
     },
     {
       "id": "Value + Quality_forex_UDN_2026-12-09",
@@ -20933,12 +20933,12 @@
       "generated_date": "2026-12-10",
       "expiry_date": "2027-02-11",
       "hold_days_max": 63,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 324.96,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.28,
+      "pnl_dollar": -62.79
     },
     {
       "id": "Dividend Aristocrats_stocks_JNJ_2026-12-10",
@@ -33261,12 +33261,12 @@
       "generated_date": "2026-12-21",
       "expiry_date": "2027-01-11",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.53,
+      "pnl_dollar": -35.3
     },
     {
       "id": "Trend Following_stocks_V_2026-12-21",
@@ -33781,12 +33781,12 @@
       "generated_date": "2026-12-21",
       "expiry_date": "2027-01-04",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.53,
+      "pnl_dollar": -35.3
     },
     {
       "id": "ML Ranker_stocks_V_2026-12-21",
@@ -35002,12 +35002,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-01-12",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.68,
+      "pnl_dollar": -36.75
     },
     {
       "id": "Trend Following_stocks_V_2026-12-22",
@@ -35639,12 +35639,12 @@
       "generated_date": "2026-12-22",
       "expiry_date": "2027-01-05",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.68,
+      "pnl_dollar": -36.75
     },
     {
       "id": "ML Ranker_stocks_V_2026-12-22",
@@ -37253,12 +37253,12 @@
       "generated_date": "2026-12-23",
       "expiry_date": "2027-02-03",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.0,
+      "pnl_dollar": -40.0
     },
     {
       "id": "Earnings Drift_stocks_AVGO_2026-12-23",
@@ -37526,12 +37526,12 @@
       "generated_date": "2026-12-23",
       "expiry_date": "2027-01-13",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.0,
+      "pnl_dollar": -40.0
     },
     {
       "id": "Meta Learner_stocks_V_2026-12-23",
@@ -41156,12 +41156,12 @@
       "generated_date": "2026-12-28",
       "expiry_date": "2027-01-18",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.13,
+      "pnl_dollar": -31.3
     },
     {
       "id": "Trend Following_stocks_AVGO_2026-12-28",
@@ -41737,12 +41737,12 @@
       "generated_date": "2026-12-28",
       "expiry_date": "2027-01-11",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.13,
+      "pnl_dollar": -31.3
     },
     {
       "id": "ML Ranker_stocks_V_2026-12-28",
@@ -42974,12 +42974,12 @@
       "generated_date": "2026-12-29",
       "expiry_date": "2027-01-19",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.15,
+      "pnl_dollar": -31.48
     },
     {
       "id": "Trend Following_stocks_V_2026-12-29",
@@ -43582,12 +43582,12 @@
       "generated_date": "2026-12-29",
       "expiry_date": "2027-01-12",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 701.2446,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.15,
+      "pnl_dollar": -31.48
     },
     {
       "id": "ML Ranker_stocks_V_2026-12-29",
@@ -44314,12 +44314,12 @@
       "generated_date": "2026-12-29",
       "expiry_date": "2027-01-01",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 6.72,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.52,
+      "pnl_dollar": -35.18
     },
     {
       "id": "Short-Term Reversal_penny_stocks_RIVN_2026-12-29",
@@ -44342,12 +44342,12 @@
       "generated_date": "2026-12-29",
       "expiry_date": "2027-01-01",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 12.605,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.02,
+      "pnl_dollar": -20.21
     },
     {
       "id": "Short-Term Reversal_penny_stocks_CLOV_2026-12-29",
@@ -44584,12 +44584,12 @@
       "generated_date": "2026-12-29",
       "expiry_date": "2027-01-12",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 3.86,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.26,
+      "pnl_dollar": -32.58
     },
     {
       "id": "Meta Learner_penny_stocks_PLTR_2026-12-29",
@@ -45719,12 +45719,12 @@
       "generated_date": "2026-12-30",
       "expiry_date": "2027-01-02",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 0.0457,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.26,
+      "pnl_dollar": -22.65
     },
     {
       "id": "Breakout Momentum_forex_UUP_2026-12-30",
@@ -46508,12 +46508,12 @@
       "generated_date": "2026-12-30",
       "expiry_date": "2027-01-02",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 0.0457,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.26,
+      "pnl_dollar": -22.65
     },
     {
       "id": "Earnings Drift_meme_coins_MEME-USD_2026-12-30",
@@ -46595,12 +46595,12 @@
       "generated_date": "2026-12-30",
       "expiry_date": "2027-02-10",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-30 20:11:43 EST",
+      "resolved_price": 0.1143,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.1,
+      "pnl_dollar": -41.02
     },
     {
       "id": "Consecutive Beats_meme_coins_MEME-USD_2026-12-30",
@@ -46634,15 +46634,15 @@
   ],
   "summary": {
     "total_picks": 1596,
-    "open": 728,
+    "open": 710,
     "won": 263,
-    "lost": 605,
-    "win_rate": 30.3,
-    "avg_pnl_pct": -1.33,
-    "total_pnl_pct": -1157.09,
+    "lost": 623,
+    "win_rate": 29.7,
+    "avg_pnl_pct": -1.38,
+    "total_pnl_pct": -1221.87,
     "last_generate": "2026-12-30 14:36:18 EST",
-    "last_resolve": "2026-12-30 16:12:31 EST"
+    "last_resolve": "2026-12-30 20:11:43 EST"
   },
   "last_generate": "2026-12-30 14:36:18 EST",
-  "last_resolve": "2026-12-30 16:12:31 EST"
+  "last_resolve": "2026-12-30 20:11:43 EST"
 }
