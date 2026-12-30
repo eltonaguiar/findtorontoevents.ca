@@ -10,6 +10,7 @@ on:
       - 'STOCKS/algorithm-competition.html'
       - 'updates/index.html'
       - 'vr/game-arena/fps-arena.html'
+      - 'vr/game-arena/fps-arena-parallel.html'
       - 'vr/game-arena/fps-arena-mobile.html'
       - 'vr/game-arena/mobile-controls.js'
       - 'vr/game-arena/fps-v5/prototype-realistic.html'
@@ -83,6 +84,7 @@ jobs:
           mkdir -p $REMOTE_BASE/vr/game-arena/fps-v5
           cd $REMOTE_BASE/vr/game-arena
           put vr/game-arena/fps-arena.html
+          put vr/game-arena/fps-arena-parallel.html
           put vr/game-arena/fps-arena-mobile.html
           put vr/game-arena/mobile-controls.js
           cd $REMOTE_BASE/vr/game-arena/fps-v5

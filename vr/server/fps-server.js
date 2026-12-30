@@ -98,6 +98,9 @@ class FPSGameServer {
       maxPlayers: Math.min(options.maxPlayers || 8, MAX_PLAYERS_PER_ROOM),
       botCount: options.botCount !== undefined ? options.botCount : 4,
       difficulty: options.difficulty || 'normal',
+      // v1 = original AI (default, used by live page); v2 = faster chase AI
+      // (used by fps-arena-parallel.html for side-by-side testing).
+      botAiVersion: options.botAiVersion === 2 ? 2 : 1,
       matchDuration: options.matchDuration || MATCH_DURATION,
       // State
       state: 'lobby', // lobby, playing, ended
@@ -448,7 +451,7 @@ class FPSGameServer {
       // ── Quick Match (auto-join or create) ──────────────────────────────
       socket.on('quick_match', (data) => {
         try {
-          const { userId, userName, totalXP } = data;
+          const { userId, userName, totalXP, botAiVersion } = data;
           if (userId === undefined || userId === null || !userName) {
             // userId 0 is a legitimate guest (the age-gate bypass window) - the
             // old falsy check rejected every guest with a silent error event.
@@ -500,7 +503,7 @@ class FPSGameServer {
           } else {
             // Create a new room
             const roomId = `fps_${uuidv4().substring(0, 8)}`;
-            const room = this.createRoom(roomId, socket.id, userName, { botCount: 4 });
+            const room = this.createRoom(roomId, socket.id, userName, { botCount: 4, botAiVersion });
 
             const playerId = `p_${socket.id}`;
             const spawn = this.getRandomSpawn();
@@ -928,6 +931,7 @@ class FPSGameServer {
   }
 
   updateBots(room, dt) {
+    if (room.botAiVersion === 2) return this.updateBotsV2(room, dt);
     const humanPlayers = Array.from(room.players.values()).filter(p => p.alive);
 
     room.bots.forEach(bot => {
@@ -990,6 +994,79 @@ class FPSGameServer {
             const dmg = 8 + Math.floor(Math.random() * 12);
             this.applyDamage(room, bot, nearest, dmg, false, false);
           }
+        }
+      }
+    });
+  }
+
+  // v2 bot AI for parallel testing: faster, actively chases nearest player,
+  // re-targets every 0.45-1.05s, adds Solo-style chase/combat speed boosts.
+  updateBotsV2(room, dt) {
+    const humanPlayers = Array.from(room.players.values()).filter(p => p.alive);
+    const speedMap = { easy: 4, normal: 5.2, hard: 6.5, insane: 8 };
+    const baseSpeed = speedMap[room.difficulty] || 5.2;
+
+    room.bots.forEach(bot => {
+      if (!bot.alive) return;
+
+      // Find nearest alive human (up to 45 units).
+      let nearest = null;
+      let nearestDist = Infinity;
+      humanPlayers.forEach(p => {
+        const dx = p.position.x - bot.position.x;
+        const dz = p.position.z - bot.position.z;
+        const d = Math.sqrt(dx * dx + dz * dz);
+        if (d < nearestDist) { nearestDist = d; nearest = p; }
+      });
+
+      bot.changeDirTimer -= dt;
+      if (!bot.moveDir || bot.changeDirTimer <= 0) {
+        bot.changeDirTimer = 0.45 + Math.random() * 0.6;
+        if (nearest && Math.random() < 0.85) {
+          const dx = nearest.position.x - bot.position.x;
+          const dz = nearest.position.z - bot.position.z;
+          const len = Math.sqrt(dx * dx + dz * dz) || 1;
+          let mx = dx / len;
+          let mz = dz / len;
+          // Slight strafe while close so close-range fights do not look robotic.
+          if (nearestDist < 10) {
+            const strafe = Math.random() < 0.5 ? 1 : -1;
+            mx += (-dz / len) * 0.35 * strafe;
+            mz += (dx / len) * 0.35 * strafe;
+            const ml = Math.sqrt(mx * mx + mz * mz) || 1;
+            mx /= ml; mz /= ml;
+          }
+          bot.moveDir = { x: mx, z: mz };
+          bot.targetId = nearest.id;
+        } else {
+          bot.moveDir = { x: Math.random() - 0.5, z: Math.random() - 0.5 };
+          bot.targetId = null;
+        }
+      }
+
+      // Solo-style speed boosts: chase x1.1, close combat x1.2.
+      let mult = 1;
+      if (nearest && nearestDist < 12) mult = 1.2;
+      else if (nearest) mult = 1.1;
+      if (nearest) bot.targetId = nearest.id;
+      const speed = baseSpeed * mult * dt;
+      bot.position.x += bot.moveDir.x * speed;
+      bot.position.z += bot.moveDir.z * speed;
+
+      const half = ARENA_SIZE / 2 - 1;
+      bot.position.x = Math.max(-half, Math.min(half, bot.position.x));
+      bot.position.z = Math.max(-half, Math.min(half, bot.position.z));
+      bot.rotation.y = Math.atan2(bot.moveDir.x, bot.moveDir.z);
+
+      // Fire at the nearest human in range.
+      bot.fireTimer -= dt;
+      if (bot.fireTimer <= 0 && nearest && nearestDist < 35) {
+        bot.fireTimer = 0.8 + Math.random() * 1.5;
+        const accMap = { easy: 0.15, normal: 0.30, hard: 0.50, insane: 0.70 };
+        const accuracy = accMap[room.difficulty] || 0.3;
+        if (Math.random() < accuracy) {
+          const dmg = 8 + Math.floor(Math.random() * 12);
+          this.applyDamage(room, bot, nearest, dmg, false, false);
         }
       }
     });
