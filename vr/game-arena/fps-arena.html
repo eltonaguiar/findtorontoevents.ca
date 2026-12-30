@@ -5716,7 +5716,10 @@ function updateRemotePlayers(dt) {
     var rp = MP.remotePlayers[id];
     if (!rp || !rp.mesh) return;
     rp.mesh.position.lerp(rp.targetPos, Math.min(1, dt * 10));
-    var diff2 = (rp.targetRot.y || 0) - rp.mesh.rotation.y;
+    // Human meshes are built facing +Z while the camera's forward at yaw 0 is
+    // -Z: without the PI offset every remote human faced backwards.
+    var yawOffset = (rp.state && rp.state.isBot) ? 0 : Math.PI;
+    var diff2 = ((rp.targetRot.y || 0) + yawOffset) - rp.mesh.rotation.y;
     while (diff2 > Math.PI) diff2 -= Math.PI * 2;
     while (diff2 < -Math.PI) diff2 += Math.PI * 2;
     rp.mesh.rotation.y += diff2 * Math.min(1, dt * 10);
@@ -5732,7 +5735,10 @@ function startPositionSync() {
   positionSyncInterval = setInterval(function() {
     if (!MP.socket || !MP.connected || !state.matchActive) return;
     MP.socket.emit('player_update', {
-      position: { x: camera.position.x, y: camera.position.y, z: camera.position.z },
+      // Feet, not eyes: remote meshes stand with their feet at y=0 and the
+      // server relays this y unchanged (clamped 0..20), so sending the eye
+      // height made every remote human float 1.7 m in the air.
+      position: { x: camera.position.x, y: Math.max(0, camera.position.y - PLAYER_HEIGHT), z: camera.position.z },
       rotation: { x: state.pitch, y: state.yaw },
       weapon: WEAPONS[state.currentWeapon].id
     });
@@ -6071,6 +6077,9 @@ gameLoop = function() {
 
   // ── Firing ──────────────────────────────────────────────────────────────
   state.fireTimer -= dt;
+  // The muzzle-flash timer is set on every shot but was never decremented,
+  // so the flash stayed on permanently after the first shot.
+  if (state.muzzleFlashTimer > 0) state.muzzleFlashTimer = Math.max(0, state.muzzleFlashTimer - dt);
   state.grenadeTimer -= dt;
   if (state.mouseDown && state.fireTimer <= 0 && !state.reloading && state.health > 0) {
     var w = WEAPONS[state.currentWeapon];
