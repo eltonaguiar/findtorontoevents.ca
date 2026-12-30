@@ -1422,7 +1422,7 @@ animate();
 <style>
   #touch-layer { display: none; position: fixed; inset: 0; z-index: 9000; pointer-events: none; }
   body.touch-mode #touch-layer { display: block; }
-  #tl-look { position: absolute; inset: 0; pointer-events: auto; touch-action: none; }
+  #tl-look { position: absolute; inset: 0 0 33% 0; pointer-events: auto; touch-action: none; }
   #tl-stick { position: absolute; left: 18px; bottom: 74px; width: 132px; height: 132px; border-radius: 50%;
               background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.18); pointer-events: auto; touch-action: none; }
   #tl-knob { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%;
@@ -1463,7 +1463,11 @@ animate();
     document.dispatchEvent(new KeyboardEvent(down ? 'keydown' : 'keyup', { code: code, key: code, bubbles: true }));
   }
   function mouse(button, down) {
-    document.dispatchEvent(new MouseEvent(down ? 'mousedown' : 'mouseup', { button: button, bubbles: true }));
+    // Dispatch on the canvas when there is one: these games listen there,
+    // and the event still bubbles up to document listeners.
+    var ev = new MouseEvent(down ? 'mousedown' : 'mouseup', { button: button, bubbles: true });
+    var c = document.querySelector('canvas');
+    (c || document).dispatchEvent(ev);
   }
 
   var stick = document.getElementById('tl-stick'), knob = document.getElementById('tl-knob');

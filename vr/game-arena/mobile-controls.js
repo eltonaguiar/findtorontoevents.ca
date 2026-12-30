@@ -42,6 +42,8 @@
    * camera cannot flip over.
    */
   function touchToLook(dx, dy, sensitivity, currentPitch, maxPitch) {
+    // Dead zone: sub-pixel finger jitter otherwise drifts the camera forever.
+    if (Math.abs(dx) < 2 && Math.abs(dy) < 2) return { yaw: 0, pitch: 0 };
     sensitivity = sensitivity || 0.0035;
     maxPitch = (maxPitch === undefined) ? 1.4835 : maxPitch;
     var yaw = -dx * sensitivity;
