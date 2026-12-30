@@ -802,7 +802,10 @@
       <button class="age-btn login-btn" id="btn-login" style="display:none" onclick="goToLogin()">Log In to FavCreators</button>
       <button class="age-btn confirm" id="btn-confirm-age" disabled onclick="confirmAge()">I am 18+ &mdash; Enter Arena</button>
       <p style="margin-top: 12px; font-size: 13px;">
-        📱 <a href="fps-arena-mobile.html" style="color: #7cc4ff; text-decoration: underline;">Mobile version</a> - touch controls
+        Versions:
+        <a href="fps-arena.html" style="color: #7cc4ff; text-decoration: underline;">Classic</a> ·
+        <a href="fps-arena-parallel.html" style="color: #fbbf24; text-decoration: underline;">Parallel MP Test v2</a> ·
+        📱 <a href="fps-arena-mobile.html" style="color: #7cc4ff; text-decoration: underline;">Mobile</a> (touch controls)
       </p>
       <button class="age-btn cancel" onclick="window.location.href='/vr/game-arena/'">Go Back</button>
     </div>
@@ -5150,8 +5153,23 @@ function showToast(text) {
 // elsewhere (e.g. Render), set MP_SERVER_ORIGIN to its origin, e.g.
 // 'https://findtorontoevents-fps.onrender.com' - no :3003 suffix.
 var MP_SERVER_ORIGIN = 'https://fps-server-5t1x.onrender.com';
+// Optional per-URL override, e.g. ?mp_server=https://second-host.example.com
+// (lets a second host run alongside Render without editing this file).
+function mpServerOriginOverride() {
+  try {
+    var raw = new URLSearchParams(location.search).get('mp_server');
+    if (!raw) return null;
+    var u = new URL(raw);
+    if (u.protocol === 'ws:') u.protocol = 'http:';
+    else if (u.protocol === 'wss:') u.protocol = 'https:';
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
+    return u.origin;
+  } catch (e) { return null; }
+}
 function mpHttpBase() {
-  return MP_SERVER_ORIGIN || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
+  return mpServerOriginOverride()
+    || MP_SERVER_ORIGIN
+    || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
 }
 function mpWsUrl() {
   return mpHttpBase().replace(/^http/, 'ws');

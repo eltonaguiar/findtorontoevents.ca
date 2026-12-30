@@ -342,7 +342,7 @@
     .game-toast {
       position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
       background: rgba(0,0,0,0.8); border: 1px solid rgba(249,115,22,0.4);
-      border-radius: 12px; padding: 16px 32px; z-index: 800;
+      border-radius: 12px; padding: 16px 32px; z-index: 2000;
       font-size: 18px; font-weight: 700; text-align: center;
       animation: toastAnim 2s ease forwards; pointer-events: none;
     }
@@ -802,7 +802,10 @@
       <button class="age-btn login-btn" id="btn-login" style="display:none" onclick="goToLogin()">Log In to FavCreators</button>
       <button class="age-btn confirm" id="btn-confirm-age" disabled onclick="confirmAge()">I am 18+ &mdash; Enter Arena</button>
       <p style="margin-top: 12px; font-size: 13px;">
-        📱 <a href="fps-arena-mobile.html" style="color: #7cc4ff; text-decoration: underline;">Mobile version</a> - touch controls
+        Versions:
+        <a href="fps-arena.html" style="color: #7cc4ff; text-decoration: underline;">Classic</a> ·
+        <a href="fps-arena-parallel.html" style="color: #fbbf24; text-decoration: underline;">Parallel MP Test v2</a> ·
+        📱 <a href="fps-arena-mobile.html" style="color: #7cc4ff; text-decoration: underline;">Mobile</a> (touch controls)
       </p>
       <button class="age-btn cancel" onclick="window.location.href='/vr/game-arena/'">Go Back</button>
     </div>
@@ -3176,6 +3179,8 @@ function setupInput() {
       endKillcam();
       return;
     }
+    // Ignore the click that only acquires pointer lock.
+    if (e.button === 0 && !document.pointerLockElement) return;
     if (e.button === 0) state.mouseDown = true;
     // Right-click for ADS
     if (e.button === 2) {
@@ -3577,7 +3582,7 @@ function fireWeapon() {
   }
 
   // Create tracer effect
-  createTracer(camera.position.clone(), direction.clone(), w.range);
+  createTracer(camera.position.clone(), direction.clone(), maxHitDist);
 
   // Create impact particles where the shot lands
   if (!hitBot) {
@@ -4735,25 +4740,25 @@ function renderMinimap() {
   ctx.lineTo(px - dx, pz - dz);
   ctx.stroke();
 
-  // Bots
-  state.bots.forEach(function(bot) {
-    if (!bot.alive) return;
-    var bx = w / 2 + bot.position.x * scale;
-    var bz = h / 2 + bot.position.z * scale;
-    ctx.fillStyle = '#ef4444';
-    ctx.beginPath();
-    ctx.arc(bx, bz, 2.5, 0, Math.PI * 2);
-    ctx.fill();
-  });
-
-  // Pickups
-  state.pickups.forEach(function(p) {
-    if (!p.active) return;
-    var px2 = w / 2 + p.position.x * scale;
-    var pz2 = h / 2 + p.position.z * scale;
-    ctx.fillStyle = p.type === 'health' ? '#22c55e' : p.type === 'armor' ? '#3b82f6' : '#f59e0b';
-    ctx.fillRect(px2 - 1.5, pz2 - 1.5, 3, 3);
-  });
+  // Solo bots and pickups only in solo mode.
+  if (!MP.roomId) {
+    state.bots.forEach(function(bot) {
+      if (!bot.alive) return;
+      var bx = w / 2 + bot.position.x * scale;
+      var bz = h / 2 + bot.position.z * scale;
+      ctx.fillStyle = '#ef4444';
+      ctx.beginPath();
+      ctx.arc(bx, bz, 2.5, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    state.pickups.forEach(function(p) {
+      if (!p.active) return;
+      var px2 = w / 2 + p.position.x * scale;
+      var pz2 = h / 2 + p.position.z * scale;
+      ctx.fillStyle = p.type === 'health' ? '#22c55e' : p.type === 'armor' ? '#3b82f6' : '#f59e0b';
+      ctx.fillRect(px2 - 1.5, pz2 - 1.5, 3, 3);
+    });
+  }
 }
 
 // ─── HUD UPDATES ────────────────────────────────────────────────────────────
@@ -5134,7 +5139,8 @@ function showToast(text) {
   toast.className = 'game-toast';
   toast.textContent = text;
   document.body.appendChild(toast);
-  setTimeout(function() { toast.remove(); }, 2000);
+  var dur = (text.indexOf('Server:') === 0) ? 4500 : 2000;
+  setTimeout(function() { toast.remove(); }, dur);
 }
 
 // =============================================================================
@@ -5146,8 +5152,23 @@ function showToast(text) {
 // elsewhere (e.g. Render), set MP_SERVER_ORIGIN to its origin, e.g.
 // 'https://findtorontoevents-fps.onrender.com' - no :3003 suffix.
 var MP_SERVER_ORIGIN = 'https://fps-server-5t1x.onrender.com';
+// Optional per-URL override, e.g. ?mp_server=https://second-host.example.com
+// (lets a second host run alongside Render without editing this file).
+function mpServerOriginOverride() {
+  try {
+    var raw = new URLSearchParams(location.search).get('mp_server');
+    if (!raw) return null;
+    var u = new URL(raw);
+    if (u.protocol === 'ws:') u.protocol = 'http:';
+    else if (u.protocol === 'wss:') u.protocol = 'https:';
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
+    return u.origin;
+  } catch (e) { return null; }
+}
 function mpHttpBase() {
-  return MP_SERVER_ORIGIN || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
+  return mpServerOriginOverride()
+    || MP_SERVER_ORIGIN
+    || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
 }
 function mpWsUrl() {
   return mpHttpBase().replace(/^http/, 'ws');
@@ -5183,7 +5204,7 @@ function mpServerReachable(cb) {
   var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
   // Render's free tier sleeps when idle and takes ~1 min to wake; give the
   // probe a cold-start budget instead of a 4s give-up.
-  var timer = setTimeout(function() { finish(false); }, 25000);
+  var timer = setTimeout(function() { finish(false); }, 45000);
   function finish(ok) {
     if (done) return;
     done = true; clearTimeout(timer);
@@ -5198,7 +5219,7 @@ function mpServerReachable(cb) {
 }
 
 function mpConnect() {
-  if (MP.socket && MP.socket.connected) return;
+  if (MP.socket && (MP.socket.connected || MP.socket.active)) return;
   if (typeof io === 'undefined') { console.warn('[MP] Socket.io not loaded'); return; }
   if (MP.probeInFlight) return;
   updateMPStatus('connecting', MP.offline ? 'Retrying server...' : 'Connecting...');
@@ -5216,13 +5237,19 @@ function mpConnect() {
 
 function mpOpenSocket() {
   if (MP.socket && MP.socket.connected) return;
+  if (MP.socket) {
+    // Destroy any stale or half-open socket so listeners never stack.
+    try { MP.socket.removeAllListeners(); MP.socket.disconnect(); } catch (e) {}
+    MP.socket = null;
+  }
   try {
     MP.socket = io(MP.serverUrl, {
       transports: ['websocket', 'polling'],
       reconnection: true,
-      reconnectionAttempts: 5,
+      reconnectionAttempts: 8,
       reconnectionDelay: 2000,
-      timeout: 10000
+      reconnectionDelayMax: 6000,
+      timeout: 15000
     });
 
     MP.socket.on('connect', function() {
@@ -5244,16 +5271,12 @@ function mpOpenSocket() {
     MP.socket.on('connect_error', function() {
       MP.connected = false;
       MP.failedAttempts++;
-      // The realtime server (vr/server/fps-server.js, port 3003) is a Node
-      // process that cannot run on the shared host, so in production this
-      // endpoint is simply unreachable. Fail fast instead of retrying forever.
-      if (MP.failedAttempts >= 2 && !MP.offline) {
-        MP.offline = true;
-        updateMPStatus('disconnected', 'Multiplayer server offline');
-        showMpOfflineNotice();
-      } else {
-        updateMPStatus('disconnected', 'Server unavailable');
-      }
+      updateMPStatus('connecting', 'Reconnecting... (' + MP.failedAttempts + ')');
+    });
+    MP.socket.io.on('reconnect_failed', function() {
+      MP.offline = true;
+      updateMPStatus('disconnected', 'Multiplayer server offline');
+      showMpOfflineNotice();
     });
 
     // Room events
@@ -5407,6 +5430,7 @@ function updateMPStatus(statusCls, text) {
 // ─── MP: Game Mode Selection ───────────────────────────────────────────────
 window.selectGameMode = function(mode) {
   MP.gameMode = mode;
+  if (mode === 'solo') MP.pendingCreate = false;
   document.querySelectorAll('.lobby-mode-btn').forEach(function(b) {
     b.classList.toggle('selected', b.dataset.mode === mode);
   });
@@ -5451,9 +5475,9 @@ function showMpOfflineNotice() {
 
 // ─── MP: Room Management ───────────────────────────────────────────────────
 window.refreshRoomList = function() {
-  if (MP.offline) { showMpOfflineNotice(); return; }
   if (!MP.connected) {
-    document.getElementById('mp-room-list').innerHTML = '<div style="text-align:center;color:#ef4444;padding:16px;font-size:13px;">Not connected to server. Retrying...</div>';
+    document.getElementById('mp-room-list').innerHTML = '<div style="text-align:center;color:#f59e0b;padding:16px;font-size:13px;">' + (MP.offline ? 'Retrying server (free tier may need ~1 min to wake)...' : 'Connecting to server...') + '</div>';
+    MP.offline = false;
     mpConnect();
     return;
   }
@@ -5477,7 +5501,11 @@ window.refreshRoomList = function() {
 };
 
 window.joinRoom = function(roomId) {
-  if (!MP.connected) return;
+  if (!MP.connected || !MP.socket) {
+    showToast('Still connecting to server - try again in a moment');
+    mpConnect();
+    return;
+  }
   MP.socket.emit('join_room', {
     roomId: roomId,
     userId: state.userId,
@@ -5501,7 +5529,7 @@ window.createMultiplayerRoom = function() {
     userId: state.userId,
     userName: state.userName,
     totalXP: state.totalXP,
-    options: { botCount: 4, difficulty: MP.lobbyDifficulty, maxPlayers: 8 }
+    options: { botCount: 4, difficulty: MP.lobbyDifficulty, maxPlayers: 8, botAiVersion: 2 }
   });
 };
 
@@ -5520,7 +5548,8 @@ window.startQuickMatch = function() {
   MP.socket.emit('quick_match', {
     userId: state.userId,
     userName: state.userName,
-    totalXP: state.totalXP
+    totalXP: state.totalXP,
+    botAiVersion: 2
   });
 };
 
@@ -5558,7 +5587,12 @@ function renderWaitingPlayers(players) {
 }
 
 window.startMultiplayerMatch = function() {
-  if (!MP.socket || !MP.isHost) return;
+  if (!MP.socket || !MP.connected || !MP.isHost) {
+    if (!MP.connected) showToast('Not connected to server');
+    return;
+  }
+  if (MP._startSentAt && Date.now() - MP._startSentAt < 1500) return;
+  MP._startSentAt = Date.now();
   MP.socket.emit('start_match');
 };
 
@@ -5578,11 +5612,38 @@ window.leaveMultiplayerRoom = function() {
   MP.roomId = null;
   MP.playerId = null;
   MP.isHost = false;
+  MP.pendingCreate = false;
+  document.getElementById('mp-status').style.display = 'none';
+  document.getElementById('game-chat').style.display = 'none';
   selectGameMode('multiplayer');
 };
 
 // ─── MP: Start Multiplayer Game ────────────────────────────────────────────
+function clearSoloEntitiesForMp() {
+  if (state.bots) {
+    state.bots.forEach(function(b) { if (b.mesh && b.mesh.parent) b.mesh.parent.remove(b.mesh); });
+    state.bots = [];
+  }
+  if (typeof botMeshes !== 'undefined') {
+    botMeshes.forEach(function(m) { if (m && m.parent) m.parent.remove(m); });
+    botMeshes.length = 0;
+  }
+  if (state.pickups) {
+    state.pickups.forEach(function(p) { if (p.mesh) p.mesh.visible = false; });
+  }
+  if (typeof hazardZones !== 'undefined') {
+    hazardZones.forEach(function(hz) {
+      if (hz.ring) hz.ring.visible = false;
+      if (hz.inner) hz.inner.visible = false;
+      if (hz.particles) hz.particles.visible = false;
+    });
+  }
+}
+
 function startMultiplayerGame(data) {
+  if (MP._startingGame) return;
+  MP._startingGame = true;
+  setTimeout(function() { MP._startingGame = false; }, 1500);
   document.getElementById('mp-lobby').classList.remove('active');
   document.getElementById('loading-screen').classList.remove('hidden');
   document.getElementById('mp-status').style.display = 'flex';
@@ -5590,6 +5651,12 @@ function startMultiplayerGame(data) {
 
   if (!state.gameStarted) {
     initGame();
+    // Start receiving snapshots and sending position immediately instead of
+    // dropping the first 800ms while initGame's timeout runs.
+    state.gameStarted = true;
+    state.matchActive = true;
+    state.paused = false;
+    state.matchTime = data.matchDuration || MATCH_DURATION;
   } else {
     state.kills = 0; state.deaths = 0; state.streak = 0; state.bestStreak = 0; state.xpThisMatch = 0;
     state.health = state.maxHealth; state.armor = 50;
@@ -5627,13 +5694,9 @@ function startMultiplayerGame(data) {
   }
   if (window.__syncAimHint) setTimeout(window.__syncAimHint, 50);
 
-  // Multiplayer uses the server's bots: the solo AI bots keep standing in
-  // the arena frozen (updateBots is skipped in MP), which reads as 'players
-  // frozen'. Remove them from the scene for the MP match.
-  if (state.bots) {
-    state.bots.forEach(function(b) { if (b.mesh && b.mesh.parent) b.mesh.parent.remove(b.mesh); });
-    state.bots = [];
-  }
+  // Multiplayer uses the server's bots: remove all solo entities (bots,
+  // pickups, hazards) so they cannot appear frozen or clutter the minimap.
+  clearSoloEntitiesForMp();
 
   // Starting from the lobby must not inherit a paused state: with no pointer
   // lock yet, update() returns early (state.paused) and the match looks
@@ -5642,10 +5705,21 @@ function startMultiplayerGame(data) {
   var pmEl = document.getElementById('pause-menu');
   if (pmEl) pmEl.classList.remove('active');
 
+  // Apply our authoritative spawn from the player list; match_started does
+  // not carry spawnPosition, and initGame leaves the camera at (0,1.7,0).
+  if (data.players) {
+    data.players.forEach(function(p) {
+      if (p && p.id === MP.playerId && p.position) {
+        camera.position.set(p.position.x, PLAYER_HEIGHT, p.position.z);
+        state.velocity.set(0, 0, 0);
+      }
+    });
+  }
+
   // Create remote player meshes
   if (data.players) {
     data.players.forEach(function(p) {
-      if (p.id !== MP.playerId) createRemotePlayerMesh(p);
+      if (p && p.id !== MP.playerId) createRemotePlayerMesh(p);
     });
   }
 
@@ -5719,53 +5793,72 @@ function createRemotePlayerMesh(playerData) {
     mesh: group,
     state: playerData,
     targetPos: new THREE.Vector3(pos.x, pos.y || 0, pos.z),
-    targetRot: playerData.rotation || { x: 0, y: 0 }
+    targetRot: playerData.rotation || { x: 0, y: 0 },
+    velX: 0, velZ: 0, lastSnapAt: 0,
+    pred: new THREE.Vector3(pos.x, pos.y || 0, pos.z)
   };
 }
 
 function removeRemotePlayer(playerId) {
   var rp = MP.remotePlayers[playerId];
-  if (rp && rp.mesh) scene.remove(rp.mesh);
+  if (rp && rp.mesh) {
+    scene.remove(rp.mesh);
+    rp.mesh.traverse(function(c) {
+      if (c.geometry) c.geometry.dispose();
+      if (c.material) { if (c.material.map) c.material.map.dispose(); c.material.dispose(); }
+    });
+  }
   delete MP.remotePlayers[playerId];
 }
 
 function updateRemotePlayers(dt) {
+  var now = performance.now();
+  var alpha = 1 - Math.exp(-25 * dt); // ~40ms smoothing constant
   Object.keys(MP.remotePlayers).forEach(function(id) {
     var rp = MP.remotePlayers[id];
     if (!rp || !rp.mesh) return;
-    // Frame-rate independent and snappier than the old dt*10 (which left
-    // ~50-100 ms of persistent smoothing lag); snap on respawn/teleport
-    // instead of sliding through walls.
+    // Extrapolate at most 80ms from the last snapshot velocity so 20Hz
+    // snapshots do not feel sluggish; snap on respawn or large teleport.
+    var age = rp.lastSnapAt ? Math.min(0.08, Math.max(0, (now - rp.lastSnapAt) / 1000)) : 0;
+    rp.pred.set(rp.targetPos.x + (rp.velX || 0) * age, rp.targetPos.y, rp.targetPos.z + (rp.velZ || 0) * age);
     if (rp.mesh.position.distanceToSquared(rp.targetPos) > 64) {
       rp.mesh.position.copy(rp.targetPos);
     } else {
-      rp.mesh.position.lerp(rp.targetPos, 1 - Math.exp(-20 * dt));
+      rp.mesh.position.lerp(rp.pred, alpha);
     }
-    // Human meshes are built facing +Z while the camera's forward at yaw 0 is
-    // -Z: without the PI offset every remote human faced backwards.
     var yawOffset = (rp.state && rp.state.isBot) ? 0 : Math.PI;
     var diff2 = ((rp.targetRot.y || 0) + yawOffset) - rp.mesh.rotation.y;
     while (diff2 > Math.PI) diff2 -= Math.PI * 2;
     while (diff2 < -Math.PI) diff2 += Math.PI * 2;
-    rp.mesh.rotation.y += diff2 * Math.min(1, dt * 10);
-    rp.mesh.visible = rp.state.alive !== false;
+    rp.mesh.rotation.y += diff2 * alpha;
+    rp.mesh.visible = !rp.state || rp.state.alive !== false;
   });
 }
 
 // ─── MP: Position Sync ─────────────────────────────────────────────────────
 var positionSyncInterval = null;
 
+var _lastPosSync = { x: null, y: null, z: null, rx: null, ry: null, w: null, at: 0 };
 function startPositionSync() {
   if (positionSyncInterval) clearInterval(positionSyncInterval);
+  _lastPosSync = { x: null, y: null, z: null, rx: null, ry: null, w: null, at: 0 };
   positionSyncInterval = setInterval(function() {
-    if (!MP.socket || !MP.connected || !state.matchActive) return;
+    if (!MP.socket || !MP.connected || !MP.roomId || !state.matchActive) return;
+    var px = Math.round(camera.position.x * 100) / 100;
+    var py = Math.round(Math.max(0, camera.position.y - PLAYER_HEIGHT) * 100) / 100;
+    var pz = Math.round(camera.position.z * 100) / 100;
+    var rx = Math.round(state.pitch * 1000) / 1000;
+    var ry = Math.round(state.yaw * 1000) / 1000;
+    var wid = WEAPONS[state.currentWeapon].id;
+    var nowMs = Date.now();
+    var changed = (px !== _lastPosSync.x || py !== _lastPosSync.y || pz !== _lastPosSync.z || rx !== _lastPosSync.rx || ry !== _lastPosSync.ry || wid !== _lastPosSync.w);
+    // Skip duplicate stationary packets but keep a 500ms heartbeat.
+    if (!changed && (nowMs - _lastPosSync.at) < 500) return;
+    _lastPosSync = { x: px, y: py, z: pz, rx: rx, ry: ry, w: wid, at: nowMs };
     MP.socket.emit('player_update', {
-      // Feet, not eyes: remote meshes stand with their feet at y=0 and the
-      // server relays this y unchanged (clamped 0..20), so sending the eye
-      // height made every remote human float 1.7 m in the air.
-      position: { x: camera.position.x, y: Math.max(0, camera.position.y - PLAYER_HEIGHT), z: camera.position.z },
-      rotation: { x: state.pitch, y: state.yaw },
-      weapon: WEAPONS[state.currentWeapon].id
+      position: { x: px, y: py, z: pz },
+      rotation: { x: rx, y: ry },
+      weapon: wid
     });
   }, 50);
 }
@@ -5776,26 +5869,39 @@ function stopPositionSync() {
 
 // ─── MP: Handle Game State ─────────────────────────────────────────────────
 function handleGameState(data) {
-  if (!state.gameStarted) return;
-  state.matchTime = data.matchTime;
+  if (!state.gameStarted || !data || !Array.isArray(data.players)) return;
+  if (typeof data.matchTime === 'number') state.matchTime = data.matchTime;
+  var now = performance.now();
   var playerCount = 0;
   data.players.forEach(function(p) {
+    if (!p || !p.position) return;
     if (p.id === MP.playerId) {
       state.kills = p.kills;
       state.deaths = p.deaths;
       return;
     }
     if (!p.isBot) playerCount++;
+    var nx = p.position.x, ny = p.position.y || 0, nz = p.position.z;
     if (MP.remotePlayers[p.id]) {
       var rp = MP.remotePlayers[p.id];
-      rp.targetPos.set(p.position.x, p.position.y || 0, p.position.z);
+      if (rp.lastSnapAt) {
+        var sdt = Math.max(0.001, (now - rp.lastSnapAt) / 1000);
+        var vx = (nx - rp.targetPos.x) / sdt;
+        var vz = (nz - rp.targetPos.z) / sdt;
+        if (Math.sqrt(vx * vx + vz * vz) > 24) { vx = 0; vz = 0; }
+        rp.velX = vx; rp.velZ = vz;
+      }
+      rp.targetPos.set(nx, ny, nz);
       rp.targetRot = p.rotation || { x: 0, y: 0 };
       rp.state = p;
+      rp.lastSnapAt = now;
     } else {
       createRemotePlayerMesh(p);
     }
   });
-  document.getElementById('mp-player-count').textContent = (playerCount + 1) + ' players';
+  var pcEl = document.getElementById('mp-player-count');
+  var label = (playerCount + 1) + ' players';
+  if (pcEl && pcEl.textContent !== label) pcEl.textContent = label;
 }
 
 // ─── MP: Shooting ──────────────────────────────────────────────────────────
@@ -5824,24 +5930,28 @@ function mpFireWeapon() {
 
   raycaster.set(camera.position, direction);
   raycaster.far = w.range;
+  // Occlude shots against arena walls/cover first.
+  var wallHits = (typeof arenaObjects !== 'undefined') ? raycaster.intersectObjects(arenaObjects, false) : [];
+  var maxHitDist = wallHits.length > 0 ? wallHits[0].distance : w.range * 1.2;
 
   var hitTarget = null;
-  var hitDist = Infinity;
+  var hitDist = maxHitDist;
+  var hitPoint = null;
   var isHeadshot = false;
 
   Object.keys(MP.remotePlayers).forEach(function(id) {
     var rp = MP.remotePlayers[id];
-    if (!rp || !rp.state || rp.state.alive === false) return;
+    if (!rp || !rp.state || rp.state.alive === false || !rp.mesh) return;
     var toTarget = new THREE.Vector3().subVectors(rp.mesh.position, camera.position).add(new THREE.Vector3(0, 1.2, 0));
     var dotVal = toTarget.dot(direction);
-    if (dotVal < 0) return;
+    if (dotVal < 0 || dotVal > maxHitDist) return;
     var closest = direction.clone().multiplyScalar(dotVal);
-    var hitDistCheck = closest.distanceTo(toTarget);
-    if (hitDistCheck < 0.8) {
+    if (closest.distanceTo(toTarget) < 0.8) {
       var dist = camera.position.distanceTo(rp.mesh.position);
       if (dist < hitDist && dist <= w.range * 1.2) {
-        hitDist = dist;
+        hitDist = dotVal;
         hitTarget = rp;
+        hitPoint = camera.position.clone().add(closest);
         var hitY = camera.position.y + closest.y;
         var targetHeadY = rp.mesh.position.y + 1.9;
         isHeadshot = Math.abs(hitY - targetHeadY) < 0.3;
@@ -5849,17 +5959,18 @@ function mpFireWeapon() {
     }
   });
 
-  if (hitTarget && MP.socket) {
+  if (hitTarget && MP.socket && MP.connected) {
     MP.socket.emit('shoot', {
       targetId: hitTarget.state.id,
       headshot: isHeadshot,
-      hitPosition: { x: camera.position.x, y: camera.position.y, z: camera.position.z }
+      hitPosition: hitPoint ? { x: hitPoint.x, y: hitPoint.y, z: hitPoint.z } : { x: camera.position.x, y: camera.position.y, z: camera.position.z }
     });
+    if (isHeadshot) AudioSys.playHeadshot(); else AudioSys.playHit();
     showHitmarker();
   }
 
   if (w.id === 'rocket') {
-    var endPos = camera.position.clone().add(direction.clone().multiplyScalar(w.range));
+    var endPos = camera.position.clone().add(direction.clone().multiplyScalar(maxHitDist));
     if (MP.socket) {
       setTimeout(function() {
         MP.socket.emit('rocket_explode', { position: { x: endPos.x, y: endPos.y, z: endPos.z } });
@@ -6157,9 +6268,9 @@ gameLoop = function() {
     var w3 = 150, scale2 = w3 / ARENA_SIZE;
     Object.keys(MP.remotePlayers).forEach(function(id) {
       var rp = MP.remotePlayers[id];
-      if (!rp || !rp.state || !rp.state.alive) return;
-      var bx = w3 / 2 + rp.state.position.x * scale2;
-      var bz = w3 / 2 + rp.state.position.z * scale2;
+      if (!rp || !rp.state || !rp.state.alive || !rp.mesh) return;
+      var bx = w3 / 2 + rp.mesh.position.x * scale2;
+      var bz = w3 / 2 + rp.mesh.position.z * scale2;
       minimapCtx.fillStyle = rp.state.isBot ? '#ef4444' : '#6366f1';
       minimapCtx.beginPath();
       minimapCtx.arc(bx, bz, rp.state.isBot ? 2 : 3, 0, Math.PI * 2);

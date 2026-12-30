@@ -12,7 +12,10 @@ on:
       - 'vr/game-arena/fps-arena.html'
       - 'vr/game-arena/fps-arena-parallel.html'
       - 'vr/game-arena/fps-arena-mobile.html'
+      - 'vr/game-arena/index.html'
       - 'vr/game-arena/mobile-controls.js'
+      - 'vr/mobile-index.html'
+      - 'vr/game-arena/fps-v5/index.html'
       - 'vr/game-arena/fps-v5/prototype-realistic.html'
       - 'vr/game-arena/fps-v5/prototype-krunker.html'
       - 'vr/game-arena/fps-v5/prototype-realistic-mobile.html'
@@ -82,12 +85,16 @@ jobs:
           # VR game files: FPS Arena (multiplayer offline fallback) and the
           # fps-v5 prototypes (camera-subtree raycast fix).
           mkdir -p $REMOTE_BASE/vr/game-arena/fps-v5
+          cd $REMOTE_BASE/vr
+          put vr/mobile-index.html
           cd $REMOTE_BASE/vr/game-arena
+          put vr/game-arena/index.html
           put vr/game-arena/fps-arena.html
           put vr/game-arena/fps-arena-parallel.html
           put vr/game-arena/fps-arena-mobile.html
           put vr/game-arena/mobile-controls.js
           cd $REMOTE_BASE/vr/game-arena/fps-v5
+          put vr/game-arena/fps-v5/index.html
           put vr/game-arena/fps-v5/prototype-realistic.html
           put vr/game-arena/fps-v5/prototype-krunker.html
           put vr/game-arena/fps-v5/prototype-realistic-mobile.html
