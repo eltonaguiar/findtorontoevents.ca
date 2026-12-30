@@ -3094,6 +3094,9 @@ function spawnPickups() {
 // ─── INPUT ──────────────────────────────────────────────────────────────────
 function setupInput() {
   document.addEventListener('keydown', function(e) {
+    // Typing in the chat box must not also drive the game (WASD, G grenade...).
+    var chatInput = document.getElementById('game-chat-input');
+    if (chatInput && document.activeElement === chatInput) return;
     state.keys[e.code] = true;
 
     // Skip killcam on any key press (after 1s to prevent accidental skip)
@@ -3118,7 +3121,7 @@ function setupInput() {
     if (e.code === 'ControlLeft' || e.code === 'KeyC') state.crouching = true;
 
     // Grenade
-    if (e.code === 'KeyG' && state.grenades > 0 && state.grenadeTimer <= 0) throwGrenade();
+    if (e.code === 'KeyG' && !MP.roomId && state.grenades > 0 && state.grenadeTimer <= 0) throwGrenade();
 
     // Pause
     if (e.code === 'Escape') {
@@ -4345,7 +4348,8 @@ function updateProjectiles(dt) {
 
     if (proj.lifetime <= 0 || hitSomething) {
       scene.remove(proj.mesh);
-      projectileMeshes.splice(projectileMeshes.indexOf(proj.mesh), 1);
+      var _pIdx = projectileMeshes.indexOf(proj.mesh);
+      if (_pIdx >= 0) projectileMeshes.splice(_pIdx, 1);
       state.projectiles.splice(i, 1);
     }
   }
@@ -5556,6 +5560,17 @@ window.startMultiplayerMatch = function() {
 };
 
 window.leaveMultiplayerRoom = function() {
+  // Leaving mid-match used to keep the position sync running and the remote
+  // meshes in the scene, and kept state.matchActive set - updates then went
+  // into a void. Clean all of it up.
+  if (typeof stopPositionSync === 'function') stopPositionSync();
+  Object.keys(MP.remotePlayers).forEach(function(id) {
+    var rp = MP.remotePlayers[id];
+    if (rp && rp.mesh) scene.remove(rp.mesh);
+    delete MP.remotePlayers[id];
+  });
+  MP.remotePlayers = {};
+  state.matchActive = false;
   if (MP.socket) MP.socket.emit('leave_room');
   MP.roomId = null;
   MP.playerId = null;
