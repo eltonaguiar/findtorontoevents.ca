@@ -798,6 +798,9 @@
     <div id="age-gate-actions">
       <button class="age-btn login-btn" id="btn-login" style="display:none" onclick="goToLogin()">Log In to FavCreators</button>
       <button class="age-btn confirm" id="btn-confirm-age" disabled onclick="confirmAge()">I am 18+ &mdash; Enter Arena</button>
+      <p style="margin-top: 12px; font-size: 13px;">
+        📱 <a href="fps-arena-mobile.html" style="color: #7cc4ff; text-decoration: underline;">Mobile version</a> - touch controls
+      </p>
       <button class="age-btn cancel" onclick="window.location.href='/vr/game-arena/'">Go Back</button>
     </div>
     <p class="age-gate-footer">
@@ -1239,6 +1242,14 @@
 // ─── CONSTANTS ──────────────────────────────────────────────────────────────
 var FC_SESSION_URL = '/fc/api/session_check.php';
 var FC_LOGIN_URL = '/fc/';
+// Temporary test window (owner request, 72h): the FavCreators login
+// requirement is bypassed until this timestamp so the game can be tested on
+// other devices. The 18+ confirmation stays required. Once the timestamp
+// passes the gate reverts to login-only with no further edits needed.
+var AGE_GATE_LOGIN_BYPASS_UNTIL = '2027-01-02T05:00:00Z';
+function loginBypassActive() {
+  return Date.now() < Date.parse(AGE_GATE_LOGIN_BYPASS_UNTIL);
+}
 
 var ARENA_SIZE = 80;
 var MATCH_DURATION = 300; // 5 minutes
@@ -2524,9 +2535,17 @@ function checkAuth() {
 
   function showNotLoggedIn() {
     statusEl.className = 'login-status not-logged-in';
-    statusText.innerHTML = '&#10007; Not logged in. You must log in with a FavCreators account to play.';
-    btnLogin.style.display = 'inline-block';
-    btnConfirm.disabled = true;
+    if (loginBypassActive()) {
+      state.userId = 0;
+      state.userName = 'Guest';
+      statusText.innerHTML = '&#9888; Guest mode - login bypassed for testing until ' + AGE_GATE_LOGIN_BYPASS_UNTIL + '. Confirm you are 18+ to enter.';
+      btnLogin.style.display = 'none';
+      btnConfirm.disabled = false;
+    } else {
+      statusText.innerHTML = '&#10007; Not logged in. You must log in with a FavCreators account to play.';
+      btnLogin.style.display = 'inline-block';
+      btnConfirm.disabled = true;
+    }
   }
 }
 
@@ -2535,7 +2554,7 @@ window.goToLogin = function() {
 };
 
 window.confirmAge = function() {
-  if (!state.authenticated) return;
+  if (!state.authenticated && !loginBypassActive()) return;
   sessionStorage.setItem('fps_age_confirmed', 'true');
   enterGame();
 };
@@ -5115,6 +5134,19 @@ function showToast(text) {
 // =============================================================================
 // MULTIPLAYER CLIENT MODULE
 // =============================================================================
+// Realtime server location.
+// Default: this host on port 3003 - only reachable when fps-server runs next
+// to the site, which shared hosting cannot do. When the server is hosted
+// elsewhere (e.g. Render), set MP_SERVER_ORIGIN to its origin, e.g.
+// 'https://findtorontoevents-fps.onrender.com' - no :3003 suffix.
+var MP_SERVER_ORIGIN = 'https://fps-server-5t1x.onrender.com';
+function mpHttpBase() {
+  return MP_SERVER_ORIGIN || ((window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003');
+}
+function mpWsUrl() {
+  return mpHttpBase().replace(/^http/, 'ws');
+}
+
 var MP = {
   socket: null,
   connected: false,
@@ -5123,7 +5155,7 @@ var MP = {
   isHost: false,
   gameMode: 'solo',
   remotePlayers: {},
-  serverUrl: (window.location.protocol === 'https:' ? 'wss://' : 'ws://') + window.location.hostname + ':3003',
+  serverUrl: mpWsUrl(),
   lobbyDifficulty: 'normal',
   failedAttempts: 0,
   offline: false,
@@ -5140,10 +5172,12 @@ function mpServerReachable(cb) {
   if (MP.probeInFlight) { MP.probeCallbacks.push(cb); return; }
   MP.probeInFlight = true;
   MP.probeCallbacks = [cb];
-  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms';
+  var url = mpHttpBase() + '/api/fps/rooms';
   var done = false;
   var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-  var timer = setTimeout(function() { finish(false); }, 4000);
+  // Render's free tier sleeps when idle and takes ~1 min to wake; give the
+  // probe a cold-start budget instead of a 4s give-up.
+  var timer = setTimeout(function() { finish(false); }, 25000);
   function finish(ok) {
     if (done) return;
     done = true; clearTimeout(timer);
@@ -5160,7 +5194,8 @@ function mpServerReachable(cb) {
 function mpConnect() {
   if (MP.socket && MP.socket.connected) return;
   if (typeof io === 'undefined') { console.warn('[MP] Socket.io not loaded'); return; }
-  if (MP.offline) { showMpOfflineNotice(); return; }
+  if (MP.probeInFlight) return;
+  updateMPStatus('connecting', MP.offline ? 'Retrying server...' : 'Connecting...');
   mpServerReachable(function(reachable) {
     if (!reachable) {
       MP.offline = true;
@@ -5168,6 +5203,7 @@ function mpConnect() {
       showMpOfflineNotice();
       return;
     }
+    MP.offline = false;
     mpOpenSocket();
   });
 }
@@ -5188,6 +5224,10 @@ function mpOpenSocket() {
       MP.failedAttempts = 0;
       MP.offline = false;
       updateMPStatus('connected', 'Online');
+      // The lobby may have asked for the room list before the socket was up
+      // (selectGameMode fires both at once) - refresh it now that we are online.
+      if (MP.gameMode === 'multiplayer') refreshRoomList();
+      if (MP.pendingCreate) createMultiplayerRoom();
     });
 
     MP.socket.on('disconnect', function() {
@@ -5249,11 +5289,27 @@ function mpOpenSocket() {
     MP.socket.on('host_changed', function(data) {
       addChatMessage(null, data.newHostName + ' is now the host', true);
       if (data.newHostId === MP.playerId) MP.isHost = true;
+      // Reflect the new host immediately: the start button was only rendered
+      // in showWaitingRoom, so a promoted host kept seeing 'Waiting for host'
+      // with no start button until the next full render.
+      var sb = document.getElementById('mp-start-btn');
+      if (sb) sb.style.display = MP.isHost ? 'block' : 'none';
       if (!state.gameStarted) refreshWaitingRoom();
     });
 
     // Match events
+    MP.socket.on('room_not_found', function() {
+      showToast('Room expired - returning to lobby');
+      MP.roomId = null; MP.playerId = null; MP.isHost = false;
+      selectGameMode('multiplayer');
+    });
+
     MP.socket.on('match_started', function(data) {
+      // room_joined and match_started can both arrive and both start the
+      // game - guard against a double init (KILO review finding 3).
+      if (window.__mpMatchStarting) return;
+      window.__mpMatchStarting = true;
+      setTimeout(function() { window.__mpMatchStarting = false; }, 2000);
       startMultiplayerGame(data);
     });
 
@@ -5395,7 +5451,7 @@ window.refreshRoomList = function() {
     mpConnect();
     return;
   }
-  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms';
+  var url = mpHttpBase() + '/api/fps/rooms';
   fetch(url).then(function(r) { return r.json(); }).then(function(data) {
     var list = document.getElementById('mp-room-list');
     if (!data.rooms || data.rooms.length === 0) {
@@ -5425,7 +5481,16 @@ window.joinRoom = function(roomId) {
 };
 
 window.createMultiplayerRoom = function() {
-  if (!MP.connected) { mpConnect(); return; }
+  if (!MP.connected) {
+    // Queue the click: without this the button silently did nothing while
+    // the socket was still connecting (the common case right after entering
+    // the lobby), and the intent was dropped.
+    MP.pendingCreate = true;
+    showToast('Connecting to server...');
+    mpConnect();
+    return;
+  }
+  MP.pendingCreate = false;
   MP.socket.emit('create_room', {
     userId: state.userId,
     userName: state.userName,
@@ -5465,7 +5530,7 @@ function showWaitingRoom(room) {
 
 function refreshWaitingRoom() {
   if (!MP.roomId) return;
-  var url = (window.location.protocol === 'https:' ? 'https://' : 'http://') + window.location.hostname + ':3003/api/fps/rooms/' + MP.roomId;
+  var url = mpHttpBase() + '/api/fps/rooms/' + MP.roomId;
   fetch(url).then(function(r) { return r.json(); }).then(function(data) {
     if (data.room) renderWaitingPlayers(data.room.players);
   }).catch(function() {});
@@ -5524,6 +5589,41 @@ function startMultiplayerGame(data) {
     document.getElementById('back-btn').style.display = 'block';
     updateHUD();
   }
+
+  // "Click to aim" hint: pointer lock (and so mouse look) can only be
+  // requested inside a user gesture, so a client that never clicked Start -
+  // or that pressed Esc - otherwise looks broken until they click.
+  if (!window.__aimHintWired) {
+    window.__aimHintWired = true;
+    var aimHint = document.createElement('div');
+    aimHint.id = 'aim-hint';
+    aimHint.textContent = 'Click to aim';
+    aimHint.style.cssText = 'position:fixed;left:50%;top:42%;transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font:600 13px system-ui;z-index:500;display:none;pointer-events:none';
+    document.body.appendChild(aimHint);
+    var syncAimHint = function() {
+      var h = document.getElementById('aim-hint');
+      if (h) h.style.display = (document.pointerLockElement || !state.matchActive || state.paused) ? 'none' : 'block';
+    };
+    document.addEventListener('pointerlockchange', syncAimHint);
+    document.addEventListener('click', function() { setTimeout(syncAimHint, 50); });
+    window.__syncAimHint = syncAimHint;
+  }
+  if (window.__syncAimHint) setTimeout(window.__syncAimHint, 50);
+
+  // Multiplayer uses the server's bots: the solo AI bots keep standing in
+  // the arena frozen (updateBots is skipped in MP), which reads as 'players
+  // frozen'. Remove them from the scene for the MP match.
+  if (state.bots) {
+    state.bots.forEach(function(b) { if (b.mesh && b.mesh.parent) b.mesh.parent.remove(b.mesh); });
+    state.bots = [];
+  }
+
+  // Starting from the lobby must not inherit a paused state: with no pointer
+  // lock yet, update() returns early (state.paused) and the match looks
+  // frozen - bots static, HUD not ticking.
+  state.paused = false;
+  var pmEl = document.getElementById('pause-menu');
+  if (pmEl) pmEl.classList.remove('active');
 
   // Create remote player meshes
   if (data.players) {
@@ -6077,7 +6177,7 @@ checkAuth();
   #touch-layer { display: none; position: fixed; inset: 0; z-index: 600; pointer-events: none; }
   body.touch-mode #touch-layer { display: block; }
   body.touch-mode #crosshair { display: block; }
-  #tl-look { position: absolute; inset: 0; pointer-events: auto; touch-action: none; }
+  #tl-look { position: absolute; inset: 0 0 33% 0; pointer-events: auto; touch-action: none; }
   #tl-stick { position: absolute; left: 18px; bottom: 74px; width: 132px; height: 132px; border-radius: 50%;
               background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.18); pointer-events: auto; touch-action: none; }
   #tl-knob { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%;
@@ -6117,8 +6217,11 @@ checkAuth();
     document.dispatchEvent(ev);
   }
   function mouse(button, down) {
+    // Dispatch on the canvas when there is one: two fps-v5 games listen there
+    // (not on document), and the event still bubbles up to document listeners.
     var ev = new MouseEvent(down ? 'mousedown' : 'mouseup', { button: button, bubbles: true });
-    document.dispatchEvent(ev);
+    var c = document.querySelector('canvas');
+    (c || document).dispatchEvent(ev);
   }
 
   // ---- joystick -> WASD ----

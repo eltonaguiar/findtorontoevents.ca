@@ -38,6 +38,11 @@ test('a huge displacement is clamped, not amplified', () => {
   assert.equal(d.strafe, 1);
 });
 
+test('sub-pixel finger jitter is ignored by the look dead zone', () => {
+  assert.deepEqual(MC.touchToLook(1, -1, 0.0035), { yaw: 0, pitch: 0 });
+  assert.notEqual(MC.touchToLook(3, 0, 0.0035).yaw, 0);
+});
+
 test('look drag: rightward drag turns right (negative yaw), pitch clamps', () => {
   const r = MC.touchToLook(100, 0, 0.0035);
   assert.ok(r.yaw < 0);
