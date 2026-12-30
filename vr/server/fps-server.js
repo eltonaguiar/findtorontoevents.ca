@@ -360,7 +360,9 @@ class FPSGameServer {
       socket.on('create_room', (data) => {
         try {
           const { userId, userName, totalXP, options } = data;
-          if (!userId || !userName) {
+          if (userId === undefined || userId === null || !userName) {
+            // userId 0 is a legitimate guest (the age-gate bypass window) - the
+            // old falsy check rejected every guest with a silent error event.
             return socket.emit('error', { code: 'INVALID', message: 'Missing userId or userName' });
           }
 
@@ -447,7 +449,9 @@ class FPSGameServer {
       socket.on('quick_match', (data) => {
         try {
           const { userId, userName, totalXP } = data;
-          if (!userId || !userName) {
+          if (userId === undefined || userId === null || !userName) {
+            // userId 0 is a legitimate guest (the age-gate bypass window) - the
+            // old falsy check rejected every guest with a silent error event.
             return socket.emit('error', { code: 'INVALID', message: 'Missing userId or userName' });
           }
 
