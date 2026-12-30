@@ -157,6 +157,9 @@ FPSV4.GameMode = (function () {
     zombiesSpawned = 0;
     spawnTimer = 0;
 
+    // Resupply at the start of every wave so the player is never stuck at 0/0.
+    FPSV4.Weapons.refillAmmo();
+
     FPSV4.Audio.playRoundStart();
     if (FPSV4.UI) FPSV4.UI.showRoundBanner(round);
 
@@ -232,6 +235,9 @@ FPSV4.GameMode = (function () {
   function endRound() {
     state = STATE.INTERMISSION;
     intermissionTimer = INTERMISSION_DURATION;
+
+    // Restock immediately so the HUD shows the resupply during intermission.
+    FPSV4.Weapons.refillAmmo();
 
     FPSV4.Audio.playRoundEnd();
 

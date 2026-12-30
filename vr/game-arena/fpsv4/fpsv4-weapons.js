@@ -82,6 +82,22 @@ FPSV4.Weapons = (function () {
     }
   }
 
+  // Restock every weapon the player owns (and the current one) at the round
+  // boundary. Without this the starting 8+32 M1911 rounds can be spent in
+  // round 1 (6 zombies x 150 HP) and round 2 starts at 0/0 with no way to shoot.
+  function refillAmmo() {
+    for (var i = 0; i < WEAPONS.length; i++) {
+      if (ammoClip[i] > 0 || ammoReserve[i] > 0 || i === currentWeapon) {
+        ammoClip[i] = WEAPONS[i].clipSize;
+        ammoReserve[i] = WEAPONS[i].reserve;
+      }
+    }
+    reloading = false;
+    reloadTimer = 0;
+    var fpEl = document.getElementById('fp-weapon');
+    if (fpEl) fpEl.classList.remove('reloading');
+  }
+
   // ─── Update (called every frame) ───
   function update(dt) {
     var engine = FPSV4.Engine;
@@ -403,6 +419,7 @@ FPSV4.Weapons = (function () {
     giveWeapon: giveWeapon,
     giveAmmo: giveAmmo,
     giveAllAmmo: giveAllAmmo,
+    refillAmmo: refillAmmo,
     isADS: function () { return ads; },
     getADSLerp: function () { return adsLerp; },
     isReloading: function () { return reloading; },

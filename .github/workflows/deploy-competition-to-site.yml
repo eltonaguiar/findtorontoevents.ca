@@ -21,6 +21,7 @@ on:
       - 'vr/game-arena/fps-v5/prototype-realistic-mobile.html'
       - 'vr/game-arena/fps-v5/prototype-krunker-mobile.html'
       - 'vr/game-arena/fps-v5/prototype-tactical-mobile.html'
+      - 'vr/game-arena/fpsv4/**'
   workflow_dispatch:
   workflow_run:
     workflows: ["Algorithm Competition Refresh"]
@@ -100,6 +101,18 @@ jobs:
           put vr/game-arena/fps-v5/prototype-realistic-mobile.html
           put vr/game-arena/fps-v5/prototype-krunker-mobile.html
           put vr/game-arena/fps-v5/prototype-tactical-mobile.html
+
+          # FPSV4 zombie survival
+          mkdir -p $REMOTE_BASE/vr/game-arena/fpsv4
+          cd $REMOTE_BASE/vr/game-arena/fpsv4
+          put vr/game-arena/fpsv4/fpsv4.html
+          put vr/game-arena/fpsv4/fpsv4-styles.css
+          put vr/game-arena/fpsv4/fpsv4-engine.js
+          put vr/game-arena/fpsv4/fpsv4-audio.js
+          put vr/game-arena/fpsv4/fpsv4-weapons.js
+          put vr/game-arena/fpsv4/fpsv4-zombies.js
+          put vr/game-arena/fpsv4/fpsv4-gamemode.js
+          put vr/game-arena/fpsv4/fpsv4-ui.js
 
           echo "Upload complete"
           bye
