@@ -5297,6 +5297,12 @@ function mpOpenSocket() {
     });
 
     // Match events
+    MP.socket.on('room_not_found', function() {
+      showToast('Room expired - returning to lobby');
+      MP.roomId = null; MP.playerId = null; MP.isHost = false;
+      selectGameMode('multiplayer');
+    });
+
     MP.socket.on('match_started', function(data) {
       // room_joined and match_started can both arrive and both start the
       // game - guard against a double init (KILO review finding 3).
@@ -5582,6 +5588,26 @@ function startMultiplayerGame(data) {
     document.getElementById('back-btn').style.display = 'block';
     updateHUD();
   }
+
+  // "Click to aim" hint: pointer lock (and so mouse look) can only be
+  // requested inside a user gesture, so a client that never clicked Start -
+  // or that pressed Esc - otherwise looks broken until they click.
+  if (!window.__aimHintWired) {
+    window.__aimHintWired = true;
+    var aimHint = document.createElement('div');
+    aimHint.id = 'aim-hint';
+    aimHint.textContent = 'Click to aim';
+    aimHint.style.cssText = 'position:fixed;left:50%;top:42%;transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font:600 13px system-ui;z-index:500;display:none;pointer-events:none';
+    document.body.appendChild(aimHint);
+    var syncAimHint = function() {
+      var h = document.getElementById('aim-hint');
+      if (h) h.style.display = (document.pointerLockElement || !state.matchActive || state.paused) ? 'none' : 'block';
+    };
+    document.addEventListener('pointerlockchange', syncAimHint);
+    document.addEventListener('click', function() { setTimeout(syncAimHint, 50); });
+    window.__syncAimHint = syncAimHint;
+  }
+  if (window.__syncAimHint) setTimeout(window.__syncAimHint, 50);
 
   // Multiplayer uses the server's bots: the solo AI bots keep standing in
   // the arena frozen (updateBots is skipped in MP), which reads as 'players
