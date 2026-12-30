@@ -5797,6 +5797,12 @@ function mpFireWeapon() {
   }
   state.ammoClip[state.currentWeapon]--;
   state.muzzleFlashTimer = 0.05;
+  // Same feedback as the solo path: the MP shot was silent and flash-less.
+  AudioSys.playGunshot(w.id);
+  var _flashEl = document.getElementById('muzzle-flash-overlay');
+  if (_flashEl) { _flashEl.classList.add('active'); setTimeout(function() { _flashEl.classList.remove('active'); }, 30); }
+  var _fpEl = document.getElementById('fp-weapon');
+  if (_fpEl) { _fpEl.classList.remove('firing'); void _fpEl.offsetWidth; _fpEl.classList.add('firing'); }
   state.pitch += (w.recoil * 0.001) * (0.5 + Math.random() * 0.5);
   state.yaw += (Math.random() - 0.5) * w.recoil * 0.0005;
 
