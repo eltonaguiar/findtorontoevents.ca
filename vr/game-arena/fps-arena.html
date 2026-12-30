@@ -5578,6 +5578,14 @@ function startMultiplayerGame(data) {
     updateHUD();
   }
 
+  // Multiplayer uses the server's bots: the solo AI bots keep standing in
+  // the arena frozen (updateBots is skipped in MP), which reads as 'players
+  // frozen'. Remove them from the scene for the MP match.
+  if (state.bots) {
+    state.bots.forEach(function(b) { if (b.mesh && b.mesh.parent) b.mesh.parent.remove(b.mesh); });
+    state.bots = [];
+  }
+
   // Starting from the lobby must not inherit a paused state: with no pointer
   // lock yet, update() returns early (state.paused) and the match looks
   // frozen - bots static, HUD not ticking.
