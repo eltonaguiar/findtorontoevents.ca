@@ -5174,7 +5174,9 @@ function mpServerReachable(cb) {
   var url = mpHttpBase() + '/api/fps/rooms';
   var done = false;
   var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-  var timer = setTimeout(function() { finish(false); }, 4000);
+  // Render's free tier sleeps when idle and takes ~1 min to wake; give the
+  // probe a cold-start budget instead of a 4s give-up.
+  var timer = setTimeout(function() { finish(false); }, 25000);
   function finish(ok) {
     if (done) return;
     done = true; clearTimeout(timer);
@@ -5191,7 +5193,8 @@ function mpServerReachable(cb) {
 function mpConnect() {
   if (MP.socket && MP.socket.connected) return;
   if (typeof io === 'undefined') { console.warn('[MP] Socket.io not loaded'); return; }
-  if (MP.offline) { showMpOfflineNotice(); return; }
+  if (MP.probeInFlight) return;
+  updateMPStatus('connecting', MP.offline ? 'Retrying server...' : 'Connecting...');
   mpServerReachable(function(reachable) {
     if (!reachable) {
       MP.offline = true;
@@ -5199,6 +5202,7 @@ function mpConnect() {
       showMpOfflineNotice();
       return;
     }
+    MP.offline = false;
     mpOpenSocket();
   });
 }
