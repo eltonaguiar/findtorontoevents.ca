@@ -1218,6 +1218,7 @@ class FPSGameServer {
       matchDuration: room.matchDuration,
       difficulty: room.difficulty,
       botCount: room.bots.length,
+      botAiVersion: room.botAiVersion,
       hostId: room.hostId,
       players: this.serializeAllPlayers(room)
     };
