@@ -113,7 +113,10 @@
 
     /* Weapon info */
     #weapon-info {
-      position: absolute; bottom: 20px; right: 20px;
+      /* Lifted above the grenade counter and the floating eye/menu buttons:
+         at bottom 20px it was sandwiched between them, clipped, and painted
+         underneath (multiple vision-model reviews of a HUD screenshot). */
+      position: absolute; bottom: 140px; right: 20px; z-index: 120; max-width: 260px;
       background: rgba(0,0,0,0.6); backdrop-filter: blur(10px);
       border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;
       padding: 10px 16px; text-align: right;
