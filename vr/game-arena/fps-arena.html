@@ -5298,6 +5298,11 @@ function mpOpenSocket() {
 
     // Match events
     MP.socket.on('match_started', function(data) {
+      // room_joined and match_started can both arrive and both start the
+      // game - guard against a double init (KILO review finding 3).
+      if (window.__mpMatchStarting) return;
+      window.__mpMatchStarting = true;
+      setTimeout(function() { window.__mpMatchStarting = false; }, 2000);
       startMultiplayerGame(data);
     });
 
