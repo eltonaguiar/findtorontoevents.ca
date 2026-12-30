@@ -5578,6 +5578,13 @@ function startMultiplayerGame(data) {
     updateHUD();
   }
 
+  // Starting from the lobby must not inherit a paused state: with no pointer
+  // lock yet, update() returns early (state.paused) and the match looks
+  // frozen - bots static, HUD not ticking.
+  state.paused = false;
+  var pmEl = document.getElementById('pause-menu');
+  if (pmEl) pmEl.classList.remove('active');
+
   // Create remote player meshes
   if (data.players) {
     data.players.forEach(function(p) {
