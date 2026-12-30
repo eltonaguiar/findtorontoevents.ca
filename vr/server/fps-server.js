@@ -546,7 +546,12 @@ class FPSGameServer {
         const info = this.playerSockets.get(socket.id);
         if (!info) return;
         const room = this.rooms.get(info.roomId);
-        if (!room || room.state !== 'playing') return;
+        if (!room || room.state !== 'playing') {
+          // The Render instance may have slept/restarted and lost the room:
+          // tell the client instead of silently swallowing updates forever.
+          if (!room) socket.emit('room_not_found', { roomId: info.roomId });
+          return;
+        }
         const player = room.players.get(info.playerId);
         if (!player || !player.alive) return;
 
