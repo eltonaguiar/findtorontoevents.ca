@@ -10,8 +10,13 @@ on:
       - 'STOCKS/algorithm-competition.html'
       - 'updates/index.html'
       - 'vr/game-arena/fps-arena.html'
+      - 'vr/game-arena/fps-arena-mobile.html'
+      - 'vr/game-arena/mobile-controls.js'
       - 'vr/game-arena/fps-v5/prototype-realistic.html'
       - 'vr/game-arena/fps-v5/prototype-krunker.html'
+      - 'vr/game-arena/fps-v5/prototype-realistic-mobile.html'
+      - 'vr/game-arena/fps-v5/prototype-krunker-mobile.html'
+      - 'vr/game-arena/fps-v5/prototype-tactical-mobile.html'
   workflow_dispatch:
   workflow_run:
     workflows: ["Algorithm Competition Refresh"]
@@ -78,9 +83,14 @@ jobs:
           mkdir -p $REMOTE_BASE/vr/game-arena/fps-v5
           cd $REMOTE_BASE/vr/game-arena
           put vr/game-arena/fps-arena.html
+          put vr/game-arena/fps-arena-mobile.html
+          put vr/game-arena/mobile-controls.js
           cd $REMOTE_BASE/vr/game-arena/fps-v5
           put vr/game-arena/fps-v5/prototype-realistic.html
           put vr/game-arena/fps-v5/prototype-krunker.html
+          put vr/game-arena/fps-v5/prototype-realistic-mobile.html
+          put vr/game-arena/fps-v5/prototype-krunker-mobile.html
+          put vr/game-arena/fps-v5/prototype-tactical-mobile.html
 
           echo "Upload complete"
           bye
