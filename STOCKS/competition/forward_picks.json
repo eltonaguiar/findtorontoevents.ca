@@ -2720,12 +2720,12 @@
       "generated_date": "2026-11-25",
       "expiry_date": "2027-01-06",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 100.48,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.12,
+      "pnl_dollar": -51.18
     },
     {
       "id": "ML Ranker_forex_UUP_2026-11-25",
@@ -28862,12 +28862,12 @@
       "generated_date": "2026-12-16",
       "expiry_date": "2027-01-27",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 16.235,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.06,
+      "pnl_dollar": -50.58
     },
     {
       "id": "ML Ranker_forex_UUP_2026-12-16",
@@ -32457,12 +32457,12 @@
       "generated_date": "2026-12-18",
       "expiry_date": "2027-01-29",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 16.235,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.03,
+      "pnl_dollar": -50.3
     },
     {
       "id": "Value + Quality_forex_FXY_2026-12-18",
@@ -43786,12 +43786,12 @@
       "generated_date": "2026-12-29",
       "expiry_date": "2027-01-01",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 0.7388,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.07,
+      "pnl_dollar": -20.68
     },
     {
       "id": "Breakout Momentum_forex_UUP_2026-12-29",
@@ -45691,12 +45691,12 @@
       "generated_date": "2026-12-30",
       "expiry_date": "2027-01-02",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 0.7388,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.09,
+      "pnl_dollar": -20.94
     },
     {
       "id": "Short-Term Reversal_crypto_DOGE-USD_2026-12-30",
@@ -47438,12 +47438,12 @@
       "generated_date": "2026-12-31",
       "expiry_date": "2027-01-03",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 0.7388,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -2.05,
+      "pnl_dollar": -20.55
     },
     {
       "id": "Earnings Drift_crypto_ETH-USD_2026-12-31",
@@ -47645,12 +47645,12 @@
       "generated_date": "2026-12-31",
       "expiry_date": "2027-01-14",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2026-12-31 20:11:07 EST",
+      "resolved_price": 1584.95,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.45,
+      "pnl_dollar": -34.51
     },
     {
       "id": "Meta Learner_crypto_ETH-USD_2026-12-31",
@@ -48748,15 +48748,15 @@
   ],
   "summary": {
     "total_picks": 1668,
-    "open": 742,
+    "open": 735,
     "won": 267,
-    "lost": 659,
-    "win_rate": 28.8,
-    "avg_pnl_pct": -1.43,
-    "total_pnl_pct": -1323.92,
+    "lost": 666,
+    "win_rate": 28.6,
+    "avg_pnl_pct": -1.45,
+    "total_pnl_pct": -1348.79,
     "last_generate": "2026-12-31 14:37:16 EST",
-    "last_resolve": "2026-12-31 16:13:00 EST"
+    "last_resolve": "2026-12-31 20:11:07 EST"
   },
   "last_generate": "2026-12-31 14:37:16 EST",
-  "last_resolve": "2026-12-31 16:13:00 EST"
+  "last_resolve": "2026-12-31 20:11:07 EST"
 }
