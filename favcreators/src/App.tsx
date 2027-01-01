@@ -36,6 +36,7 @@ import {
 } from "./utils/proxyFetch";
 import { fcApiFetch, getApiLog, subscribeToApiLog, clearApiLog, type ApiLogEntry } from "./utils/apiLog";
 import { getCachedLiveStatus, updateStreamerLastSeen } from "./utils/streamerLastSeen";
+import { LIVE_WINDOW_MINUTES, filterFreshCachedLive, normalizeRecentlyOnline } from "./utils/liveFreshness";
 import { clearLiveStates } from "./utils/avatar";
 import {
   playLiveNotificationSound,
@@ -993,6 +994,7 @@ function App() {
     platform: string;
     username: string;
     last_seen_online: string;
+    last_checked?: string;
     is_live: boolean;
   }
   const [recentlyOnline, setRecentlyOnline] = useState<RecentlyOnlineCreator[]>([]);
@@ -2124,8 +2126,8 @@ function App() {
         return;
       }
 
-      console.log('[Live Cache] Fetching cached live status from:', `${base}/get_live_cached.php`);
-      const response = await fcApiFetch(`${base}/get_live_cached.php`);
+      console.log('[Live Cache] Fetching cached live status from:', `${base}/get_live_cached.php?since_minutes=${LIVE_WINDOW_MINUTES}`);
+      const response = await fcApiFetch(`${base}/get_live_cached.php?since_minutes=${LIVE_WINDOW_MINUTES}`);
       
       if (!response.ok) {
         console.warn('[Live Cache] Failed to fetch:', response.status, response.statusText);
@@ -2134,18 +2136,25 @@ function App() {
 
       const data = await response.json();
       console.log('[Live Cache] Response:', data);
-      
-      if (data.ok && data.liveNow && data.liveNow.length > 0) {
+
+      // Drop rows whose lastUpdated is older than the live window: a stream can end
+      // without any server push, so an old is_live=1 cache row must not show LIVE.
+      const freshLiveNow = data.ok ? filterFreshCachedLive(data.liveNow) : [];
+      if (data.ok && data.liveNow && data.liveNow.length > 0 && freshLiveNow.length < data.liveNow.length) {
+        console.log(`[Live Cache] Dropped ${data.liveNow.length - freshLiveNow.length} stale cached live row(s) older than ${LIVE_WINDOW_MINUTES} min`);
+      }
+
+      if (freshLiveNow.length > 0) {
         // Convert cached data to LiveCreator format
         const cachedLiveCreators: LiveCreator[] = [];
 
-        data.liveNow.forEach((creator: any) => {
+        freshLiveNow.forEach((creator) => {
           if (creator.platforms && Array.isArray(creator.platforms)) {
-            creator.platforms.forEach((platform: any) => {
+            creator.platforms.forEach((platform) => {
               // Try to find full creator data from current creators list
               const fullCreator = creatorsRef.current.find(c => c.id === creator.id) || {
                 id: creator.id,
-                name: creator.name,
+                name: creator.name || '',
                 avatarUrl: creator.avatarUrl || '',
                 bio: '',
                 accounts: [],
@@ -2174,10 +2183,10 @@ function App() {
           setLiveCreators(cachedLiveCreators);
           console.log(`[Live Cache] Loaded ${cachedLiveCreators.length} live streams from database`);
           
-          // Also update creator isLive status based on cached data
+          // Also update creator isLive status based on fresh cached data only
           setCreators(prev => prev.map(c => {
-            const liveEntry = data.liveNow.find((l: any) => l.id === c.id);
-            if (liveEntry && liveEntry.isLive) {
+            const liveEntry = freshLiveNow.find((l) => l.id === c.id);
+            if (liveEntry && liveEntry.platforms && liveEntry.platforms.length > 0) {
               return { ...c, isLive: true };
             }
             return c;
@@ -2205,10 +2214,13 @@ function App() {
 
       const data = await response.json();
       if (data.ok && data.streamers) {
+        // is_live=1 rows older than the live window are stale (stream ended,
+        // no check wrote offline yet) and must not be counted/displayed as live.
+        const normalized: RecentlyOnlineCreator[] = normalizeRecentlyOnline(data.streamers as RecentlyOnlineCreator[]);
         // Filter to only those with last_seen_online, sort by most recent, include live ones too
-        const recentlyActive = data.streamers
-          .filter((s: any) => s.last_seen_online)
-          .sort((a: any, b: any) => {
+        const recentlyActive = normalized
+          .filter((s) => s.last_seen_online)
+          .sort((a, b) => {
             // Sort by last_seen_online descending (most recent first)
             const aTime = new Date(a.last_seen_online).getTime();
             const bTime = new Date(b.last_seen_online).getTime();

@@ -11,6 +11,7 @@ header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
 
 require_once '../api/db_connect.php';
+require_once dirname(__FILE__) . '/live_status_window.php';
 
 // Ensure table exists
 $create_sql = "CREATE TABLE IF NOT EXISTS streamer_last_seen (
@@ -57,7 +58,12 @@ if ($platform) {
 }
 
 if ($live_only) {
-    $where_clauses[] = "is_live = 1";
+    // Only report rows whose check is inside the live window: an is_live=1 row
+    // older than that is stale (the stream ended and no offline check was written yet).
+    $where_clauses[] = "is_live = 1 AND (last_checked >= DATE_SUB(NOW(), INTERVAL ? MINUTE) OR last_seen_online >= DATE_SUB(NOW(), INTERVAL ? MINUTE))";
+    $params[] = LIVE_WINDOW_MINUTES;
+    $params[] = LIVE_WINDOW_MINUTES;
+    $types .= "ii";
 }
 
 if ($since_minutes > 0) {
@@ -107,7 +113,7 @@ if (count($params) > 0) {
             'platform' => $platform_val,
             'username' => $username,
             'account_url' => $account_url,
-            'is_live' => $is_live == 1,
+            'is_live' => fc_fresh_live_flag($is_live == 1, $last_checked, $last_seen_online),
             'last_seen_online' => $last_seen_online,
             'last_checked' => $last_checked,
             'stream_title' => $stream_title,
@@ -129,7 +135,7 @@ if (count($params) > 0) {
                 'platform' => $row['platform'],
                 'username' => $row['username'],
                 'account_url' => $row['account_url'],
-                'is_live' => $row['is_live'] == 1,
+                'is_live' => fc_fresh_live_flag($row['is_live'] == 1, $row['last_checked'], $row['last_seen_online']),
                 'last_seen_online' => $row['last_seen_online'],
                 'last_checked' => $row['last_checked'],
                 'stream_title' => $row['stream_title'],

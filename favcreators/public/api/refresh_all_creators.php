@@ -136,6 +136,10 @@ foreach ($all_creators as $creator) {
             foreach ($fetch_result['updates'] as $update) {
                 save_status_update_direct($conn, $creator_id, $creator_name, $platform, $username, $update);
             }
+            // Only a confirmed offline check clears any stored live stream row for this account.
+            // A failed/undetermined live fetch (is_live === null) must not destroy a live row.
+            require_once dirname(__FILE__) . '/live_status_window.php';
+            fc_reset_live_if_confirmed_offline($conn, $fetch_result, $creator_id, $platform, $username);
             
             $creator_result['accounts_updated']++;
             $refreshed_count++;

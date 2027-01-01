@@ -29,6 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
 }
 
 require_once 'db_connect.php';
+require_once dirname(__FILE__) . '/live_status_window.php';
 require_once 'creator_status_updates_schema.php';
 
 // Allowed platforms (no adult/illegal content platforms)
@@ -78,7 +79,9 @@ if ($update_type) {
 }
 
 if ($live_only) {
-    $sql .= " AND is_live = 1";
+    // Only report rows whose check is inside the live window: stale is_live=1 rows
+    // belong to streams that ended and were never re-checked as offline.
+    $sql .= " AND is_live = 1 AND last_checked >= DATE_SUB(NOW(), INTERVAL " . intval(LIVE_WINDOW_MINUTES) . " MINUTE)";
 }
 
 if ($since_hours > 0) {
@@ -112,7 +115,7 @@ while ($row = $result_set->fetch_assoc()) {
         'content_preview' => $row['content_preview'],
         'content_thumbnail' => $row['content_thumbnail'],
         'content_id' => $row['content_id'],
-        'is_live' => $row['is_live'] == 1,
+        'is_live' => fc_fresh_live_flag($row['is_live'] == 1, $row['last_checked']),
         'viewer_count' => intval($row['viewer_count']),
         'like_count' => intval($row['like_count']),
         'comment_count' => intval($row['comment_count']),
@@ -129,7 +132,7 @@ $stats_sql = "SELECT
     COUNT(*) as total_tracked,
     COUNT(DISTINCT creator_id) as unique_creators,
     COUNT(DISTINCT platform) as platforms_tracked,
-    SUM(CASE WHEN is_live = 1 THEN 1 ELSE 0 END) as currently_live,
+    SUM(CASE WHEN is_live = 1 AND last_checked >= DATE_SUB(NOW(), INTERVAL " . intval(LIVE_WINDOW_MINUTES) . " MINUTE) THEN 1 ELSE 0 END) as currently_live,
     MAX(last_checked) as last_check_time
 FROM creator_status_updates";
 $stats_result = $conn->query($stats_sql);
@@ -142,7 +145,7 @@ $stats = $stats_result ? $stats_result->fetch_assoc() : array(
 );
 
 // Get per-platform breakdown
-$platform_stats_sql = "SELECT platform, COUNT(*) as count, SUM(CASE WHEN is_live = 1 THEN 1 ELSE 0 END) as live_count FROM creator_status_updates GROUP BY platform";
+$platform_stats_sql = "SELECT platform, COUNT(*) as count, SUM(CASE WHEN is_live = 1 AND last_checked >= DATE_SUB(NOW(), INTERVAL " . intval(LIVE_WINDOW_MINUTES) . " MINUTE) THEN 1 ELSE 0 END) as live_count FROM creator_status_updates GROUP BY platform";
 $platform_stats_result = $conn->query($platform_stats_sql);
 $platform_breakdown = array();
 if ($platform_stats_result) {

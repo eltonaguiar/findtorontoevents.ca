@@ -12,8 +12,11 @@ header('Access-Control-Allow-Origin: *');
 
 require_once 'db_connect.php';
 
-$since_minutes = isset($_GET['since_minutes']) ? intval($_GET['since_minutes']) : 60;
-if ($since_minutes < 1) $since_minutes = 60;
+// A cached is_live=1 row is only trusted for a short window: a stream can end
+// without any server push, so older rows would show ended streams as LIVE.
+$default_since_minutes = 10;
+$since_minutes = isset($_GET['since_minutes']) ? intval($_GET['since_minutes']) : $default_since_minutes;
+if ($since_minutes < 1) $since_minutes = $default_since_minutes;
 if ($since_minutes > 1440) $since_minutes = 1440;
 
 $live_now = array();
