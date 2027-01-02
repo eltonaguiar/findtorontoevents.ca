@@ -40535,12 +40535,12 @@
       "generated_date": "2026-12-25",
       "expiry_date": "2027-02-05",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 46491.4414,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.97,
+      "pnl_dollar": -59.73
     },
     {
       "id": "Consecutive Beats_crypto_BTC-USD_2026-12-25",
@@ -40564,12 +40564,12 @@
       "generated_date": "2026-12-25",
       "expiry_date": "2027-02-05",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 46491.4414,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.97,
+      "pnl_dollar": -59.73
     },
     {
       "id": "Consecutive Beats_crypto_ETH-USD_2026-12-25",
@@ -40622,12 +40622,12 @@
       "generated_date": "2026-12-25",
       "expiry_date": "2027-02-05",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 441.88,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -5.31,
+      "pnl_dollar": -53.12
     },
     {
       "id": "Quality Compounders_forex_CEW_2026-12-24",
@@ -41972,12 +41972,12 @@
       "generated_date": "2026-12-28",
       "expiry_date": "2027-01-02",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 56.21,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -0.23,
+      "pnl_dollar": -2.31
     },
     {
       "id": "Bollinger MR_forex_UDN_2026-12-28",
@@ -42001,12 +42001,12 @@
       "generated_date": "2026-12-28",
       "expiry_date": "2027-01-02",
       "hold_days_max": 5,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 16.23,
+      "resolved_reason": "EXPIRED",
+      "pnl_pct": -1.1,
+      "pnl_dollar": -10.97
     },
     {
       "id": "Quality Compounders_forex_UUP_2026-12-28",
@@ -47467,12 +47467,12 @@
       "generated_date": "2026-12-31",
       "expiry_date": "2027-02-11",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 1527.6,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.95,
+      "pnl_dollar": -69.45
     },
     {
       "id": "Earnings Drift_crypto_BTC-USD_2026-12-31",
@@ -47583,12 +47583,12 @@
       "generated_date": "2026-12-31",
       "expiry_date": "2027-02-11",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 1527.6,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.95,
+      "pnl_dollar": -69.45
     },
     {
       "id": "Consecutive Beats_crypto_SOL-USD_2026-12-31",
@@ -47674,12 +47674,12 @@
       "generated_date": "2026-12-31",
       "expiry_date": "2027-01-21",
       "hold_days_max": 21,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 1527.6,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -6.95,
+      "pnl_dollar": -69.45
     },
     {
       "id": "Breakout Momentum_forex_UUP_2026-12-31",
@@ -48614,12 +48614,12 @@
       "generated_date": "2026-12-31",
       "expiry_date": "2027-02-11",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 0.1077,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -9.19,
+      "pnl_dollar": -91.91
     },
     {
       "id": "Consecutive Beats_meme_coins_MEME-USD_2026-12-31",
@@ -48915,12 +48915,12 @@
       "generated_date": "2027-01-01",
       "expiry_date": "2027-01-04",
       "hold_days_max": 3,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 0.7187,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -3.13,
+      "pnl_dollar": -31.27
     },
     {
       "id": "Earnings Drift_crypto_ETH-USD_2027-01-01",
@@ -48944,12 +48944,12 @@
       "generated_date": "2027-01-01",
       "expiry_date": "2027-02-12",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 1527.6,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.63,
+      "pnl_dollar": -46.31
     },
     {
       "id": "Earnings Drift_crypto_SOL-USD_2027-01-01",
@@ -48973,12 +48973,12 @@
       "generated_date": "2027-01-01",
       "expiry_date": "2027-02-12",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 57.29,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.8,
+      "pnl_dollar": -48.02
     },
     {
       "id": "ML Ranker_crypto_ETH-USD_2027-01-01",
@@ -49006,12 +49006,12 @@
       "generated_date": "2027-01-01",
       "expiry_date": "2027-01-15",
       "hold_days_max": 14,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 1527.6,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -4.63,
+      "pnl_dollar": -46.31
     },
     {
       "id": "Bollinger MR_forex_FXY_2026-12-31",
@@ -49327,12 +49327,12 @@
       "generated_date": "2027-01-01",
       "expiry_date": "2027-02-12",
       "hold_days_max": 42,
-      "status": "OPEN",
-      "resolved_at": null,
-      "resolved_price": null,
-      "resolved_reason": null,
-      "pnl_pct": null,
-      "pnl_dollar": null
+      "status": "LOST",
+      "resolved_at": "2027-01-02 00:27:06 EST",
+      "resolved_price": 0.1077,
+      "resolved_reason": "SL_HIT",
+      "pnl_pct": -10.1,
+      "pnl_dollar": -101.0
     },
     {
       "id": "Consecutive Beats_meme_coins_MEME-USD_2027-01-01",
@@ -49399,15 +49399,15 @@
   ],
   "summary": {
     "total_picks": 1690,
-    "open": 732,
+    "open": 718,
     "won": 273,
-    "lost": 685,
-    "win_rate": 28.5,
-    "avg_pnl_pct": -1.43,
-    "total_pnl_pct": -1365.34,
+    "lost": 699,
+    "win_rate": 28.1,
+    "avg_pnl_pct": -1.48,
+    "total_pnl_pct": -1441.25,
     "last_generate": "2027-01-01 14:36:31 EST",
-    "last_resolve": "2027-01-01 20:11:00 EST"
+    "last_resolve": "2027-01-02 00:27:06 EST"
   },
   "last_generate": "2027-01-01 14:36:31 EST",
-  "last_resolve": "2027-01-01 20:11:00 EST"
+  "last_resolve": "2027-01-02 00:27:06 EST"
 }
